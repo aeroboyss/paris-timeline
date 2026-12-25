@@ -40,11 +40,30 @@ function setState(id, state) {
 // ---- 共通 ----
 const view = document.getElementById("view");
 const bar = document.getElementById("bar");
-let tab = "timeline";         // "timeline" | "visits"
+let tab = "timeline";         // "timeline" | "visits" | "guide"
 let screen = { name: "tab" }; // "tab" | "card" | "proof" | "letter" | "summary"
 let hintLevel = 0;
 let offlineReady = false;
-const scrollPos = { timeline: 0, visits: 0 };
+const scrollPos = { timeline: 0, visits: 0, guide: 0 };
+
+// 開封後のカードから開く、名画ガイドの場所（guide/index.html の id）
+const GUIDE_LINKS = {
+  orsay: ["orsay", "オルセーの名画14点"],
+  louvre: ["louvre", "ルーヴルの名画28点"],
+  versailles: ["kings-bourbon-1", "ルイ14世"],
+  garnier: ["paris-modern-2", "オペラ・ガルニエ"],
+  vaux: ["kings-bourbon-1", "ルイ14世"],
+  chapelle: ["paris-old-1", "サント・シャペル"],
+  notredame: ["paris-old-0", "ノートルダム大聖堂"],
+  tuileries: ["kings-modern-2", "ナポレオン3世"],
+  eiffel: ["paris-modern-3", "エッフェル塔"]
+};
+const GUIDE_PARTS = [
+  ["louvre", "p01", "ルーヴルの名画 28点", "ルネサンス〜ロマン主義"],
+  ["orsay", "p26", "オルセーの名画 14点", "印象派・後期印象派"],
+  ["paris", "p36", "パリの名所 11か所", "中世〜現代の建築"],
+  ["kings", "p46", "フランスの王たち 10人", "中世〜19世紀の王と皇帝"]
+];
 
 const stateOf = c => saved.cards[c.id];
 const foundCount = () => CARDS.filter(c => stateOf(c) === "found").length;
@@ -91,7 +110,32 @@ function lettersRow() {
 
 function notes() {
   return `${canSave ? "" : `<p class="warn">この端末では進み具合を保存できません。</p>`}
-    <p class="foot" id="offline">${offlineReady ? "オフラインで使えます" : ""}</p>`;
+    <p class="foot" id="offline">${offlineText()}</p>`;
+}
+
+function offlineText() {
+  const n = `${guideSave.done} / ${guideSave.total}`;
+  const guide = { idle: "", saving: `名画ガイドの画像を保存中 ${n}`, stopped: `名画ガイドの画像は保存の途中です ${n}`, done: "名画ガイドの画像も保存ずみ" }[guideSave.state];
+  return [offlineReady ? "オフラインで使えます" : "", guide].filter(Boolean).join("<br>");
+}
+
+function saveBox() {
+  const { done, total, state } = guideSave;
+  const text = {
+    idle: "画像の保存を確認しています", saving: "画像を保存中です。Wi-Fiで、この画面を開いたままお待ちください",
+    stopped: "保存が途中で止まりました。電波のよい所で続きを保存できます", done: "画像は保存ずみです。電波がなくても見られます"
+  }[state];
+  return `<p class="count"><strong>${done}</strong> / ${total}<span>枚</span></p>
+    <progress max="${total}" value="${done}" aria-label="画像の保存"></progress><p>${text}</p>
+    ${state === "stopped" ? `<button class="btn" data-act="save">続きを保存する</button>` : ""}`;
+}
+
+function showSave() {
+  const box = document.getElementById("save"), foot = document.getElementById("offline");
+  if (box) box.innerHTML = saveBox();
+  if (foot) foot.innerHTML = offlineText();
+  // 電波がなくて出なかった画像を、保存が終わったら出し直す
+  if (guideSave.state === "done") view.querySelectorAll(".thumb img").forEach(i => { if (i.complete && !i.naturalWidth) i.src = i.src; });
 }
 
 // ---- 各画面 ----
@@ -122,6 +166,15 @@ function visitsView() {
   return `<header><h1>訪問リスト</h1><p class="lead">番号の順に訪れます</p>${garland()}</header><ol class="visits">${rows}</ol>${notes()}`;
 }
 
+function guideView() {
+  return `<header><h1>名画ガイド</h1><p class="lead">名画42点と、名所、王たちの物語</p></header>
+    <p class="spoiler">お題の答えにふれる解説があります。名所の章は、年表の灯りをともしてから読むのがおすすめです</p>
+    <ul class="parts">${GUIDE_PARTS.map(([id, img, name, sub]) => `<li><a class="slot row found" href="./guide/index.html#${id}">
+      <span class="thumb"><img src="./guide/img/${img}.jpg" alt=""></span>
+      <span class="cap"><span class="name">${name}</span><span class="sub">${sub}</span></span></a></li>`).join("")}</ul>
+    <section class="save" id="save" aria-label="オフライン用の保存">${saveBox()}</section>`;
+}
+
 function cardView(c, justFound) {
   const s = stateOf(c);
   const head = `<p class="order">${c.order}番目の手がかり</p><h1>${c.place}</h1>`;
@@ -143,6 +196,7 @@ function cardView(c, justFound) {
     <p class="text">${c.text}</p>
     ${c.next ? `<div class="hint"><strong>次の予告</strong><p>${c.next}</p></div>` : ""}
     ${news.map(l => `<button class="mail" data-letter="${l.id}"><strong>秘密の手紙が届きました</strong>2つの場所のつながりが見つかったようです</button>`.replace("2つ", `${l.need.length}つ`)).join("")}
+    <a class="btn more" href="./guide/index.html?from=${c.id}#${GUIDE_LINKS[c.id][0]}"><small>名画ガイドで読む</small>${GUIDE_LINKS[c.id][1]}</a>
     <button class="btn quiet" data-act="undo">未開封に戻す</button>
   </div></article>${canSave ? "" : `<p class="warn">この端末では進み具合を保存できません。</p>`}`;
 }
@@ -170,7 +224,7 @@ function summaryView() {
 function barView() {
   if (screen.name === "tab") {
     const t = (id, label) => `<button class="tab" data-tab="${id}" ${tab === id ? `aria-current="page"` : ""}>${label}</button>`;
-    return t("timeline", "年表") + t("visits", "訪問リスト");
+    return t("timeline", "年表") + t("visits", "訪問リスト") + t("guide", "名画ガイド");
   }
   const back = `<button class="btn" data-act="back">戻る</button>`;
   if (screen.name === "proof") return back + `<button class="btn quiet grow" data-act="skip">仕掛けをとばして開く</button>`;
@@ -188,7 +242,7 @@ function render(opts = {}) {
     screen.name === "proof" ? proofView(c) :
     screen.name === "letter" ? letterView(LETTERS.find(l => l.id === screen.letter)) :
     screen.name === "summary" ? summaryView() :
-    tab === "timeline" ? timelineView() : visitsView();
+    ({ timeline: timelineView, visits: visitsView, guide: guideView })[tab]();
   bar.innerHTML = barView();
   if (opts.top !== undefined) window.scrollTo(0, opts.top);
   if (screen.name === "proof") startProof(c);
@@ -222,6 +276,8 @@ function go(next) {
 }
 
 document.addEventListener("click", e => {
+  // ガイドから端をスワイプして戻ったときも、同じ画面を開けるようにする
+  if (e.target.closest('a[href^="./guide/"]')) return history.replaceState(null, "", screen.name === "card" ? `#card-${screen.id}` : "#guide");
   const b = e.target.closest("button");
   if (!b) return;
   if (b.dataset.open) return go({ name: "card", id: b.dataset.open });
@@ -245,10 +301,18 @@ document.addEventListener("click", e => {
     case "found": return go({ name: "proof", id: screen.id });
     case "skip": return reveal(screen.id);
     case "missed": setState(screen.id, "missed"); return render({ top: 0 });
+    case "save": return saveGuide(showSave);
     case "undo": setState(screen.id, null); hintLevel = 0; return render({ top: 0 });
   }
 });
 
+// 名画ガイドから戻ってきたとき（#guide か #card-カードのid）
+if (location.hash) {
+  const id = location.hash.replace("#card-", "");
+  if (location.hash === "#guide") tab = "guide";
+  else if (cardOf(id) && stateOf(cardOf(id))) screen = { name: "card", id };
+  history.replaceState(null, "", location.pathname + location.search);
+}
 render();
 
 // ---- オフライン対応 ----
@@ -256,7 +320,9 @@ if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("./sw.js").catch(() => {});
   navigator.serviceWorker.ready.then(() => {
     offlineReady = true;
-    const el = document.getElementById("offline");
-    if (el) el.textContent = "オフラインで使えます";
+    showSave();
+    // 年表の保存が終わってから、名画ガイドの画像を保存する
+    saveGuide(showSave);
   });
+  window.addEventListener("online", () => saveGuide(showSave));
 }

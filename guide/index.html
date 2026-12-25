@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121110">
+<title>ルーヴル・オルセー 名画ガイド</title>
+<meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no">
+<link rel="stylesheet" href="./back.css">
+<style>
+:root{--bg:#121110;--card:#1c1a18;--line:#2e2a26;--text:#ece6dc;--sub:#a89f92;--gold:#c9a45c;
+ --c0:#c9a45c;--c1:#c0705a;--c2:#8fa8c8;--c3:#b48ac0;--c4:#7fb8a8;--c5:#d9a441;--c6:#a8a39a;--c7:#d08a6a;--c8:#a9b86e;--c9:#7da7d9;--c10:#c98bb0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.8;font-size:16px}
+.hero{padding:calc(40px + env(safe-area-inset-top)) 20px 28px;text-align:center;border-bottom:1px solid var(--line)}
+.hero p.en{letter-spacing:.3em;color:var(--gold);font-size:12px;margin:0 0 6px}
+.hero h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:600;font-size:clamp(26px,7vw,40px);margin:0;line-height:1.4}
+.hero .lead{color:var(--sub);font-size:14px;margin:12px auto 0;max-width:36em}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:6px;overflow-x:auto;padding:10px 12px;padding-top:calc(10px + env(safe-area-inset-top));background:rgba(18,17,16,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;color:var(--text);text-decoration:none;font-size:14px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;white-space:nowrap}
+nav a.on{background:var(--gold);color:#16130f;border-color:var(--gold);font-weight:600}
+.era{padding:8px 0 24px;scroll-margin-top:60px}
+.era-head{padding:28px 20px 8px;max-width:1100px;margin:0 auto}
+.era-head .period{margin:0;font-size:12px;letter-spacing:.12em;color:var(--ac)}
+.era-head h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:28px;margin:2px 0 8px;border-left:4px solid var(--ac);padding-left:12px;line-height:1.3}
+.era-head .intro{color:var(--sub);font-size:14.5px;margin:0}
+.era4{--ac:var(--c4)}.era5{--ac:var(--c5)}.era0{--ac:var(--c0)}.era1{--ac:var(--c1)}.era2{--ac:var(--c2)}.era3{--ac:var(--c3)}.era6{--ac:var(--c6)}.era7{--ac:var(--c7)}.era8{--ac:var(--c8)}.era9{--ac:var(--c9)}.era10{--ac:var(--c10)}
+.grid{display:grid;grid-template-columns:1fr;gap:20px;padding:16px 14px;max-width:1100px;margin:0 auto}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr;gap:24px;padding:16px 20px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column}
+figure{margin:0;background:#0b0a09;display:flex;align-items:center;justify-content:center;padding:10px 0;border-radius:14px 14px 0 0;position:sticky;top:var(--navh,54px);z-index:3;box-shadow:0 8px 14px -10px rgba(0,0,0,.8)}
+.pic{--mh:44vh;position:relative;width:min(100%,calc(var(--mh) * var(--r)));aspect-ratio:var(--r);cursor:zoom-in;-webkit-tap-highlight-color:transparent}
+@media(min-width:760px){.pic{--mh:58vh}}
+.pic img{display:block;width:100%;height:100%}
+.mk{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:rgba(20,18,16,.72);color:#fff;font:700 14px/1 -apple-system,sans-serif;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:0 1px 6px rgba(0,0,0,.6);transition:transform .2s,background .2s}
+.mk::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.mk.on{background:var(--ac);color:#16130f;border-color:#fff;transform:translate(-50%,-50%) scale(1.35);box-shadow:0 0 0 6px color-mix(in srgb,var(--ac) 45%,transparent),0 0 18px var(--ac)}
+.pic.dim .mk:not(.on){opacity:.45}
+.body{padding:16px 18px 18px}
+.body h3{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;margin:0;line-height:1.45}
+.meta{margin:4px 0 12px;color:var(--ac);font-size:14px}
+.meta span{color:var(--sub);margin:0 2px}
+.bgd{margin-top:0;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:0}
+.bgd summary{padding:12px 0}
+.bgd summary .tag{font-size:12px;padding:2px 10px}
+.bgd p{font-size:15px;color:var(--text)}
+.hint{margin:6px 0 0;font-size:12.5px;color:var(--sub)}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;color:#16130f;background:var(--ac);border-radius:4px;padding:1px 8px}
+.point p{margin:8px 0 0;font-size:15.5px}
+.look{margin-top:4px;border-top:1px solid var(--line);padding-top:12px}
+.look ol{list-style:none;counter-reset:n;margin:8px 0 0;padding:0;display:grid;gap:4px}
+.look li{counter-increment:n;position:relative;padding:8px 8px 8px 44px;font-size:15px;border-radius:10px;}
+.look li.on{background:color-mix(in srgb,var(--ac) 16%,transparent)}
+.look li.on::before{background:var(--ac);color:#16130f}
+.look li::before{content:counter(n);position:absolute;left:8px;top:10px;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--ac);color:var(--ac);font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.look li b{display:block;color:var(--text);font-size:15.5px;margin-bottom:2px}
+details{margin-top:14px;background:#151311;border:1px solid var(--line);border-radius:10px;padding:0 14px}
+summary{cursor:pointer;padding:11px 0;font-size:14px;color:var(--sub);list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--ac);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 10px;font-size:14.5px;color:#d6cfc4}
+.src{display:inline-block;margin-bottom:12px;font-size:13.5px;color:var(--gold)}
+.tl{max-width:1100px;margin:0 auto;padding:24px 20px 8px;scroll-margin-top:60px}
+.museum-en{letter-spacing:.3em;color:var(--ac);font-size:12px;margin:0}
+.tl h2.museum{font-size:32px;margin:2px 0 8px}
+.museum-lead{font-size:14.5px!important;color:var(--text)!important;margin-bottom:22px!important}
+.orsay-band{border-top:1px solid var(--line);margin-top:24px;padding-top:40px}
+nav a.mus{border-color:transparent;color:var(--gold);font-weight:700;padding-left:6px;padding-right:4px}
+nav a.mus.on{background:transparent;color:var(--gold)}
+.tl h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:24px;margin:0 0 4px}
+.tl .note{color:var(--sub);font-size:13.5px;margin:0 0 14px}
+.bars{position:relative;border-left:1px solid var(--line);border-right:1px solid var(--line);padding:4px 0}
+.bar{position:relative;height:30px;margin:6px 0}
+.bar i{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--ac);opacity:.9}
+.bar.ref i{background:#4a443d;opacity:1}
+.bar b{position:absolute;top:50%;transform:translateY(-50%);font-size:13px;font-weight:600;white-space:nowrap;color:#16130f;padding:0 8px}
+.bar.ref b{color:#cfc6b8;font-weight:400}
+.axis{position:relative;height:18px;font-size:12px;color:var(--sub);margin-top:4px}.axis span{position:absolute}.axis span:not(:first-child):not(:last-child){transform:translateX(-50%)}
+.bar b.out{color:var(--ac);padding:0 6px}
+.ev{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:6px;font-size:14px}
+.ev li{display:grid;grid-template-columns:4.2em 1fr;gap:8px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.ev li span{color:var(--gold);font-variant-numeric:tabular-nums}
+.ctx{margin-top:18px;display:grid;gap:14px}
+@media(min-width:900px){.ctx{grid-template-columns:1fr 1fr}}
+.blk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.blk h4{margin:0 0 8px;font-size:15px;color:var(--ac);display:flex;align-items:center;gap:8px}
+.blk h4::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--ac)}
+.blk p{margin:0 0 8px;font-size:15px}.blk p:last-child{margin:0}
+.blk ol{margin:0;padding-left:1.3em;font-size:15px}.blk li{margin-bottom:6px}
+.cmp{font-size:14px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.cmp .row{display:grid;grid-template-columns:4.5em minmax(0,1fr) minmax(0,1fr)}
+.cmp .row>div{padding:8px 8px;border-top:1px solid var(--line);line-height:1.6}
+.cmp .row.head>div{border-top:0;font-weight:700;font-size:12.5px;background:#151311}
+.cmp .k{color:var(--sub);font-size:12.5px;background:#151311}
+.cmp .b{color:#b9b0a3}
+.cmp .a{background:color-mix(in srgb,var(--ac) 10%,transparent)}
+.cmp .head .a{color:var(--ac)}
+.works{margin:20px 0 0;font-size:14px;color:var(--ac);font-weight:600}
+.maps{display:flex;flex-wrap:wrap;gap:8px;margin:-2px 0 14px}
+.maps a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;font-size:13.5px;background:rgba(255,255,255,.04)}
+.maps a:active{background:rgba(255,255,255,.12)}
+.card{scroll-margin-top:calc(var(--navh,54px) + 10px)}
+.rel{margin:0 0 14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.03)}
+.rel ul{list-style:none;margin:8px 0 0;padding:0}
+.rel li{font-size:14px;line-height:1.6;color:var(--sub);margin:6px 0}
+.rel a{color:var(--ac);font-weight:700;text-decoration:none;border-bottom:1px solid currentColor}
+footer{color:var(--sub);font-size:12.5px;padding:24px 20px calc(40px + env(safe-area-inset-bottom));border-top:1px solid var(--line);max-width:1100px;margin:0 auto}
+footer a{color:var(--sub)}
+#lb{position:fixed;inset:0;z-index:50;background:#000;display:none;overscroll-behavior:contain}
+#lb.show{display:block}
+#lb .stage{position:absolute;inset:0;overflow:hidden;touch-action:none;display:flex;align-items:center;justify-content:center;cursor:zoom-in}
+#lb .stage.zoomed{cursor:grab}
+#lb .stage img{display:block;max-width:100vw;max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);transform-origin:50% 50%;will-change:transform;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none;pointer-events:none}
+#lb .stage.anim img{transition:transform .25s ease}
+#lb .cap{position:absolute;left:0;right:0;bottom:calc(12px + env(safe-area-inset-bottom));margin:0;padding:0 16px;text-align:center;color:#ddd;font-size:14px;pointer-events:none}
+#lb .cap small{display:block;color:#999;font-size:12px;margin-top:2px}
+#lb .zbar{position:absolute;top:calc(10px + env(safe-area-inset-top));left:12px;display:flex;gap:8px;z-index:2}
+#lb .zbar button,#lb button.x{background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:999px;width:44px;height:44px;font-size:22px;line-height:1;display:flex;align-items:center;justify-content:center}
+#lb button.x{position:absolute;z-index:2;top:calc(10px + env(safe-area-inset-top));right:12px}
+#top{position:fixed;z-index:20;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));width:46px;height:46px;border-radius:50%;background:var(--gold);color:#16130f;border:0;font-size:20px;opacity:0;pointer-events:none;transition:.2s;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+#top.show{opacity:1;pointer-events:auto}
+</style>
+</head>
+<body>
+<div class="hero">
+  <p class="en">LOUVRE · ORSAY · PARIS</p>
+  <h1>ルーヴル・オルセー名画と<br>パリの名所ガイド</h1>
+  <p class="lead">ルーヴル美術館（ルネサンス〜ロマン主義）とオルセー美術館（印象派・後期印象派）の6つの様式について、時代背景と前の様式からの変化を解説し、代表作を7点ずつ、作品の背景と絵の中で注目したい3つのポイントとともに紹介します。後半では、パリ中心部の名所11か所を建築の時代ごとに紹介し、最後にこれらの作品や名所に関わったフランスの王・皇帝10人を年代順に紹介します。画像をタップすると拡大画面が開き、ピンチやダブルタップでズームできます。</p>
+</div>
+<nav id="nav"><a class="mus" href="#louvre">ルーヴル</a><a href="#renaissance">ルネサンス</a><a href="#baroque">バロック</a><a href="#neoclassicism">新古典主義</a><a href="#romanticism">ロマン主義</a><a class="mus" href="#orsay">オルセー</a><a href="#impressionism">印象派</a><a href="#postimpressionism">後期印象派</a><a class="mus" href="#paris">パリの名所</a><a href="#paris-old">中世〜王政の建築</a><a href="#paris-modern">革命後〜現代の建築</a><a class="mus" href="#kings">王たち</a><a href="#kings-medieval">中世〜ルネサンス</a><a href="#kings-bourbon">ブルボン朝</a><a href="#kings-modern">革命後の君主</a></nav>
+<main><section class="tl era0" id="louvre">
+<p class="museum-en">MUSÉE DU LOUVRE</p>
+<h2 class="museum">ルーヴル美術館</h2>
+<p class="note museum-lead">12世紀の城塞に始まり、フランス王の宮殿を経て、1793年に美術館となった。古代から1848年までの美術を所蔵しており、絵画部門ではルネサンスからロマン主義までの流れをたどれる。</p>
+<h2>4つの様式の流れ</h2>
+<p class="note">年代はおおよその目安です。様式の名前は後の時代の研究者が付けた区分なので、新古典主義とロマン主義のように同じ時期に並んで対立していたものもあります（灰色は今回取り上げていない様式）。</p>
+<div class="bars">
+<div class="bar era0"><i style="left:0%;width:44.4%"></i><b style="left:0%">ルネサンス</b></div>
+<div class="bar ref"><i style="left:26.7%;width:17.8%"></i><b style="left:26.7%">マニエリスム</b></div>
+<div class="bar era1"><i style="left:44.4%;width:33.3%"></i><b style="left:44.4%">バロック</b></div>
+<div class="bar ref"><i style="left:71.1%;width:11.1%"></i><b style="left:71.1%">ロココ</b></div>
+<div class="bar era2"><i style="left:80%;width:15.6%"></i><b class="out" style="right:calc(20% + 2px)">新古典主義</b></div>
+<div class="bar era3"><i style="left:88.9%;width:11.1%"></i><b class="out" style="right:calc(11.1% + 2px)">ロマン主義</b></div>
+</div>
+<div class="axis"><span style="left:0.0%">1400</span><span style="left:22.2%">1500</span><span style="left:44.4%">1600</span><span style="left:66.7%">1700</span><span style="left:88.9%">1800</span></div>
+<ul class="ev">
+<li><span>1435</span>アルベルティ『絵画論』で線遠近法を理論化</li>
+<li><span>1453</span>コンスタンティノープル陥落。ギリシアの学者がイタリアへ</li>
+<li><span>1516</span>フランソワ1世がレオナルドをフランスに招く</li>
+<li><span>1517</span>ルターの宗教改革が始まる</li>
+<li><span>1545</span>トリエント公会議（〜1563年）。カトリック改革へ</li>
+<li><span>1648</span>オランダ独立の承認。フランス王立絵画彫刻アカデミー設立</li>
+<li><span>1748</span>ポンペイの発掘が始まり、古代ブームに</li>
+<li><span>1789</span>フランス革命</li>
+<li><span>1793</span>ルーヴルが美術館として一般公開される</li>
+<li><span>1804</span>ナポレオンが皇帝に即位</li>
+<li><span>1819</span>ジェリコー『メデューズ号の筏』をサロンに出品</li>
+<li><span>1830</span>七月革命（ドラクロワ『民衆を導く自由の女神』の題材）</li>
+</ul>
+</section><section id="renaissance" class="era era0">
+<header class="era-head"><p class="period">1400年頃〜1600年頃</p><h2>ルネサンス</h2><p class="intro">古代ギリシア・ローマの再生をめざし、遠近法・解剖学・油彩技法で「現実らしさ」と理想美を両立させた時代。イタリアを中心に、宗教画に加えて肖像画や神話画が広がった。</p><div class="ctx">
+<div class="blk"><h4>時代背景</h4><p>フィレンツェ・ヴェネツィアなどイタリアの都市国家が、毛織物業・銀行業・地中海交易で大きな富を蓄えた。メディチ家のような銀行家や教会、ギルド（同業組合）が芸術家に競って制作を依頼し、パトロンの存在が芸術の発展を支えた。</p><p>ペトラルカ以来の「人文主義」がギリシア・ローマの古典を読み直し、「人間とは何か」を問うた。1453年のコンスタンティノープル陥落でビザンツの学者がイタリアへ移り、同じ頃に始まった活版印刷が知識の広がりを加速させた。</p></div>
+<div class="blk"><h4>ゴシック（中世）との違い</h4>
+<div class="cmp"><div class="row head"><div class="k"></div><div class="b">ゴシック（中世）</div><div class="a">この様式</div></div><div class="row"><div class="k">背景</div><div class="b">金地の平らな背景</div><div class="a">風景や建築が奥へ広がる空間</div></div><div class="row"><div class="k">空間</div><div class="b">重要な人物ほど大きく描く（象徴の大きさ）</div><div class="a">線遠近法で、見たとおりの大きさに描く</div></div><div class="row"><div class="k">人体</div><div class="b">衣に包まれた、平面的で様式化された姿</div><div class="a">解剖学にもとづく、量感のある自然な身体</div></div><div class="row"><div class="k">主題</div><div class="b">ほぼ宗教画のみ。神が中心</div><div class="a">宗教画に加え、肖像画や神話画も。人間が中心</div></div><div class="row"><div class="k">技法</div><div class="b">テンペラ・フレスコ</div><div class="a">油彩が広まり（北方から伝来）、微妙な陰影と光沢が出せるようになった</div></div></div></div>
+<div class="blk"><h4>変化のきっかけ</h4><ol><li>14世紀初めにジョットが、人物に重さと感情を与えて先駆けとなった。</li><li>1410年代にブルネレスキが線遠近法を実証し、アルベルティが『絵画論』（1435年）で理論にまとめた。マザッチョはそれを絵画で実践した。</li><li>古代の遺跡や彫刻を研究し、「古代を手本に自然を観察する」という方法が共有された。</li></ol></div>
+<div class="blk"><h4>その後の流れ</h4><p>1500年前後のレオナルド・ミケランジェロ・ラファエロで頂点（盛期ルネサンス）を迎え、ヴェネツィアではティツィアーノらが「線より色彩」の伝統を築いた。1527年のローマ劫掠の後は、引き伸ばした人体や不安定な構図を好むマニエリスムへ移る。フランソワ1世がレオナルドをフランスへ招き（1516年）、『モナ・リザ』が王家のコレクションに入ったことが、のちのルーヴル美術館の出発点となった。</p></div>
+</div><p class="works">ルーヴルで見るルネサンスの名品 ↓</p></header>
+<div class="grid"><article class="card" id="renaissance-0">
+  <figure><div class="pic" style="--r:0.6691" data-title="モナ・リザ" role="button" tabindex="0" aria-label="モナ・リザを拡大"><img src="img/p01.jpg" alt="モナ・リザ（レオナルド・ダ・ヴィンチ）" width="736" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>モナ・リザ</h3>
+    <p class="meta">レオナルド・ダ・ヴィンチ<span>・</span>1503〜1519年頃</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>モデルは、フィレンツェの絹織物商フランチェスコ・デル・ジョコンドの妻リザ・ゲラルディーニとする説が有力。レオナルドは完成した絵を依頼主に渡さず、晩年まで手元に置いて手を加え続け、フランスにも持って行った。死後にフランス王家のものとなり、1911年にルーヴルから盗まれた事件で一躍世界的に有名になった。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>口元と目尻</b>輪郭線を引かずに、色の境目を煙のようにぼかす「スフマート」で描かれている。口角と目尻がはっきりしないため、見る距離や視線の位置によって微笑んでいるようにも、真顔にも見える。</li><li><b>背景の風景</b>左側の地平線は低く、右側は高い。左右がつながっていないことで、人物が不思議に浮かび上がって見える。遠くの山ほど青くかすむ「空気遠近法」にも注目したい。</li><li><b>重ねた両手</b>体を斜めに向け、両手を軽く重ねた半身像。手の位置が三角形（ピラミッド型）の構図の土台になっていて、安定感を生んでいる。この構図は、その後の肖像画の手本になった。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『モナ・リザ』（伊: La Gioconda、仏: La Joconde、英: Mona Lisa）は、イタリアの美術家レオナルド・ダ・ヴィンチが描いた油彩画。上半身のみが描かれた女性の肖像画で、「世界でもっとも知られた、もっとも見られた、もっとも書かれた、もっとも歌われた、もっともパロディ作品が作られた美術作品」といわれている。 ポプラ板に油彩で描かれた板絵で、1503年から1506年に制作されたと考えられている。もともとはフランス王フランソワ1世が購入した作品だが、現在はフランスの国有財産であり、パリのルーヴル美術館が常設展示をしている。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%8A%E3%83%BB%E3%83%AA%E3%82%B6" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="renaissance-1">
+  <figure><div class="pic" style="--r:0.6300" data-title="岩窟の聖母" role="button" tabindex="0" aria-label="岩窟の聖母を拡大"><img src="img/p02.jpg" alt="岩窟の聖母（レオナルド・ダ・ヴィンチ）" width="693" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>岩窟の聖母</h3>
+    <p class="meta">レオナルド・ダ・ヴィンチ<span>・</span>1483〜1486年頃</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1483年、ミラノの「無原罪の御宿り信心会」が礼拝堂の祭壇画として注文した。報酬をめぐって注文主ともめたため、のちにもう1点（現在ロンドンのナショナル・ギャラリー所蔵）が描かれたとする説が有力で、ルーヴル版の方が先に描かれたと考えられている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>右の天使の指さし</b>天使が幼い洗礼者ヨハネを指さしながら、視線をこちらに向けている。見る人を絵の中の物語へ招き入れる「案内役」になっている。ロンドン版では、この指さしが描かれていない。</li><li><b>手の連なり</b>聖母の左手は幼子イエスの頭上にかざされ、イエスは右手でヨハネを祝福し、ヨハネは手を合わせて祈っている。手から手へ視線が回るように計算されている。</li><li><b>光輪のない人物と洞窟の光</b>ルーヴル版の人物には光輪（頭の後ろの輪）がない。人物は暗い洞窟から自然な光で浮かび上がり、岩の地層や足元の植物は地質学・植物学的に正確に描かれている。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『岩窟の聖母』（がんくつのせいぼ、伊: Vergine delle Rocce）は、盛期ルネサンスを代表するイタリア人芸術家レオナルド・ダ・ヴィンチが描いた絵画。ほぼ同じ構図、構成で描かれた2点の作品があり、最初に描かれたといわれるヴァージョンはパリのルーヴル美術館（以下「ルーヴル・ヴァージョン」）が、後に描かれたといわれるヴァージョンはロンドンのナショナル・ギャラリー（以下「ロンドン・ヴァージョン」）が、それぞれ所蔵している。両ヴァージョンともに高さが約 2 m という大きな作品であり、油彩で描かれている。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%AA%9F%E3%81%AE%E8%81%96%E6%AF%8D" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="renaissance-2">
+  <figure><div class="pic" style="--r:0.6491" data-title="美しき女庭師" role="button" tabindex="0" aria-label="美しき女庭師を拡大"><img src="img/p03.jpg" alt="美しき女庭師（ラファエロ・サンティ）" width="714" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>美しき女庭師</h3>
+    <p class="meta">ラファエロ・サンティ<span>・</span>1507〜1508年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>フィレンツェ時代のラファエロが、レオナルドから学んだ構図を自分のものにした聖母子像。シエナの貴族のために描かれたとされ、のちにフランス王室のコレクションに入った。題名は、草花の中に座る聖母の姿から後世に付けられた愛称である。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>三角形の構図</b>聖母の頭を頂点に、左下のイエスと右下のヨハネを底辺とする三角形の中に、3人がきれいに収まっている。レオナルドの影響を受けつつ、より穏やかで分かりやすい調和を生んでいる。</li><li><b>交わる視線</b>聖母と幼子イエスは静かに見つめ合い、ひざまずいたヨハネはイエスを見上げている。視線のやり取りで、3人の親密な関係が伝わる。</li><li><b>足元の草花と遠くの湖</b>前景の草花は一本一本細かく描かれ、遠くの湖と町は青くかすんでいる。手前と奥の描き分けで、広い空間を感じさせる。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『美しき女庭師』（うつくしきおんなにわし、仏: La Belle Jardinière、英: La Belle Jardinière）は、イタリアの画家ラファエロ・サンティにより1507年 - 1508年に描かれた絵画である。 『画家・彫刻家・建築家列伝』を著したジョルジョ・ヴァザーリを信ずるとするなら、ラファエロは、1508年にローマに発つ前にこの絵画を未完のまま残し、弟子が完成させたということであるが、フィレンツェ時代のラファエロの総決算が示されている傑作である。作品はパリにあるルーヴル美術館に所蔵されている。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E7%BE%8E%E3%81%97%E3%81%8D%E5%A5%B3%E5%BA%AD%E5%B8%AB" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="renaissance-3">
+  <figure><div class="pic" style="--r:1.4726" data-title="カナの婚宴" role="button" tabindex="0" aria-label="カナの婚宴を拡大"><img src="img/p04.jpg" alt="カナの婚宴（パオロ・ヴェロネーゼ）" width="1100" height="747" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>カナの婚宴</h3>
+    <p class="meta">パオロ・ヴェロネーゼ<span>・</span>1562〜1563年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ヴェネツィアのサン・ジョルジョ・マッジョーレ修道院の食堂の壁を飾るために描かれた。1797年にナポレオン軍が戦利品として持ち去り、1815年の美術品返還の際も、大きすぎて運べないことなどを理由にパリに残された。現在は『モナ・リザ』と同じ部屋の、向かいの壁に掛かっている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>中央のイエスと聖母</b>130人以上が騒ぐ宴の真ん中で、イエスだけが正面を向き、静かに座っている。周りの華やかさとの対比が、奇跡の主役を際立たせている。</li><li><b>手前の楽士たち</b>中央手前で演奏する楽士たちは、画家本人たちの肖像だと伝えられる。白い服でヴィオラを弾くのがヴェロネーゼ、赤い服でコントラバスを弾くのがティツィアーノとされる。</li><li><b>右手前のワイン</b>壺からワインを注ぐ給仕や、グラスを持ち上げて色を確かめる男性がいる。水がワインに変わった奇跡を、宴の小さな場面として描いている。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>『カナの婚宴』は、ヴェネツィアの画家パオロ・ヴェロネーゼが1563年に完成させた巨大な油彩画。もとはヴェネツィアのサン・ジョルジョ・マッジョーレ修道院の食堂のために描かれたが、1797年にナポレオン軍が持ち去り、現在はルーヴル美術館が所蔵している。ルーヴルのコレクションで最も大きな絵画である。</p><a class="src" href="https://en.wikipedia.org/wiki/The_Wedding_at_Cana_(Veronese)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="renaissance-4">
+  <figure><div class="pic" style="--r:1.2415" data-title="田園の奏楽" role="button" tabindex="0" aria-label="田園の奏楽を拡大"><img src="img/p05.jpg" alt="田園の奏楽（ティツィアーノ（またはジョルジョーネ））" width="1100" height="886" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>田園の奏楽</h3>
+    <p class="meta">ティツィアーノ（またはジョルジョーネ）<span>・</span>1509年頃</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ヴェネツィア派の作品で、作者はジョルジョーネかティツィアーノかで長く議論されてきた。現在は若いティツィアーノの作品とする説が多い。のちにルイ14世のコレクションに入った。物語の出典がはっきりしない「詩的な絵画」で、見る人に解釈を委ねている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>服を着た男と裸の女</b>男性2人は当時の服装をしているのに、女性2人は裸。女性は男性たちには見えていない詩の女神（ミューズ）や、自然の精ではないかという解釈がある。</li><li><b>水と笛</b>左の女性はガラスの水差しで石の水盤に水を注ぎ、手前の女性は笛を持っている。詩や音楽が生まれる霊感を表すと読まれている。</li><li><b>やわらかな光と風景</b>輪郭線ではなく色と光で形を描くのがヴェネツィア派の特徴。夕暮れのような暖かい光が、奥の羊飼いや木々までを包んでいる。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『田園の奏楽』（でんえんのそうがく（伊: Concerto campestre、仏: Le Concert champêtre））は、ルネサンス盛期のイタリア人画家ティツィアーノあるいはその師ジョルジョーネが、1509年ごろに描いた絵画。パリのルーヴル美術館が所蔵しており、現代の学説ではティツィアーノの作品とされることが多い。日本では『田園の合奏』と呼ばれることがあるほか、ルーヴル美術館の日本語サイトでは『詩的な世界』という題名がつけられている。 印象派の巨匠エドゥアール・マネはルーヴル美術館でこの作品を目にし、1863年に『田園の奏楽』に着想を得た『草上の昼食』を描いた。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E7%94%B0%E5%9C%92%E3%81%AE%E5%A5%8F%E6%A5%BD" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="renaissance-5">
+  <figure><div class="pic" style="--r:0.7555" data-title="聖アンナと聖母子" role="button" tabindex="0" aria-label="聖アンナと聖母子を拡大"><img src="img/p52.jpg" alt="聖アンナと聖母子（レオナルド・ダ・ヴィンチ）" width="831" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>聖アンナと聖母子</h3>
+    <p class="meta">レオナルド・ダ・ヴィンチ<span>・</span>1501〜1519年頃（未完成）</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>聖母マリアの母である聖アンナ、マリア、幼いイエスの三世代を描いた作品。レオナルドが長い年月をかけて手を入れ続け、未完成のまま残した。注文主ははっきりせず、フランス王ルイ12世とする説や、フィレンツェのサンティッシマ・アンヌンツィアータ聖堂の祭壇画とする説がある。2008年には、絵の裏側から馬の頭などの素描が見つかり、レオナルド本人が描いた可能性が高いと発表された。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>つながり合う三世代</b>聖アンナの膝にマリアが座り、マリアはイエスに手を伸ばし、イエスは子羊をつかむ。頭から頭へ、右下に流れる斜めの線をたどると、3人が一つのかたまりとして組み立てられているのが分かる。</li><li><b>子羊が示す運命</b>子羊は、のちにイエスが十字架で犠牲になることの象徴。マリアの手は、わが子を子羊から引き離そうとしているように見える。ほほえましい場面に、悲しい未来が重ねられている。</li><li><b>青くかすむ山々</b>遠くの山ほど青く淡く描く「空気遠近法」が使われている。『モナ・リザ』の背景と見比べると、同じ画家の自然の見方がよく分かる。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『聖アンナと聖母子』（せいアンナとせいぼし、（伊: Sant&#x27;Anna, la Vergine e il Bambino con l&#x27;agnellino、仏: La Vierge, l’Enfant Jésus et sainte Anne）は、ルネサンス期の芸術家レオナルド・ダ・ヴィンチが1508年ごろに描いた絵画。聖母マリアと幼児キリスト、そしてマリアの母聖アンナが油彩で描かれた板絵で、パリのルーヴル美術館が所蔵している。自身が将来遭遇する受難の象徴である生贄の子羊をしっかりと手でつかむキリストと、それをたしなめようとしているマリアの姿が描かれている。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E8%81%96%E3%82%A2%E3%83%B3%E3%83%8A%E3%81%A8%E8%81%96%E6%AF%8D%E5%AD%90" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="renaissance-6">
+  <figure><div class="pic" style="--r:0.8036" data-title="バルダッサーレ・カスティリオーネの肖像" role="button" tabindex="0" aria-label="バルダッサーレ・カスティリオーネの肖像を拡大"><img src="img/p53.jpg" alt="バルダッサーレ・カスティリオーネの肖像（ラファエロ・サンティ）" width="884" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>バルダッサーレ・カスティリオーネの肖像</h3>
+    <p class="meta">ラファエロ・サンティ<span>・</span>1514〜1515年頃</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ルネサンスを代表する肖像画の一つ。モデルは画家の友人で、外交官・人文主義者のカスティリオーネ。理想の宮廷人の振る舞いを説いた『宮廷人』の著者で、努力の跡を見せない優雅さ「スプレッツァトゥーラ」という言葉を広めた。家族と離れてローマで暮らした彼は、妻と息子がこの肖像画を見て自分の不在を慰める様子を詩に書いている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>『モナ・リザ』と似た構え</b>体を斜めに向け、手を前で組み、三角形にまとまる構図は、『モナ・リザ』への敬意と考えられている。同じ美術館の中で見比べられる。</li><li><b>黒・灰色・白だけの装い</b>派手な色はなく、暗い上着、灰色の毛皮、胸元の白いシャツだけでまとめている。抑えた色の中で、毛皮の柔らかな光り方に画家の腕前が表れている。</li><li><b>静かなまなざし</b>ほぼ正面を向いた青い目が、見る人をまっすぐ見つめる。背景に何も描かれていないため、視線は自然に顔へ集まる。地位よりも人柄を伝える肖像画だ。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『バルダッサーレ・カスティリオーネの肖像』（バルダッサーレ・カスティリオーネのしょうぞう、仏: Portrait de Baldassare Castiglione、英: Portrait of Baldassare Castiglione）は、イタリアの盛期ルネサンスの巨匠、ラファエロが1514-1515年ごろに描いた油彩画である。おそらく画家の最も優れた肖像画というだけでなく、ルネサンスの偉大な肖像画の1つと見なされており、永続的な影響力を持っている。モデルの人物は、ラファエロの友人で盛期ルネサンスの紳士の典型と考えられている、外交官かつ人文主義者のバルダッサーレ・カスティリオーネである。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%80%E3%83%83%E3%82%B5%E3%83%BC%E3%83%AC%E3%83%BB%E3%82%AB%E3%82%B9%E3%83%86%E3%82%A3%E3%83%AA%E3%82%AA%E3%83%BC%E3%83%8D%E3%81%AE%E8%82%96%E5%83%8F" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article></div></section><section id="baroque" class="era era1">
+<header class="era-head"><p class="period">1600年頃〜1750年頃</p><h2>バロック</h2><p class="intro">光と影の強いコントラスト、劇的な動き、感情に訴える表現が特徴。カトリック改革の宗教画から、オランダの市民向けの静かな風俗画まで、表現の幅が大きく広がった。</p><div class="ctx">
+<div class="blk"><h4>時代背景</h4><p>ルターの宗教改革（1517年）に対し、カトリック教会はトリエント公会議（1545〜63年）で巻き返しを図った。宗教画には「信者の心を動かし、教えを分かりやすく伝える」役割が求められた。</p><p>ルイ14世に代表される絶対王政の時代で、宮殿や王の肖像には権力を見せつける壮麗さが求められた。一方、スペインから独立したオランダ（1648年に承認）では、豊かな市民が絵画の主な買い手になった。三十年戦争（1618〜48年）やガリレオらの科学革命も、この時代の出来事である。</p></div>
+<div class="blk"><h4>ルネサンス（およびマニエリスム）との違い</h4>
+<div class="cmp"><div class="row head"><div class="k"></div><div class="b">ルネサンス（およびマニエリスム）</div><div class="a">この様式</div></div><div class="row"><div class="k">構図</div><div class="b">三角形・左右対称で安定</div><div class="a">対角線や渦巻きで、動きと奥行きを強調</div></div><div class="row"><div class="k">光</div><div class="b">画面全体に均等な光</div><div class="a">暗闇から強い光が差す明暗法（キアロスクーロ）</div></div><div class="row"><div class="k">瞬間</div><div class="b">静かで永遠に続くような場面</div><div class="a">物語が最も劇的に動く一瞬</div></div><div class="row"><div class="k">輪郭</div><div class="b">はっきりした線で形を閉じる</div><div class="a">筆触と色の塊で形が溶け合う</div></div><div class="row"><div class="k">見る人</div><div class="b">離れて調和を眺める</div><div class="a">感情を揺さぶられ、場面に引き込まれる</div></div></div></div>
+<div class="blk"><h4>変化のきっかけ</h4><ol><li>1600年頃ローマでカラヴァッジョが、実在の庶民をモデルにした生々しい写実と強い明暗で宗教画を一変させた。</li><li>マニエリスムの技巧的で知的な表現への反発から、カラッチ一族が自然な観察とルネサンスの古典的な構図を両立させようとした。</li><li>宗派の違いが表現を分けた。カトリック圏（イタリア・スペイン・フランドル）では祭壇画や宮廷画が壮麗になり（ルーベンス）、宗教画を飾らなくなったプロテスタントのオランダでは、風俗画・風景画・静物画・肖像画が市場で売られた（フェルメール、レンブラント）。</li></ol></div>
+<div class="blk"><h4>その後の流れ</h4><p>フランスでは1648年に王立絵画彫刻アカデミーが設立され、プッサンに代表される理知的な古典主義が規範となった。アカデミーでは17世紀末に「素描（線）を重んじるプッサン派」と「色彩を重んじるルーベンス派」が論争した。18世紀前半には、宮廷から貴族のサロンへ舞台が移り、軽やかで甘美なロココ（ヴァトー、ブーシェ、フラゴナール）が流行する。新古典主義が直接反発したのはこのロココである。</p></div>
+</div><p class="works">ルーヴルで見るバロックの名品 ↓</p></header>
+<div class="grid"><article class="card" id="baroque-0">
+  <figure><div class="pic" style="--r:0.6618" data-title="聖母の死" role="button" tabindex="0" aria-label="聖母の死を拡大"><img src="img/p06.jpg" alt="聖母の死（カラヴァッジョ）" width="728" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>聖母の死</h3>
+    <p class="meta">カラヴァッジョ<span>・</span>1601〜1606年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ローマのサンタ・マリア・デッラ・スカラ教会の礼拝堂のために描かれたが、聖母の描き方が品位に欠けるとして受け取りを拒否された。当時宮廷画家としてイタリアにいたルーベンスが勧めて、マントヴァ公が購入した。その後、イングランド王チャールズ1世のコレクションを経て、ルイ14世の所蔵となった。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>聖母の体</b>腹部はふくらみ、むき出しの足を投げ出し、髪も乱れている。天に昇る栄光の聖母ではなく、ひとりの人間の死として描かれている。頭の上の光輪は、ごく細い線だけ。</li><li><b>天井の赤い幕</b>画面の上部を、大きな赤い布が覆っている。劇場の幕のように場面を閉じ、聖母の赤い服と響き合って、悲しみの空間をつくっている。</li><li><b>光に浮かぶ人々</b>左上から差す強い光が、嘆く使徒たちの禿げ頭や手を照らし出す。手前ではマグダラのマリアがうつむいて泣き、その脇には遺体を清めるための銅の洗面器が置かれている。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『聖母の死』（せいぼのし、伊: La Morte della Vergine, 仏: La Mort de la Vierge, 英: The Death of the Virgin）は、イタリアのバロック期の画家ミケランジェロ・メリージ・ダ・カラヴァッジョが1601年から1606年に制作した絵画である。油彩。カラヴァッジョの代表作の1つで、聖母の死を主題としている。サンタ・マリア・デッラ・スカラ教会の礼拝堂のために制作されたが、品位に欠けるとして物議をかもし、最終的にピーテル・パウル・ルーベンスの勧めでマントヴァ公爵ヴィンチェンツォ1世・ゴンザーガによって購入された。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E8%81%96%E6%AF%8D%E3%81%AE%E6%AD%BB_(%E3%82%AB%E3%83%A9%E3%83%B4%E3%82%A1%E3%83%83%E3%82%B8%E3%83%A7)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="baroque-1">
+  <figure><div class="pic" style="--r:0.8718" data-title="レースを編む女" role="button" tabindex="0" aria-label="レースを編む女を拡大"><img src="img/p07.jpg" alt="レースを編む女（ヨハネス・フェルメール）" width="959" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>レースを編む女</h3>
+    <p class="meta">ヨハネス・フェルメール<span>・</span>1669〜1670年頃</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>オランダのデルフトで活動したフェルメールの晩年の作品。家庭で働く女性は、当時のオランダで勤勉や家庭の美徳を表す主題だった。19世紀にはルノワールが、世界で最も美しい絵の一つと称えたと伝えられる。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>手元の針と糸</b>画面のなかで焦点が合っているのは、2本のボビンと、ピンに掛けてぴんと張った白い糸だけ。見る人の目も自然と手元に集まる。</li><li><b>手前の赤と白の糸</b>左手前の裁縫用のクッションから、赤と白の糸が垂れている。絵具が流れたようにぼかされ、カメラのピンぼけのような効果を生んでいる。</li><li><b>黄色の服と小さな本</b>黄色の服と青いクッションの組み合わせは、フェルメールが好んだ配色。左下の小さな本は聖書とされ、女性の信心深さを暗示している。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『レースを編む女』（レースをあむおんな、蘭: De kantwerkster、仏: La Dentellière）は、オランダ黄金時代の画家ヨハネス・フェルメールが1669年から1670年ごろに描いた絵画。キャンバスに油彩で描かれた作品で、パリのルーヴル美術館が所蔵している。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%BC%E3%82%B9%E3%82%92%E7%B7%A8%E3%82%80%E5%A5%B3" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="baroque-2">
+  <figure><div class="pic" style="--r:0.7945" data-title="マリー・ド・メディシスの生涯（マルセイユ上陸）" role="button" tabindex="0" aria-label="マリー・ド・メディシスの生涯（マルセイユ上陸）を拡大"><img src="img/p08.jpg" alt="マリー・ド・メディシスの生涯（マルセイユ上陸）（ピーテル・パウル・ルーベンス）" width="874" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>マリー・ド・メディシスの生涯（マルセイユ上陸）</h3>
+    <p class="meta">ピーテル・パウル・ルーベンス<span>・</span>1622〜1625年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1600年、フィレンツェのメディチ家出身のマリーが、フランス王アンリ4世と結婚するためにマルセイユに上陸した場面。息子ルイ13世と対立していた王妃が自分の立場を正当化するために注文した連作で、平凡な出来事も神話の神々を交えて壮大に描かれている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>下の海の精たち</b>画面の下では、海の精ネレイデスたちと海の神々が、綱で船を岸につなぎとめている。水にぬれた豊かな肉体と、肌の照り返しの表現はルーベンスの真骨頂。</li><li><b>王妃を迎える人々</b>船から渡り板を下りるマリーを、青地に金のユリの紋章のマントを着た「フランス」の擬人像が両手を広げて迎えている。船の上にはメディチ家の紋章が見える。</li><li><b>空を飛ぶ名声の女神</b>上空では名声の女神ファーマが2本のラッパを吹き、王妃の到着を告げている。地上・海・空の三層で、出来事を神話の世界へ高めている。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『マリー・ド・メディシスの生涯』（マリー・ド・メディシスのしょうがい、仏: Cycle de Marie de Médicis）は、フランドルの画家ピーテル・パウル・ルーベンスが描いた24点の連作絵画の総称。フランス王アンリ4世妃のマリー・ド・メディシスが、パリのリュクサンブール宮殿改修時の装飾絵画として、1621年秋にルーベンスに制作を依頼した作品群である。1622年初頭に正式な絵画制作契約が結ばれ、マリーの娘アンリエット・マリーの結婚式に間に合うように制作が進められた。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%89%E3%83%BB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%B7%E3%82%B9%E3%81%AE%E7%94%9F%E6%B6%AF" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="baroque-3">
+  <figure><div class="pic" style="--r:0.7718" data-title="狩場のチャールズ1世" role="button" tabindex="0" aria-label="狩場のチャールズ1世を拡大"><img src="img/p09.jpg" alt="狩場のチャールズ1世（アンソニー・ヴァン・ダイク）" width="849" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>狩場のチャールズ1世</h3>
+    <p class="meta">アンソニー・ヴァン・ダイク<span>・</span>1635年頃</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ヴァン・ダイクはルーベンスの工房で学び、1632年にイングランドの宮廷画家となった。描かれたチャールズ1世は、のちにピューリタン革命で処刑される（1649年）。この絵は18世紀にフランスへ渡り、ルイ16世が購入して王室コレクションに入った。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>見下ろす王のポーズ</b>王は腰に手をあて、杖をついて振り返り、見る人を見下ろしている。低い位置から見上げる構図で、背が低かったとされる王を堂々と見せている。</li><li><b>頭を垂れる馬</b>右の馬は、王にお辞儀をするように頭を下げている。家臣だけでなく、自然までもが王に従っているように見える。</li><li><b>鎧も王冠もない装い</b>銀色に光るサテンの上着とつば広の帽子だけで、権力の象徴は何も描かれていない。それでも洗練された布地の質感と気品で、王であることが伝わる。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>『狩場のチャールズ1世』（仏題 Le Roi à la chasse）は、アンソニー・ヴァン・ダイクが1635年頃に描いた、イングランド王チャールズ1世の油彩の肖像画で、ルーヴル美術館の所蔵。王は平服で、狩りの途中に休んでいるかのように馬のかたわらに立っている。ルーヴルはこの姿を「紳士らしい気楽さと王としての自信との、繊細な折り合い」と表現している。</p><a class="src" href="https://en.wikipedia.org/wiki/Charles_I_at_the_Hunt" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="baroque-4">
+  <figure><div class="pic" style="--r:0.9973" data-title="ダヴィデ王の手紙を手にしたバテシバ" role="button" tabindex="0" aria-label="ダヴィデ王の手紙を手にしたバテシバを拡大"><img src="img/p10.jpg" alt="ダヴィデ王の手紙を手にしたバテシバ（レンブラント・ファン・レイン）" width="1097" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ダヴィデ王の手紙を手にしたバテシバ</h3>
+    <p class="meta">レンブラント・ファン・レイン<span>・</span>1654年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>モデルは、レンブラントの内縁の妻ヘンドリッキエ・ストッフェルスとされる。この絵が描かれた1654年、彼女はレンブラントの子を身ごもり、未婚のまま同居していることで教会から呼び出しを受けていた。ほぼ等身大の裸婦像で、レンブラントの作品の中でも特に名高い。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>うつむく表情</b>彼女は視線を落とし、考え込んでいる。王に呼ばれる喜びではなく、夫を裏切ることになる迷いと悲しみが表情に表れている。</li><li><b>右手の手紙</b>ダヴィデ王そのものは描かれず、右手に握られた白い手紙だけで物語を伝えている。手紙は画面の中で目を引く明るい点になっている。</li><li><b>理想化しない体</b>古代彫刻のような理想の体型ではなく、生身の女性の体として描かれている。足を洗う侍女と、厚く塗り重ねた絵具の質感にも注目したい。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>『ダヴィデ王の手紙を手にしたバテシバ』は、オランダの画家レンブラントが1654年に完成させた油彩画。旧約聖書サムエル記下11章の、ダヴィデ王が水浴するバテシバを見て心を奪われる場面を描く。官能的でありながら、彼女への共感にも満ちた表現になっている。</p><a class="src" href="https://en.wikipedia.org/wiki/Bathsheba_at_Her_Bath_(Rembrandt)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="baroque-5">
+  <figure><div class="pic" style="--r:1.3784" data-title="ダイヤのエースを持ついかさま師" role="button" tabindex="0" aria-label="ダイヤのエースを持ついかさま師を拡大"><img src="img/p54.jpg" alt="ダイヤのエースを持ついかさま師（ジョルジュ・ド・ラ・トゥール）" width="1100" height="798" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ダイヤのエースを持ついかさま師</h3>
+    <p class="meta">ジョルジュ・ド・ラ・トゥール<span>・</span>1636〜1638年頃</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>裕福な若者が、ぐるになった3人にカードゲームでだまされようとしている場面。ルーヴルは1972年にこの作品を購入した。よく似た構図で、クラブのエースを持つ別の版がアメリカのキンベル美術館にある。注文主は分かっていない。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>背中に隠したカード</b>左の男は、背中の帯に挟んだダイヤのエースを抜き取ろうとしている。顔は影に沈み、体はこちらを向いているので、見る人だけがいかさまに気づく仕掛けになっている。</li><li><b>目と手の会話</b>中央の女性は横目で合図を送り、手で左の男を示す。給仕の女性も視線を動かしている。言葉のない共犯関係を、目と手の動きだけで追ってみたい。</li><li><b>何も気づかない若者</b>右の若者だけが自分の札を見つめ、3人の輪から離れている。豪華な刺しゅうの服と羽根飾り、手元の金貨が、狙われた理由を物語る。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『いかさま師』（いかさまし）は、フランス17世紀の巨匠ジョルジュ・ド・ラ・トゥールによるキャンバス上の油彩画で、2点のヴァージョンがある。1636-1638年に制作された『ダイヤのエースを持ついかさま師』（ダイヤのエースをもついかさまし、仏: Le Tricheur à l&#x27;as de carreau, 英: The Card Sharp with the Ace of Diamonds）は、パリのルーヴル美術館に所蔵されている。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%8B%E3%81%95%E3%81%BE%E5%B8%AB_(%E3%83%A9%E3%83%BB%E3%83%88%E3%82%A5%E3%83%BC%E3%83%AB%E3%81%AE%E7%B5%B5%E7%94%BB)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="baroque-6">
+  <figure><div class="pic" style="--r:1.4031" data-title="アルカディアの牧人たち" role="button" tabindex="0" aria-label="アルカディアの牧人たちを拡大"><img src="img/p55.jpg" alt="アルカディアの牧人たち（ニコラ・プッサン）" width="1100" height="784" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>アルカディアの牧人たち</h3>
+    <p class="meta">ニコラ・プッサン<span>・</span>1637〜1638年</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>古代の理想郷アルカディアで、牧人たちが墓を見つけ、刻まれたラテン語を読んでいる。プッサンはバロックの時代に、激しい動きよりも秩序と静けさを重んじた「古典主義」の画家。1627年にも同じ主題を描いているが、この2作目ではより幾何学的で、考え込むような場面になっている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>墓に刻まれた言葉</b>「ET IN ARCADIA EGO」は「アルカディアにも私はいる」という意味。「私」は死を指すとされ、どんな楽園にも死はある、という教えと読まれてきた。</li><li><b>影をなぞる指</b>ひざまずく牧人の指は、墓に映った影をなぞっているようにも見える。影の輪郭をなぞることが絵画の始まりだという古代の言い伝えに重ね、死と芸術の誕生を結びつける解釈がある。</li><li><b>彫像のような女性</b>右に立つ女性の姿は、古代の彫刻をもとにしている。騒がず静かに立つ姿が、画面全体に落ち着きを与えている。カラヴァッジョの激しい明暗と比べると、同じ17世紀の幅の広さが分かる。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>『アルカディアの牧人たち』（Et in Arcadia ego）は、ニコラ・プッサンが1637〜1638年に描いた絵画で、ルーヴル美術館の所蔵。古代の理想化された牧人たちと一人の女性が、ラテン語の銘文が刻まれた質素な墓を囲む場面を描く。1627年に描かれた最初の版は、イングランドのチャッツワース・ハウスにある。</p><a class="src" href="https://en.wikipedia.org/wiki/Et_in_Arcadia_ego_(Poussin)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article></div></section><section id="neoclassicism" class="era era2">
+<header class="era-head"><p class="period">1760年頃〜1830年頃</p><h2>新古典主義</h2><p class="intro">バロックやロココの装飾過多への反動として、古代ギリシア・ローマの簡潔さ・秩序・道徳を理想とした。くっきりした輪郭線と抑えた色調が特徴で、フランス革命やナポレオンの時代と深く結びついた。</p><div class="ctx">
+<div class="blk"><h4>時代背景</h4><p>理性と進歩を信じる啓蒙思想の時代。ヘルクラネウム（1738年〜）とポンペイ（1748年〜）の発掘で古代ローマの実物が次々に姿を現し、ヨーロッパ中に古代ブームが起きた。</p><p>フランス革命（1789年）とナポレオン帝政（1804年）を経て、絵画は「市民の徳」や「国家の栄光」を伝える政治的な道具になった。1793年には、革命政府が王家のコレクションを国民に公開し、ルーヴルが美術館として開館した。</p></div>
+<div class="blk"><h4>ロココ（後期バロック）との違い</h4>
+<div class="cmp"><div class="row head"><div class="k"></div><div class="b">ロココ（後期バロック）</div><div class="a">この様式</div></div><div class="row"><div class="k">主題</div><div class="b">貴族の恋愛遊戯、田園の戯れ</div><div class="a">古代史の英雄、愛国心、自己犠牲</div></div><div class="row"><div class="k">価値観</div><div class="b">快楽・優雅さ・私的な楽しみ</div><div class="a">道徳・理性・公共の義務</div></div><div class="row"><div class="k">線と形</div><div class="b">S字の曲線、ふわふわした輪郭</div><div class="a">水平と垂直を基本にした、明確な輪郭</div></div><div class="row"><div class="k">色彩</div><div class="b">パステル調の甘い色</div><div class="a">抑えた色調。色彩より素描（線）を重視</div></div><div class="row"><div class="k">筆あと</div><div class="b">軽やかに筆の跡を残す</div><div class="a">筆の跡を消した、滑らかで磨いたような仕上げ</div></div></div></div>
+<div class="blk"><h4>変化のきっかけ</h4><ol><li>美術史家ヴィンケルマンが、ギリシア美術を「高貴なる単純と静かなる偉大」と称え、模倣すべき理想とした（1755年）。</li><li>批評家ディドロらがサロン（官展）評でロココの軽薄さを批判し、人を教え導く道徳的な絵画を求めた。</li><li>ダヴィッドの『ホラティウス兄弟の誓い』（1785年サロン出品）が決定打となり、革命期には彼自身が政治家として、ナポレオン時代には首席画家として、芸術と政治を一体化させた。</li></ol></div>
+<div class="blk"><h4>その後の流れ</h4><p>ダヴィッドの後はアングルが「線の派」の旗手となり、アカデミーの正統として19世紀半ばまで影響力を保った。ただし、ダヴィッドの弟子のグロがナポレオンの戦争画で劇的な色彩と感情表現を取り入れたように、新古典主義の内部からすでにロマン主義が芽生えていた。</p></div>
+</div><p class="works">ルーヴルで見る新古典主義の名品 ↓</p></header>
+<div class="grid"><article class="card" id="neoclassicism-0">
+  <figure><div class="pic" style="--r:1.2896" data-title="ホラティウス兄弟の誓い" role="button" tabindex="0" aria-label="ホラティウス兄弟の誓いを拡大"><img src="img/p11.jpg" alt="ホラティウス兄弟の誓い（ジャック＝ルイ・ダヴィッド）" width="1100" height="853" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ホラティウス兄弟の誓い</h3>
+    <p class="meta">ジャック＝ルイ・ダヴィッド<span>・</span>1784年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ルイ16世の王室から注文を受けた作品で、ダヴィッドは本場の古代を感じるためにローマで制作し、1785年のサロンに出品した。ローマとアルバの戦いを、それぞれの代表3人ずつの決闘で決めることになり、ローマのホラティウス家の三兄弟が父に勝利を誓う場面である。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>父が掲げる3本の剣</b>画面の中心では、父が3本の剣を掲げている。兄弟の腕と剣が集まるこの一点に、見る人の視線が引き寄せられる。</li><li><b>兄弟のまっすぐな腕</b>3人の兄弟は腕をまっすぐ伸ばし、脚を大きく踏み出している。硬い直線と緊張した筋肉で、決意の固さを表している。</li><li><b>右側で嘆く女性たち</b>右では女性たちが力なく崩れ落ちている。妹カミラの婚約者は敵側の三兄弟の一人で、兄嫁サビナは敵側の出身。男たちの直線と、女たちの曲線との対比が明快だ。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『ホラティウス兄弟の誓い』（ホラティウスきょうだいのちかい、仏: Le Serment des Horaces, 英: Oath of the Horatii）は、フランス新古典主義の画家ジャック＝ルイ・ダヴィッド作の絵画で、ローマ式敬礼の様子が描かれている。フランス革命前の1784年に完成した。新古典主義絵画の模範作品と見なされている。この絵によりダヴィッドの名声は高まり、自身の弟子を育てる程になった。 この絵には、王政ローマへの忠誠の誓いの様子が描かれている。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%A9%E3%83%86%E3%82%A3%E3%82%A6%E3%82%B9%E5%85%84%E5%BC%9F%E3%81%AE%E8%AA%93%E3%81%84" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="neoclassicism-1">
+  <figure><div class="pic" style="--r:1.6012" data-title="ナポレオン一世の戴冠式" role="button" tabindex="0" aria-label="ナポレオン一世の戴冠式を拡大"><img src="img/p12.jpg" alt="ナポレオン一世の戴冠式（ジャック＝ルイ・ダヴィッド）" width="1100" height="687" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ナポレオン一世の戴冠式</h3>
+    <p class="meta">ジャック＝ルイ・ダヴィッド<span>・</span>1805〜1807年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1804年12月2日、パリのノートルダム大聖堂で行われた式典を描いた。式には教皇ピウス7世が出席したが、ナポレオンは教皇の手からではなく自分で冠をかぶった。ダヴィッドは最初、自分で冠をかぶる場面を構想したが、最終的にジョゼフィーヌに冠を授ける場面に変えた。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>ジョゼフィーヌに冠を授ける手</b>画面の中心は、ナポレオンが両手で冠を掲げ、ひざまずくジョゼフィーヌに授けようとする瞬間。皇帝が自ら権威を与える側にいることを示している。</li><li><b>背後の教皇</b>本来なら冠を授けるはずの教皇ピウス7世は、後ろに座って右手を上げ、祝福するだけの役回り。教会より皇帝が上に立つという政治的なメッセージが読み取れる。</li><li><b>中央の観覧席</b>中央奥の観覧席には、実際には式を欠席したナポレオンの母レティツィアが描かれている。その上の段には、スケッチをするダヴィッド本人の姿もある。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『ナポレオン一世の戴冠式と皇妃ジョセフィーヌの戴冠』 （ナポレオンいっせいのたいかんしきとこうひジョゼフィーヌのたいかん）は、ナポレオン1世の首席画家ジャック＝ルイ・ダヴィッドにより描かれた油彩画で、1807年に完成された。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B3%E4%B8%80%E4%B8%96%E3%81%AE%E6%88%B4%E5%86%A0%E5%BC%8F%E3%81%A8%E7%9A%87%E5%A6%83%E3%82%B8%E3%83%A7%E3%82%BC%E3%83%95%E3%82%A3%E3%83%BC%E3%83%8C%E3%81%AE%E6%88%B4%E5%86%A0" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="neoclassicism-2">
+  <figure><div class="pic" style="--r:1.3366" data-title="サビニの女たち" role="button" tabindex="0" aria-label="サビニの女たちを拡大"><img src="img/p13.jpg" alt="サビニの女たち（ジャック＝ルイ・ダヴィッド）" width="1100" height="823" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>サビニの女たち</h3>
+    <p class="meta">ジャック＝ルイ・ダヴィッド<span>・</span>1799年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ダヴィッドが革命後に投獄されていた時期に構想した作品。完成後は、ルーヴル宮の一室で入場料を取って公開し、話題を集めた。ローマ建国の時代、ローマ人にさらわれて妻となったサビニの女たちが、今度は夫と父親たちの戦いを止めようとする場面である。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>両腕を広げるヘルシリア</b>中央の白い服の女性ヘルシリアが、両腕を広げて、右の夫ロムルスと左の父タティウスの間に割って入っている。画面の真ん中に立つ彼女が、和解の主題を体現している。</li><li><b>地面の赤ん坊</b>手前には赤ん坊たちが置かれ、母親たちがそれを掲げて戦いをやめるよう訴えている。争いの犠牲になるのは子どもたちだ、というメッセージが込められている。</li><li><b>裸の英雄と盾</b>ロムルスは古代ギリシア彫刻のような理想化された裸体で描かれている。左のタティウスに向けた盾には、ローマ建国の伝説に登場する雌狼が描かれている。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『サビニの女たち』（仏: Les Sabines、『サビニの女たちの仲裁』とも）は、フランス、新古典主義の画家ジャック＝ルイ・ダヴィッドが1799年に描いた油彩絵画で、古代ローマ創世時のサビニの女たちの略奪という伝説的エピソードを題材としている。 ダヴィッドがこの作品の構想を練り始めたのは、1795年彼がリュクサンブール宮殿に収監されている時だった。 フランスは、恐怖政治とテルミドールのクーデターに至る内戦を経た末に、他のヨーロッパ諸国と交戦中で、この時期ダヴィッドは、ロベスピエールを支持したため収監されていた。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%93%E3%83%8B%E3%81%AE%E5%A5%B3%E3%81%9F%E3%81%A1" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="neoclassicism-3">
+  <figure><div class="pic" style="--r:1.4049" data-title="レカミエ夫人の肖像" role="button" tabindex="0" aria-label="レカミエ夫人の肖像を拡大"><img src="img/p14.jpg" alt="レカミエ夫人の肖像（ジャック＝ルイ・ダヴィッド）" width="1100" height="783" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>レカミエ夫人の肖像</h3>
+    <p class="meta">ジャック＝ルイ・ダヴィッド<span>・</span>1800年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1800年に制作が始まったが、夫人は筆の遅いダヴィッドにしびれを切らし、弟子のジェラールに別の肖像を頼んだ。これに怒ったダヴィッドが制作をやめたため、未完のまま残された。ダヴィッドが亡くなるまで手放さず、その後ルーヴルが購入した。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>肩越しに振り返る姿</b>長椅子に横たわりながら、肩越しにこちらを振り返っている。くつろいだ姿勢と、まっすぐな視線の組み合わせが、知的で落ち着いた雰囲気を生んでいる。</li><li><b>裸足と白いドレス</b>古代風の白いシュミーズドレスに、素足。髪は短い「ティトゥス風」。当時の最新流行が、そのまま古代への憧れを表している。</li><li><b>何もない背景と古代風の燭台</b>背景は茶色の塗りだけで、左に古代ローマ風の背の高い燭台がひとつ立つ。未完ゆえの余白が、かえってすっきりした品格を生んでいる。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『レカミエ夫人の肖像』（レカミエふじんのしょうぞう、仏: Portrait de madame Récamier, 英: Portrait of Madame Récamier）は、フランスの新古典主義の巨匠ジャック＝ルイ・ダヴィッドが1800年に制作した肖像画である。油彩。銀行家ジャック＝ローズ・レカミエの夫人で当時のパリ社交界の花形であったジュリエット・レカミエを描いている。レカミエ夫人は新古典主義ファッションの絶頂期に、シンプルなエンパイアラインのドレスを着てディレクトワール様式のソファに寄りかかり、ほとんど腕を露出させ、髪を「ティトゥス風」に短くしている。作品は未完成である。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%AB%E3%83%9F%E3%82%A8%E5%A4%AB%E4%BA%BA%E3%81%AE%E8%82%96%E5%83%8F_(%E3%83%80%E3%83%B4%E3%82%A3%E3%83%83%E3%83%89)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="neoclassicism-4">
+  <figure><div class="pic" style="--r:1.7945" data-title="グランド・オダリスク" role="button" tabindex="0" aria-label="グランド・オダリスクを拡大"><img src="img/p15.jpg" alt="グランド・オダリスク（ドミニク・アングル）" width="1100" height="613" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>グランド・オダリスク</h3>
+    <p class="meta">ドミニク・アングル<span>・</span>1814年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ナポレオンの妹で、ナポリ王妃だったカロリーヌ・ミュラの注文で描かれた。ナポレオンの失脚によって代金が支払われず、1819年のサロンに出品された際には、人体のプロポーションがおかしいと批判された。1899年にルーヴルが購入した。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>長すぎる背中</b>背骨が2〜3個多いと言われるほど背中が長く、右腕も不自然に長い。アングルは解剖学的な正確さより、流れるような曲線の美しさを優先した。</li><li><b>振り返る冷たい視線</b>顔だけがこちらを振り返り、表情のない視線を向けている。誘いかけるというより、見る人を突き放すような冷たさがある。</li><li><b>異国の小道具</b>ターバン、孔雀の羽の扇、右下の水タバコと香炉などが並ぶ。ヨーロッパ人が思い描いた「東方（オリエント）」のイメージ（オリエンタリズム）を表している。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>グランド・オダリスク（Grande Odalisque）は、ドミニク・アングルの1814年の油彩画である。オダリスクを主題としている。 この作品は初公開時に、特に主題の人物のプロポーションが細すぎ、解剖学的に異常であるとして酷評された。1899年にパリのルーヴル美術館が購入し、それ以来、同館が保有している。 ラ・グランド・オダリスク（La Grande Odalisque）ともいう。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%BB%E3%82%AA%E3%83%80%E3%83%AA%E3%82%B9%E3%82%AF" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="neoclassicism-5">
+  <figure><div class="pic" style="--r:1.3080" data-title="ブルートゥス邸に息子たちの遺骸を運ぶ警士たち" role="button" tabindex="0" aria-label="ブルートゥス邸に息子たちの遺骸を運ぶ警士たちを拡大"><img src="img/p56.jpg" alt="ブルートゥス邸に息子たちの遺骸を運ぶ警士たち（ジャック＝ルイ・ダヴィッド）" width="1100" height="841" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ブルートゥス邸に息子たちの遺骸を運ぶ警士たち</h3>
+    <p class="meta">ジャック＝ルイ・ダヴィッド<span>・</span>1789年</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>主人公は、古代ローマの共和政を築いたブルートゥス（カエサルを暗殺した人物とは別人）。王政を復活させる陰謀に加わった息子たちに、自ら死刑を命じた。フランス革命が始まった1789年のサロンで発表され、国への忠誠と犠牲という主題が、人々に大きな反響を呼んだ。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>影の中の父</b>ブルートゥスは左の暗がりに座り、運ばれてくる息子たちの遺体を振り返らない。固く組まれた足先に、押し殺した苦しみが表れている。</li><li><b>光の中の女たち</b>右側では妻と娘たちが明るい光を浴びて嘆き悲しむ。『ホラティウス兄弟の誓い』と同じく、国に尽くす男性と家族を思う女性が、画面の左右で対比されている。</li><li><b>中央に置かれた裁縫道具</b>画面の中央にあるのは、人物ではなく、布と裁縫道具が置かれたテーブルと空の椅子。さっきまでの穏やかな日常が、突然断ち切られたことを伝えている。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『ブルートゥス邸に息子たちの遺骸を運ぶ警士たち』（ブルートゥスていにむすこたちのいがいをはこぶけいしたち、仏: Les licteurs rapportent à Brutus les corps de ses fils, 英: The Lictors Returning to Brutus the Bodies of his Sons）は、フランスの新古典主義の巨匠ジャック＝ルイ・ダヴィッドが1789年に制作した歴史画である。油彩。主題は共和政ローマの創設者の1人で、また初代執政官の1人であるルキウス・ユニウス・ブルートゥスのエピソードから採られている。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%88%E3%82%A5%E3%82%B9%E9%82%B8%E3%81%AB%E6%81%AF%E5%AD%90%E3%81%9F%E3%81%A1%E3%81%AE%E9%81%BA%E9%AA%B8%E3%82%92%E9%81%8B%E3%81%B6%E8%AD%A6%E5%A3%AB%E3%81%9F%E3%81%A1" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="neoclassicism-6">
+  <figure><div class="pic" style="--r:0.6700" data-title="ヴァルパンソンの浴女" role="button" tabindex="0" aria-label="ヴァルパンソンの浴女を拡大"><img src="img/p57.jpg" alt="ヴァルパンソンの浴女（ドミニク・アングル）" width="737" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ヴァルパンソンの浴女</h3>
+    <p class="meta">ドミニク・アングル<span>・</span>1808年</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>アングルがローマに留学していた20代の作品で、もとの題名は『座る女』。のちの所有者の名前から今の名で呼ばれるようになった。発表当時の評判はよくなかったが、約50年後には高く評価された。ルーヴルは1879年から所蔵している。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>顔を見せない後ろ姿</b>物語も表情も描かず、背中の線と肌の色だけで見せる。首から背中、脚へと続くなめらかな輪郭線を、ゆっくり目でたどってみたい。</li><li><b>筆あとのない肌</b>表面は磨いたように滑らかで、強い影がほとんどない。静かな光に包まれ、時間が止まったように感じられる。</li><li><b>繰り返し描いた背中</b>アングルはこの後ろ姿を気に入り、晩年の『トルコ風呂』でも、楽器を弾く女性として登場させた。『グランド・オダリスク』の長く引き伸ばされた背中とも見比べたい。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『浴女』 (よくじょ、フランス語: La Grande Baigneuse)、もしくは『ヴァルパンソンの浴女』 (フランス語: La Baigneuse Valpinçon) は、フランスの新古典主義の画家ジャン・オーギュスト・ドミニク・アングルが1808年に描いた初期の絵画である。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E6%B5%B4%E5%A5%B3" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article></div></section><section id="romanticism" class="era era3">
+<header class="era-head"><p class="period">1800年頃〜1850年頃</p><h2>ロマン主義</h2><p class="intro">理性と秩序を重んじた新古典主義に対して、感情・想像力・個人の体験を重視した。同時代の事件や異国の風景を主題に選び、激しい色彩とうねる筆づかいで描いた。</p><div class="ctx">
+<div class="blk"><h4>時代背景</h4><p>革命とナポレオン戦争が終わると、「理性が社会を良くする」という期待は幻滅に変わった。フランスでは王政復古（1815年）、七月革命（1830年）と体制が揺れ動いた。</p><p>産業革命と都市化が進むなかで、人々は自然・中世・異国（オリエント）に心のよりどころを求めた。ギリシャ独立戦争（1821年〜）などで民族意識（ナショナリズム）が高まり、文学ではバイロン、ゲーテ、ユゴーが感情と個人の自由を謳った。</p></div>
+<div class="blk"><h4>新古典主義との違い</h4>
+<div class="cmp"><div class="row head"><div class="k"></div><div class="b">新古典主義</div><div class="a">この様式</div></div><div class="row"><div class="k">重んじるもの</div><div class="b">理性・普遍的な美・秩序</div><div class="a">感情・個人の想像力・崇高さ（畏れを伴う美）</div></div><div class="row"><div class="k">主題</div><div class="b">古代史・神話の理想的な英雄</div><div class="a">同時代の事件、異国、中世、文学（バイロン、ダンテ）</div></div><div class="row"><div class="k">線と色</div><div class="b">線（素描）が主、色は従</div><div class="a">色彩が主役。色で感情を伝える</div></div><div class="row"><div class="k">構図</div><div class="b">安定した、浅い舞台のような空間</div><div class="a">対角線や渦巻き、混乱と動き（ルーベンスに回帰）</div></div><div class="row"><div class="k">人物</div><div class="b">気高く、感情を抑えた英雄</div><div class="a">苦しみ、絶望、熱狂する無名の人々</div></div></div></div>
+<div class="blk"><h4>変化のきっかけ</h4><ol><li>グロがナポレオンの遠征を描いた『ヤッファのペスト患者を見舞うボナパルト』（1804年）で、異国の情景と生々しい感情を持ち込み、先駆けとなった。</li><li>ジェリコーが1819年のサロンに、実際の海難事件を描いた『メデューズ号の筏』を出品。政府の失策を告発する同時代の悲劇を、歴史画と同じ大画面で描いて衝撃を与えた。</li><li>ドラクロワが1824年のサロンに『キオス島の虐殺』を出品し、アングル（線）とドラクロワ（色）の対立という構図が生まれた。17世紀の「プッサン派 対 ルーベンス派」論争の再来ともいえる。</li></ol></div>
+<div class="blk"><h4>その後の流れ</h4><p>1850年前後には、理想化も劇的な誇張もせずに目の前の現実を描くクールベらの写実主義が登場する。ドラクロワが探求した補色や色彩の響き合いは、のちの印象派や新印象派（スーラ）に受け継がれた。</p></div>
+</div><p class="works">ルーヴルで見るロマン主義の名品 ↓</p></header>
+<div class="grid"><article class="card" id="romanticism-0">
+  <figure><div class="pic" style="--r:1.4785" data-title="メデューズ号の筏" role="button" tabindex="0" aria-label="メデューズ号の筏を拡大"><img src="img/p16.jpg" alt="メデューズ号の筏（テオドール・ジェリコー）" width="1100" height="744" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>メデューズ号の筏</h3>
+    <p class="meta">テオドール・ジェリコー<span>・</span>1818〜1819年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ジェリコーは事件の生存者2人に話を聞き、筏の模型を作り、病院の遺体安置所で死体を観察してまで制作した。描かれているのは、13日間の漂流の末に、遠くに救助船アルギュス号を見つけた瞬間。1819年のサロンに出品されると、政府の失策を告発する絵として大きな議論を呼んだ。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>右上で布を振る男</b>樽の上に立って布を振っているのは黒人の男性。画面の頂点に置かれ、絶望から希望へ向かう動きを導いている。当時の奴隷制反対の思いを読み取る解釈もある。</li><li><b>左下の父と息子</b>左下では、老人が息子の遺体を抱えたまま、救助船に背を向けてうなだれている。希望の動きとは逆の、深い絶望を表している。</li><li><b>2つの三角形</b>帆柱とロープがつくる三角形と、人々が積み重なってつくる三角形。左下から右上へと対角線に向かう構図が、画面に激しい動きを与えている。遠くの水平線上にある救助船は、豆粒ほどにしか見えない。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『メデューズ号の筏』（メデューズごうのいかだ、フランス語: Le Radeau de la Méduse）は、フランスロマン主義派の画家・版画家テオドール・ジェリコーにより1818年から1819年にかけて制作された油彩画で、フランスパリのルーブル美術館に所蔵されている。ジェリコーが27歳の時の作品であり、フランス・ロマン主義の象徴となった。本作は、大きさ 491 cm × 716 cm 、実物大の絵画で、フランス海軍のフリゲート艦メデューズ号が難破した際に起きた事件を表している。 メデューズ号は、1816年7月5日、今日のモーリタニア沖で座礁した。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%87%E3%83%A5%E3%83%BC%E3%82%BA%E5%8F%B7%E3%81%AE%E7%AD%8F" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="romanticism-1">
+  <figure><div class="pic" style="--r:0.8545" data-title="キオス島の虐殺" role="button" tabindex="0" aria-label="キオス島の虐殺を拡大"><img src="img/p17.jpg" alt="キオス島の虐殺（ウジェーヌ・ドラクロワ）" width="940" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>キオス島の虐殺</h3>
+    <p class="meta">ウジェーヌ・ドラクロワ<span>・</span>1824年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1822年、ギリシャ独立戦争のさなかに、オスマン帝国軍がキオス島の住民を虐殺した事件を描いた。ドラクロワは新聞記事や証言をもとに制作し、1824年のサロンに出品した。同じサロンにイギリスの画家コンスタブルの風景画が出品されており、その鮮やかな色彩に刺激を受けて、背景を描き直したとも伝えられる。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>馬上の兵士と女性</b>右では、馬に乗ったオスマン兵が裸の女性を縛って引きずっている。画面の右の三角形の頂点で、暴力の象徴になっている。</li><li><b>母にすがる赤ん坊</b>右下では、すでに息絶えた母親の胸に、赤ん坊がすがりついている。英雄も救いもない、無力な犠牲者の姿だ。</li><li><b>老婆の目と明るい遠景</b>中央の老婆は、うつろな目で空を見上げている。手前の悲劇とは対照的に、遠景は明るく開け、そこでも村を焼く煙と虐殺が続いている。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『キオス島の虐殺』（キオスとうのぎゃくさつ、仏: Scène des massacres de Scio）は、ウジェーヌ・ドラクロワが1824年に完成した油絵（354 x 419 cm ）。現在はパリのルーブル美術館の所蔵である。 1822年4月11日より数ヶ月間、当時オスマン帝国統治下のギリシアのキオス島（ヒオス島）にて、独立派らを鎮圧するため、トルコ軍兵士が一般住民を含めて虐殺した事件の一場面を、キャンバスにて表現したものといえる。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%AD%E3%82%AA%E3%82%B9%E5%B3%B6%E3%81%AE%E8%99%90%E6%AE%BA" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="romanticism-2">
+  <figure><div class="pic" style="--r:1.2673" data-title="サルダナパールの死" role="button" tabindex="0" aria-label="サルダナパールの死を拡大"><img src="img/p18.jpg" alt="サルダナパールの死（ウジェーヌ・ドラクロワ）" width="1100" height="868" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>サルダナパールの死</h3>
+    <p class="meta">ウジェーヌ・ドラクロワ<span>・</span>1827年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>イギリスの詩人バイロンの戯曲に着想を得た作品。敵に包囲されたアッシリア王サルダナパールが、自分の死の前に、愛妾・馬・財宝をすべて破壊するよう命じる場面を描いている。1827〜28年のサロンで激しく批判され、ドラクロワはしばらく国から注文を受けられなくなった。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>無表情な王</b>左上の寝台で、王は肘をつき、目の前の殺戮を他人事のように眺めている。画面の中で、彼だけが静止している。</li><li><b>手前の暴力</b>手前では、奴隷が裸の女性の首に短剣を突き立て、左では王の馬が引き立てられて暴れている。官能と暴力が入り混じった混乱の渦だ。</li><li><b>流れ込む赤い寝台</b>巨大な赤い寝台が、左上から右下へと斜めに画面を横切る。寝台の脚には象の頭の飾りが付いている。赤を中心とした熱い色彩が、画面全体を燃え上がらせている。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『サルダナパールの死』（仏: La Mort de Sardanapale）はカンバス地に描かれた油絵（392 x 496 cm ）。 1827年にウジェーヌ・ドラクロワが描いた。 現在はパリのルーヴル美術館の所蔵である。 アッシリア王サルダナパール（en）の最期を描いた歴史画である。ベッドの上に裸の女性が横たわり、無表情なサルダナパールに命乞いをしている。 サルダナパールは、自身の世俗の財産が破壊されるのを眺めている。 サルダナパールは軍の敗北に際し、財産を破壊し愛妾を殺害するよう命じ、自身で火をつけたのである。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AB%E3%83%80%E3%83%8A%E3%83%91%E3%83%BC%E3%83%AB%E3%81%AE%E6%AD%BB" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="romanticism-3">
+  <figure><div class="pic" style="--r:1.2500" data-title="民衆を導く自由の女神" role="button" tabindex="0" aria-label="民衆を導く自由の女神を拡大"><img src="img/p19.jpg" alt="民衆を導く自由の女神（ウジェーヌ・ドラクロワ）" width="1100" height="880" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>民衆を導く自由の女神</h3>
+    <p class="meta">ウジェーヌ・ドラクロワ<span>・</span>1830年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1830年7月27〜29日の「栄光の三日間」と呼ばれた七月革命で、シャルル10世の王政が倒された。ドラクロワは革命に加わったわけではないが、兄への手紙で「祖国のために戦えなかったなら、せめて祖国のために描こう」と書いている。新しい国王ルイ・フィリップの政府が買い上げたが、革命を刺激するとして長く人目に触れなかった。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>女神の三色旗とフリジア帽</b>女神は三色旗と銃剣付きの銃を持ち、頭には自由の象徴であるフリジア帽をかぶっている。古代の女神のような姿でありながら、裸足で死体を乗り越えて進む生々しさがある。</li><li><b>さまざまな階層の人々</b>シルクハットの男（ブルジョワ。ドラクロワ自身とする説もある）、サーベルを持つ労働者、二丁拳銃の少年。立場の違う人々が一緒に戦っている。少年はのちにユゴーの小説『レ・ミゼラブル』のガヴローシュを思わせると言われるようになった。</li><li><b>煙の中のノートルダム</b>右奥の煙の向こうには、ノートルダム大聖堂の塔が見え、そこにも三色旗が翻っている。この戦いがパリの街中で起きた現実の出来事であることを示している。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『民衆を導く自由の女神』（みんしゅうをみちびくじゆうのめがみ、仏: La Liberté guidant le peuple）は、フランスの画家ウジェーヌ・ドラクロワによって描かれた絵画である。『ラ・リベルテ』とも称される。1830年に起きたフランス7月革命を主題とし、『1830年7月28日』という画題で1831年のサロンに出品された。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E6%B0%91%E8%A1%86%E3%82%92%E5%B0%8E%E3%81%8F%E8%87%AA%E7%94%B1%E3%81%AE%E5%A5%B3%E7%A5%9E" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="romanticism-4">
+  <figure><div class="pic" style="--r:1.2865" data-title="アルジェの女たち" role="button" tabindex="0" aria-label="アルジェの女たちを拡大"><img src="img/p20.jpg" alt="アルジェの女たち（ウジェーヌ・ドラクロワ）" width="1100" height="855" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>アルジェの女たち</h3>
+    <p class="meta">ウジェーヌ・ドラクロワ<span>・</span>1834年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1832年、ドラクロワはフランスの外交使節団に同行してモロッコを訪れ、帰路に立ち寄ったアルジェで、ふつうは男性が入れない女性の居室を見ることを許されたと伝えられる。そのときのスケッチと記憶をもとに描いた作品で、1834年のサロンに出品された。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>室内の光と影</b>左から差し込む光が、薄暗い室内でくつろぐ女性たちを照らしている。外の強い日差しとは違う、柔らかな光と空気が感じられる。</li><li><b>衣装と調度の色</b>赤・緑・金の刺繍、タイル、敷物。小さな色を並べて響き合わせる描き方は、のちの印象派の色彩表現を先取りしている。</li><li><b>立ち去る召使い</b>右の黒人の召使いは、振り返りながら場面から出て行こうとしている。この動きが、静かな室内に時間の流れを生んでいる。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『アルジェの女たち』（仏語：Femmes d&#x27;Alger dans leur appartement）は、ウジェーヌ・ドラクロワによる1834年の絵画作品。カンバスに油彩で描かれている。フランス、パリのルーヴル美術館の所蔵。 『アルジェの女たち』には、アルジェリアのハレム（appartement）の側室たちが描かれており、性的な趣がある。また娼婦の絵によく描かれるアヘンも登場している。19世紀には、この絵は、その性的な内容とオリエンタリズムとで知られていた。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%82%B8%E3%82%A7%E3%81%AE%E5%A5%B3%E3%81%9F%E3%81%A1" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="romanticism-5">
+  <figure><div class="pic" style="--r:1.3819" data-title="ヤッファのペスト患者を見舞うボナパルト" role="button" tabindex="0" aria-label="ヤッファのペスト患者を見舞うボナパルトを拡大"><img src="img/p58.jpg" alt="ヤッファのペスト患者を見舞うボナパルト（アントワーヌ＝ジャン・グロ）" width="1100" height="796" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ヤッファのペスト患者を見舞うボナパルト</h3>
+    <p class="meta">アントワーヌ＝ジャン・グロ<span>・</span>1804年</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1799年、遠征先のヤッファ（現在のイスラエル）で、ナポレオンがペストにかかった兵士を見舞ったとされる場面。ナポレオン自身が注文した宣伝のための絵で、患者に毒を与えるよう命じたという噂や、軍による虐殺の報告を打ち消すねらいがあった。画家グロはダヴィッドの弟子だが、異国の舞台や苦しむ人々の生々しい描き方は、ロマン主義の先がけとされる。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>患者に触れる手</b>ナポレオンは手袋を外し、患者のわきの下の腫れに素手で触れている。後ろの将校が布で口元を覆っているのと対照的で、恐れを知らない指導者として演出されている。</li><li><b>手前に横たわる人々</b>画面の下には、死者や苦しむ病人が暗がりの中に折り重なる。英雄をたたえる絵でありながら、目をひくのは苦しみの方だ。この表現はジェリコーやドラクロワに受け継がれた。</li><li><b>3つのアーチ</b>背景をアーチで区切り、人物の群れを分ける構成は、師ダヴィッドの『ホラティウス兄弟の誓い』にならったもの。アーチの向こうには、フランスの旗が立つ町の城壁が見える。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>『ヤッファのペスト患者を見舞うボナパルト』は、ナポレオンの注文でアントワーヌ＝ジャン・グロが1804年に描いた、宣伝の性格を持つ油彩画。1799年3月11日にヤッファの修道院で、ナポレオンが病気のフランス兵を見舞ったとされる場面を描く。皇帝即位の宣言と戴冠式の間にあたる1804年9月にサロンで展示された。ルーヴル美術館の所蔵。</p><a class="src" href="https://en.wikipedia.org/wiki/Bonaparte_Visiting_the_Plague_Victims_of_Jaffa" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="romanticism-6">
+  <figure><div class="pic" style="--r:1.3002" data-title="ダンテの小舟" role="button" tabindex="0" aria-label="ダンテの小舟を拡大"><img src="img/p59.jpg" alt="ダンテの小舟（ウジェーヌ・ドラクロワ）" width="1100" height="846" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ダンテの小舟</h3>
+    <p class="meta">ウジェーヌ・ドラクロワ<span>・</span>1822年</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ドラクロワが24歳で初めてサロンに出品した作品。ダンテの『神曲』地獄篇から、詩人ダンテと案内役ウェルギリウスが、小舟で地獄の川を渡る場面を描いた。約2か月半で集中して仕上げたという。賛否は分かれたが、画家グロが高く評価し、国が2,000フランで買い上げた。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>舟にしがみつく亡者たち</b>水の中の罪人たちが、舟のふちに手をかけ、かみつこうとする。ねじれた筋肉の表現には、ミケランジェロやルーベンスの影響が見られる。</li><li><b>赤い頭巾のダンテ</b>赤い頭巾のダンテは手を上げて身をのけぞらせ、隣のウェルギリウスは落ち着いて立つ。恐れと冷静さの対比に注目したい。左奥では地獄の都が燃えている。</li><li><b>水滴の色</b>亡者の体についた水滴は、混ぜない鮮やかな色を並べて描かれている。のちの印象派にもつながる、色の実験の早い例とされる。拡大して確かめてみたい。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『ダンテの小舟』（ダンテのこぶね、仏: La Barque de Dante, 英: The Barque of Dante）あるいは『地獄のダンテとウェルギリウス』（じごくのダンテとウェルギリウス、仏: Dante et Virgile aux enfers, 英: Dante and Virgil in Hell）は、フランスのロマン主義の巨匠ウジェーヌ・ドラクロワが1822年に制作した絵画である。油彩。ドラクロワにとって最初の主要な絵画作品であり、ドラクロワの物語画の性格が新古典主義からロマン主義に移行する転換点を示した作品である。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%B3%E3%83%86%E3%81%AE%E5%B0%8F%E8%88%9F" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article></div></section><section class="tl orsay-band era4" id="orsay">
+<p class="museum-en">MUSÉE D'ORSAY</p>
+<h2 class="museum">オルセー美術館</h2>
+<p class="note museum-lead">1900年のパリ万博に合わせて建てられたオルセー駅を改装し、1986年に開館した美術館。1848年から1914年までの作品を担当しており、それより前はルーヴル、後はポンピドゥー・センターという役割分担になっている。ルーヴルのロマン主義のあとに続く、近代絵画の流れをたどれる。</p>
+<h2>印象派と後期印象派の流れ</h2>
+<p class="note">年代はおおよその目安です（灰色は今回取り上げていない様式）。</p>
+<div class="bars">
+<div class="bar ref"><i style="left:11.4%;width:31.4%"></i><b style="left:11.4%">写実主義</b></div>
+<div class="bar era4"><i style="left:28.6%;width:37.1%"></i><b style="left:28.6%">印象派</b></div>
+<div class="bar era5"><i style="left:65.7%;width:28.6%"></i><b style="left:65.7%">後期印象派</b></div>
+</div>
+<div class="axis"><span style="left:0%">1840</span><span style="left:28.6%">1860</span><span style="left:57.1%">1880</span><span style="left:85.7%">1900</span></div>
+<ul class="ev">
+<li><span>1855</span>クールベがパリ万博の会場前で個展「レアリスム（写実主義）館」を開く</li>
+<li><span>1863</span>落選展。マネ『草上の昼食』がスキャンダルに</li>
+<li><span>1867</span>パリ万博に日本が初めて参加。ジャポニスムが広がる</li>
+<li><span>1870</span>普仏戦争（〜1871年）。翌年パリ・コミューン</li>
+<li><span>1874</span>第1回印象派展。「印象派」の名が生まれる</li>
+<li><span>1877</span>第3回印象派展（『ムーラン・ド・ラ・ギャレット』『サン＝ラザール駅』）</li>
+<li><span>1886</span>第8回（最後の）印象派展。スーラが点描を発表</li>
+<li><span>1888</span>ゴッホがアルルへ移り、ゴーギャンと共同生活</li>
+<li><span>1890</span>ゴッホがオーヴェル＝シュル＝オワーズで死去</li>
+<li><span>1891</span>ゴーギャンがタヒチへ。スーラが死去</li>
+<li><span>1906</span>セザンヌが死去</li>
+<li><span>1986</span>オルセー美術館が開館</li>
+</ul>
+</section><section id="impressionism" class="era era4">
+<header class="era-head"><p class="period">1860年代〜1886年</p><h2>印象派</h2><p class="intro">アトリエを出て戸外で、移ろう光と大気、近代都市の日常を、明るい色と素早い筆触でとらえた。サロン（官展）に認められず、画家たちが自分たちで展覧会を開いたことが、美術の歴史の大きな転換点になった。</p><div class="ctx">
+<div class="blk"><h4>時代背景</h4><p>ナポレオン3世の第二帝政のもとで、知事オスマンがパリを大改造した（1853〜70年）。広い大通り、カフェ、劇場、駅が生まれ、人々が街を歩き、余暇を楽しむ「近代都市の生活」が始まった。鉄道で郊外のセーヌ河畔へ日帰りの行楽に出かけることも流行した。</p><p>1841年に発明されたチューブ入りの絵具で、屋外で油絵を描くことが容易になった。写真の普及は「見たままを記録する」という絵画の役割を揺るがした。また1867年のパリ万博などを通じて浮世絵が知られ、日本美術ブーム（ジャポニスム）が起きた。</p><p>当時、画家が世に出る道は国が主催するサロン（官展）にほぼ限られ、伝統的な基準に合わない作品は落選した。普仏戦争とパリ・コミューン（1870〜71年）の混乱も、若い画家たちの結束を強めた。</p></div>
+<div class="blk"><h4>アカデミズム（サロン絵画）との違い</h4>
+<div class="cmp"><div class="row head"><div class="k"></div><div class="b">アカデミズム（サロン絵画）</div><div class="a">この様式</div></div><div class="row"><div class="k">主題</div><div class="b">歴史・神話・宗教の大作</div><div class="a">同時代の都市生活、郊外の行楽、身近な風景</div></div><div class="row"><div class="k">制作</div><div class="b">アトリエで下絵を重ね、時間をかけて仕上げる</div><div class="a">戸外で、移り変わる光を短時間でとらえる</div></div><div class="row"><div class="k">筆あと</div><div class="b">筆の跡を消した滑らかな仕上げ</div><div class="a">短く素早い筆触を残す。「描きかけ」と批判された</div></div><div class="row"><div class="k">色彩</div><div class="b">褐色の下地、影は黒や茶色</div><div class="a">明るい色を混ぜずに並べる（筆触分割）。影にも青や紫を使う</div></div><div class="row"><div class="k">発表</div><div class="b">サロンの審査に通る必要がある</div><div class="a">画家たちが自主運営するグループ展（全8回）</div></div></div></div>
+<div class="blk"><h4>変化のきっかけ</h4><ol><li>クールベの写実主義が「見たことのないものは描かない」と神話や歴史の主題を拒み、コローやミレーらバルビゾン派が戸外で風景を描いた。</li><li>1863年、サロンの落選者が多すぎるという不満を受けて、ナポレオン3世が「落選展」を開かせた。そこに出品されたマネの『草上の昼食』がスキャンダルになり、マネは若い画家たちの旗印になった。</li><li>1874年、モネ、ルノワール、ドガ、モリゾらが写真家ナダールの元スタジオで自主展覧会を開いた。批評家ルロワがモネの『印象・日の出』を皮肉って「印象派の展覧会」と書いたことが、名前の由来となった。</li></ol></div>
+<div class="blk"><h4>その後の流れ</h4><p>グループ展は1886年の第8回で終わり、メンバーはそれぞれの道へ進んだ。モネは『積みわら』『ルーアン大聖堂』『睡蓮』などの連作で光の探求を極め、ルノワールは1880年代に輪郭線を重んじる作風へ転じた。目に映る一瞬の光を追うだけでは形や意味が失われる、と感じた次の世代が後期印象派を生んだ。なお、マネとドガは「印象派」と呼ばれることを好まず、マネはグループ展に一度も出品していない。</p></div>
+</div><p class="works">オルセーで見る印象派の名品 ↓</p></header>
+<div class="grid"><article class="card" id="impressionism-0">
+  <figure><div class="pic" style="--r:1.2687" data-title="草上の昼食" role="button" tabindex="0" aria-label="草上の昼食を拡大"><img src="img/p21.jpg" alt="草上の昼食（エドゥアール・マネ）" width="1100" height="867" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>草上の昼食</h3>
+    <p class="meta">エドゥアール・マネ<span>・</span>1863年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1863年のサロンに落選し、同じ年の「落選展」で展示されて大スキャンダルになった。問題になったのは裸婦そのものではなく、女神でも妖精でもない現実の女性が、現代の服を着た男性たちと一緒に描かれていたこと。構図は、ラファエロの下絵をもとにした版画『パリスの審判』と、ルーヴルにある『田園の奏楽』（このページのルネサンスを参照）から借りている。古典の型を使って現代を描いた挑発的な作品だ。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>こちらを見返す女性</b>裸の女性は恥じらうこともなく、まっすぐ見る人を見返している。「見られる存在」だった裸婦が、見る側を見返す主体になった。モデルはマネがよく描いたヴィクトリーヌ・ムーラン。</li><li><b>平らな光</b>正面から強い光を当てたように、肌の陰影がほとんどなく平らに見える。立体を細かな陰影で表す伝統的な技法を、マネはあえて省いた。</li><li><b>奥で水浴する女性</b>奥の女性は遠くにいるはずなのに大きく、宙に浮いているように見える。遠近法がわざと崩されている。左下に脱ぎ捨てられた青い服と果物かごの静物も見事。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『草上の昼食』（そうじょうのちゅうしょく, 仏: Le Déjeuner sur l&#x27;herbe, The Luncheon on the Grass）は、1862年から1863年にエドゥアール・マネによって描かれた絵画。パリのオルセー美術館所蔵。1863年に描かれた『オランピア』と共に、マネの代表作といわれる。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E8%8D%89%E4%B8%8A%E3%81%AE%E6%98%BC%E9%A3%9F" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="impressionism-1">
+  <figure><div class="pic" style="--r:1.3447" data-title="サン＝ラザール駅" role="button" tabindex="0" aria-label="サン＝ラザール駅を拡大"><img src="img/p22.jpg" alt="サン＝ラザール駅（クロード・モネ）" width="1100" height="818" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>サン＝ラザール駅</h3>
+    <p class="meta">クロード・モネ<span>・</span>1877年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1877年、モネはパリのサン＝ラザール駅の構内で描く許可を得て、駅を主題にした十数点の連作を描いた。その一部は同じ年の第3回印象派展に出品された。オルセーにあるのは、その中で最も大きな一枚。鉄道は近代化の象徴であり、鉄とガラスの駅は「新しい時代の大聖堂」だった。モネは身なりを整えて駅長に会い、機関車の煙を出させてもらったという逸話も伝えられる。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>蒸気と煙</b>屋根の下で、白・青・紫の蒸気が渦巻いている。固い鉄骨や機関車よりも、形のない蒸気と光そのものが主役になっている。</li><li><b>三角形のガラス屋根</b>中央に大きな三角形のガラス屋根があり、額縁のように奥の景色を切り取っている。屋根を通した光が構内に降り注いでいる。</li><li><b>煙の向こうの街</b>煙の奥には、オスマンの大改造で建った白いアパルトマンが光にかすんでいる。線路の上の人物は、わずか数筆で描かれているだけだ。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『サン＝ラザール駅』（サン＝ラザールえき、仏: La Gare Saint-Lazare）は、クロード・モネが1877年に、フランス、パリのサン＝ラザール駅とその周辺をテーマに描いた一連の作品群の総称である。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%EF%BC%9D%E3%83%A9%E3%82%B6%E3%83%BC%E3%83%AB%E9%A7%85_(%E3%83%A2%E3%83%8D)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="impressionism-2">
+  <figure><div class="pic" style="--r:1.3415" data-title="ムーラン・ド・ラ・ギャレットの舞踏会" role="button" tabindex="0" aria-label="ムーラン・ド・ラ・ギャレットの舞踏会を拡大"><img src="img/p23.jpg" alt="ムーラン・ド・ラ・ギャレットの舞踏会（ピエール＝オーギュスト・ルノワール）" width="1100" height="820" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ムーラン・ド・ラ・ギャレットの舞踏会</h3>
+    <p class="meta">ピエール＝オーギュスト・ルノワール<span>・</span>1876年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>モンマルトルの丘にあった、風車小屋の脇の野外ダンスホール。日曜の午後には、近所の労働者や若い芸術家たちが集まって踊った。ルノワールは近くにアトリエを借り、大きなキャンバスを現地に運んで描いたとされる。人物のモデルは、友人の画家や作家たち。1877年の第3回印象派展に出品された。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>木漏れ日の斑点</b>地面や服、男性の背中に、木漏れ日が明るい色の斑点として落ちている。当時は「服にしみがついているようだ」と批判されたが、ちらちら揺れる光の効果を見事にとらえている。</li><li><b>手前の会話の輪</b>手前のベンチには縞模様のドレスの女性が座り、テーブルを囲む若者たちと話している。見る人も、その輪に加わっているような距離感で描かれている。</li><li><b>奥へ広がる人々</b>奥に行くほど踊る人々は小さくなり、輪郭が光に溶けていく。上部には昼間のガス灯の球が並び、にぎやかな音楽まで聞こえてきそうだ。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『ムーラン・ド・ラ・ギャレットの舞踏会』（仏: Bal du moulin de la Galette）は、ルノワールが35歳のときに描いた絵画作品。1877年の第3回印象派展に出品された作品でもある。 パリのモンマルトルにあるダンスホール「ムーラン・ド・ラ・ギャレット」での舞踏会を題材としている。単に『ムーラン・ド・ラ・ギャレット』とも呼ばれる。画中の人物たちは、ルノワールの友人たちがモデルになっている。 ムーラン・ド・ラ・ギャレットに関する作品には、他に『庭にて、ムーラン・ド・ラ・ギャレットの木陰』がある。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%A0%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%BB%E3%83%89%E3%83%BB%E3%83%A9%E3%83%BB%E3%82%AE%E3%83%A3%E3%83%AC%E3%83%83%E3%83%88%E3%81%AE%E8%88%9E%E8%B8%8F%E4%BC%9A" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="impressionism-3">
+  <figure><div class="pic" style="--r:0.8709" data-title="ダンス教室" role="button" tabindex="0" aria-label="ダンス教室を拡大"><img src="img/p24.jpg" alt="ダンス教室（エドガー・ドガ）" width="958" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ダンス教室</h3>
+    <p class="meta">エドガー・ドガ<span>・</span>1874〜1876年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>パリ・オペラ座のバレエ教室で、レッスンが終わりに近づいた場面。中央の老人は、伝説的なバレエマスターのジュール・ペロー。ドガは戸外の光より劇場や室内の人工の光を好み、自分を「写実主義者」と呼んで、印象派と呼ばれることを嫌った。のちにカモンド伯爵がルーヴルに遺贈した。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>杖をつく老教師</b>中央で杖をついて立つペローを、踊り子たちが半円形に囲んでいる。厳しい教師が、画面の中心で場を引き締めている。</li><li><b>気を抜いた踊り子たち</b>左手前では、ピアノの上に座った少女が背中をかき、赤い髪飾りに緑のリボンの少女は扇を使っている。華やかな舞台ではなく、レッスンの合間の素顔を描いた。</li><li><b>斜めの床と切り取られた構図</b>床板が斜めに奥へ伸び、画面の端では人物や物が途中で切れている。左下には、床のほこりを抑えるために水をまく、じょうろと小さな犬。写真や浮世絵から学んだ、偶然を装った構図だ。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>『ダンス教室』（仏: La Classe de danse）は、エドガー・ドガが1874年から1876年にかけて描いた油彩画。バレエマスターのジュール・ペローが指導するレッスンが終わりに近づき、踊り子たちがくつろぐ場面を描いている。作曲家でバリトン歌手のジャン＝バティスト・フォールの依頼で制作された。のちにイザック・ド・カモンド伯爵が購入し、他の多くのドガ作品とともにルーヴルに遺贈した。現在はオルセー美術館が所蔵している。</p><a class="src" href="https://en.wikipedia.org/wiki/The_Ballet_Class_(Degas,_Mus%C3%A9e_d%27Orsay)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="impressionism-4">
+  <figure><div class="pic" style="--r:0.7773" data-title="ゆりかご" role="button" tabindex="0" aria-label="ゆりかごを拡大"><img src="img/p25.jpg" alt="ゆりかご（ベルト・モリゾ）" width="855" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ゆりかご</h3>
+    <p class="meta">ベルト・モリゾ<span>・</span>1872年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1874年の第1回印象派展に出品された作品。モリゾは印象派の創立メンバーの中でただ一人の女性画家で、のちにマネの弟と結婚した。描かれているのは、姉のエドマと、その娘ブランシュ。姉も画家だったが、結婚を機に絵をやめていた。女性が一人でカフェや劇場に出入りしにくかった時代に、モリゾは家庭の中の情景を深く見つめた。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>見守る母のまなざし</b>母は頬杖をつき、眠る赤ん坊を見下ろしている。穏やかな愛情だけでなく、少し物思いに沈んだような複雑な表情が読み取れる。</li><li><b>透けるカーテン</b>ゆりかごにかかる薄いカーテンを通して、赤ん坊の顔が透けて見える。白とピンクを何層にも重ねた、透明感のある白の表現に注目したい。</li><li><b>母と子をつなぐ対角線</b>母の視線と腕、カーテンの線が、左上から右下へと対角線でつながり、母と子を結んでいる。背景の暗い色と白の対比が、親密な空間を浮かび上がらせる。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>『ゆりかご』は、フランスの印象派の画家ベルト・モリゾが1872年に描いた油彩画。パリのオルセー美術館に展示されている。</p><a class="src" href="https://en.wikipedia.org/wiki/The_Cradle_(Morisot)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="impressionism-5">
+  <figure><div class="pic" style="--r:1.4785" data-title="オランピア" role="button" tabindex="0" aria-label="オランピアを拡大"><img src="img/p60.jpg" alt="オランピア（エドゥアール・マネ）" width="1100" height="744" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>オランピア</h3>
+    <p class="meta">エドゥアール・マネ<span>・</span>1863年</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1865年のサロンで、『草上の昼食』を上回る騒ぎを起こした作品。女神ではなく、当時のパリの娼婦と分かる女性を描いたためだった。ティツィアーノの『ウルビーノのヴィーナス』の構図を借りて、現代の現実に置き換えている。マネの死後、モネが呼びかけた募金によって、1890年に国の所蔵となった。モデルは『草上の昼食』と同じヴィクトリーヌ・ムーラン。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>ひるまない視線</b>女性は恥じらわず、見る人を正面から見返す。見る側が客の立場に置かれるようなこの視線が、当時の人々を最も動揺させた。</li><li><b>花束と黒猫</b>使用人が差し出す花束は、客からの贈り物と考えられている。手本の絵で忠実さを表していた犬は、夜を連想させる黒猫に置き換えられた。右端の暗がりを拡大すると見つけやすい。</li><li><b>平らな塗り方</b>明るい部分と暗い部分がはっきり分かれ、中間の影がほとんどない。立体感を抑えたこの描き方が、後の印象派の画家たちに新しい絵の可能性を示した。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『オランピア』（仏: Olympia）は、1863年にエドゥアール・マネによって描かれた絵画。パリのオルセー美術館所蔵。1862年から1863年に描かれた『草上の昼食』と共に、マネの代表作といわれる。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%94%E3%82%A2_(%E7%B5%B5%E7%94%BB)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="impressionism-6">
+  <figure><div class="pic" style="--r:1.3126" data-title="ひなげし" role="button" tabindex="0" aria-label="ひなげしを拡大"><img src="img/p61.jpg" alt="ひなげし（クロード・モネ）" width="1100" height="838" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ひなげし</h3>
+    <p class="meta">クロード・モネ<span>・</span>1873年</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>パリ郊外のアルジャントゥイユに住んでいたモネが、夏の野原を描いた作品。1874年の第1回印象派展に、『印象・日の出』とともに出品された。屋外で描く、明るい色を使う、細部を省くという印象派の特徴がそろっている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>赤い点の花</b>ひなげしは花びらを描かず、赤い絵具の点だけで表されている。近くで見るとただの点、離れると風に揺れる花畑に見える。</li><li><b>二組の親子</b>手前と左奥の丘の上に、よく似た母子がいる。別の親子とも、同じ二人が丘を下りてくる時間の流れを描いたとも考えられている。手前のモデルは妻カミーユと長男ジャンとされる。</li><li><b>赤と緑の分かれ目</b>左半分は赤い花、右半分は青みがかった緑の草が広がる。二組の親子を結ぶ斜めの線が、静かな風景に動きを与えている。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『ひなげし』（仏: Les Coquelicots, 英: The Poppies）は、フランスの画家クロード・モネが1873年に描いた絵画。『アルジャントゥイユのひなげし』（仏: Les Coquelicots à Argenteuil）とも。 パリのオルセー美術館に所蔵されている。本作は、『印象・日の出』とともに、1874年の第1回印象派展に出展された。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%81%B2%E3%81%AA%E3%81%92%E3%81%97_(%E3%83%A2%E3%83%8D)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article></div></section><section id="postimpressionism" class="era era5">
+<header class="era-head"><p class="period">1886年〜1900年代初め</p><h2>後期印象派</h2><p class="intro">印象派から出発しながら、「目に映った一瞬の光」だけでは足りないと考えた画家たちが、形の構造、色の理論、内面の感情や象徴を追い求めた。共通の様式があるわけではなく、それぞれの探求が20世紀美術の出発点になった。</p><div class="ctx">
+<div class="blk"><h4>時代背景</h4><p>第三共和政のフランスでは、1889年のパリ万博でエッフェル塔が建ち、電灯などの科学技術が生活を変えつつあった。化学者シュヴルールらの色彩理論も知られるようになり、色を科学的に扱おうとする画家が現れた。</p><p>一方で、物質的な進歩への疑問から、目に見えない内面や神秘を表そうとする象徴主義が文学や美術で広がった。植民地の拡大を背景に、西洋文明から離れた「素朴な世界」への憧れも生まれた。</p><p>「後期印象派（ポスト印象派）」という名前は、1910年にロンドンで展覧会を企画したイギリスの批評家ロジャー・フライが付けたもので、画家たち自身が名乗ったわけではない。共通の様式やグループがあったわけではない点に注意したい。</p></div>
+<div class="blk"><h4>印象派との違い</h4>
+<div class="cmp"><div class="row head"><div class="k"></div><div class="b">印象派</div><div class="a">この様式</div></div><div class="row"><div class="k">目的</div><div class="b">目に映る光の一瞬を記録する</div><div class="a">形の構造、感情、象徴など、目に見えないものを表す</div></div><div class="row"><div class="k">形</div><div class="b">光の中に輪郭が溶ける</div><div class="a">輪郭線や、どっしりした幾何学的な形を取り戻す</div></div><div class="row"><div class="k">色彩</div><div class="b">見たままの自然な色</div><div class="a">理論で組み立てた色（スーラ）、感情や象徴の色（ゴッホ、ゴーギャン）</div></div><div class="row"><div class="k">筆触</div><div class="b">素早く、感覚的</div><div class="a">計算された点（スーラ）、うねる線（ゴッホ）、積み上げるタッチ（セザンヌ）</div></div><div class="row"><div class="k">画面</div><div class="b">自然の一部を切り取った窓</div><div class="a">平面であることを意識した、構成された画面</div></div></div></div>
+<div class="blk"><h4>変化のきっかけ</h4><ol><li>1886年の最後の印象派展で、スーラが『グランド・ジャット島の日曜日の午後』を発表。色の点を科学的に並べる点描（新印象派）が、感覚的な印象派への挑戦となった。</li><li>セザンヌは印象派展に参加したのち、故郷の南仏エクス＝アン＝プロヴァンスにこもり、「印象派を、美術館の芸術のように堅固で永続的なものにしたい」と述べたと伝えられる。</li><li>1886年にパリへ出たゴッホは、印象派と浮世絵に出会って色彩が一変した。1888年、南仏アルルに移り、ゴーギャンと約2か月の共同生活を送ったが、耳を切る事件で終わった。ゴーギャンはブルターニュのポン＝タヴァンで平らな色面と輪郭線による「総合主義」を打ち出し、1891年にタヒチへ渡った。</li></ol></div>
+<div class="blk"><h4>その後の流れ</h4><p>4人とも、生前に広く認められたとは言いがたい（スーラ31歳、ゴッホ37歳で死去）。しかし20世紀になると、セザンヌの形の分析はピカソとブラックのキュビスムへ、ゴッホの感情的な色と線は表現主義へ、ゴーギャンの平らな色面はナビ派やマティスのフォーヴィスムへ受け継がれた。「後期印象派」は、近代絵画から現代美術への橋渡しとなった。</p></div>
+</div><p class="works">オルセーで見る後期印象派の名品 ↓</p></header>
+<div class="grid"><article class="card" id="postimpressionism-0">
+  <figure><div class="pic" style="--r:1.2941" data-title="ローヌ川の星月夜" role="button" tabindex="0" aria-label="ローヌ川の星月夜を拡大"><img src="img/p26.jpg" alt="ローヌ川の星月夜（フィンセント・ファン・ゴッホ）" width="1100" height="850" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ローヌ川の星月夜</h3>
+    <p class="meta">フィンセント・ファン・ゴッホ<span>・</span>1888年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1888年9月、南フランスのアルルで、住んでいた「黄色い家」から歩いてすぐのローヌ川の岸辺で、夜に描いた。ニューヨーク近代美術館にある有名な『星月夜』（1889年）より前の作品で、ゴッホが夜空と光の表現に取り組んだ最初期の傑作。翌1889年にパリのアンデパンダン展に出品された。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>北斗七星</b>空の中央に、大きくきらめく北斗七星が描かれている。星の一つひとつが、光の輪をまとった花のように輝いている。</li><li><b>水面に映るガス灯</b>対岸のガス灯の黄色やオレンジの光が、長い筋となって川面に揺れている。当時の新しい技術だった人工の光と、星の光の対比が美しい。</li><li><b>岸辺の恋人たち</b>右下には、寄り添って歩く男女の姿がある。岸につながれた小舟とともに、壮大な夜空の下の静かな人の営みを感じさせる。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>『ローヌ川の星月夜』（1888年9月、仏: La Nuit étoilée）は、フィンセント・ファン・ゴッホが南フランスのアルルの夜空を描いた作品。当時借りていた「黄色い家」から歩いて1〜2分のローヌ川の岸辺で描かれた。同じ月に描かれた『夜のカフェテラス』や、翌1889年6月にサン＝レミで描かれた『星月夜』と並ぶ、夜空を描いた代表作の一つ。1888年10月2日に友人ウジェーヌ・ボックに送った手紙に、この絵のスケッチが添えられている。現在はオルセー美術館が所蔵している。</p><a class="src" href="https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="postimpressionism-1">
+  <figure><div class="pic" style="--r:0.8227" data-title="自画像" role="button" tabindex="0" aria-label="自画像を拡大"><img src="img/p27.jpg" alt="自画像（フィンセント・ファン・ゴッホ）" width="905" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>自画像</h3>
+    <p class="meta">フィンセント・ファン・ゴッホ<span>・</span>1889年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1889年9月、南仏サン＝レミの療養院で描かれた。前年の暮れに耳を切る事件を起こし、ゴッホは自ら療養院に入っていた。生涯に35点以上の自画像を描いたが、その中でも最後期の作品の一つ。ゴッホを晩年に診察した医師ガシェの家族が持っていたもので、のちにフランスへ寄贈された。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>渦巻く背景</b>青緑の背景が炎のように渦を巻き、上着の線とも溶け合っている。不安や張りつめた心の動きが、画面全体に広がっているようだ。</li><li><b>鋭いまなざし</b>やせた頬と、斜めにこちらを見る鋭い目。オレンジ色のひげや髪と、背景の青緑の補色（反対色）の対比が、顔を強く浮かび上がらせている。</li><li><b>向きを変える筆の跡</b>顔は形に沿った短い筆触で、背景はうねる長い筆触で描かれている。筆の動きそのものが、絵のリズムと感情をつくっている。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>ゴッホ（1853〜1890年）の肖像には、自画像、他の画家が描いた肖像、写真がある。数十点にのぼる自画像は、彼の作品の重要な一部となっている。自画像の多くは鏡を見て描かれたため、画面の右側は実際には顔の左側である可能性が高い。（※英語版Wikipediaの「ゴッホの肖像」の項目の要約）</p><a class="src" href="https://en.wikipedia.org/wiki/Portraits_of_Vincent_van_Gogh" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="postimpressionism-2">
+  <figure><div class="pic" style="--r:1.1727" data-title="カード遊びをする人々" role="button" tabindex="0" aria-label="カード遊びをする人々を拡大"><img src="img/p28.jpg" alt="カード遊びをする人々（ポール・セザンヌ）" width="1100" height="938" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>カード遊びをする人々</h3>
+    <p class="meta">ポール・セザンヌ<span>・</span>1894〜1895年頃</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>セザンヌは1890年代に、カードゲームをする農夫たちを主題に5点の連作を描いた。故郷エクス＝アン＝プロヴァンスの農夫たちがモデルとされる。オルセーにあるのは、人物を2人に絞った最も簡潔な作品で、連作の最終段階のものと考えられている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>向かい合う2人</b>パイプをくわえた左の男は暗い服、右の男は明るい服。左右対称に近い配置の中で、色と姿勢が対比されている。2人は視線を交わさず、手元のカードだけを見つめている。</li><li><b>中央のワインボトル</b>テーブルの中央に立つボトルが、画面を左右に分ける軸になっている。ボトルに映る光が、静かな画面のアクセントだ。</li><li><b>幾何学的な形</b>帽子は円筒、腕は筒、テーブルは箱のように、どっしりした形で描かれている。セザンヌは「自然を円筒、球、円錐によって扱う」と手紙に書いた。この考え方が、のちのキュビスムにつながった。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『カード遊びをする人々』（カードあそびをするひとびと、仏: Les Joueurs de cartes）は、フランスの後期印象派、ポール・セザンヌによる油絵の作品。彼の晩年にあたる1890年代に描かれた5枚の絵を指すが、それぞれは絵の大きさやカード遊びをする人数が異なっている。セザンヌはこの一連の作品のために無数のスケッチや習作を描いている。2011年に『カード遊びをする人々』の一枚がカタールの王族に売却されており、そのときについた2億5千万ドルから3億ドルと推測される価格から、かつて売却された芸術作品としては最も高価な1枚となった。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%89%E9%81%8A%E3%81%B3%E3%82%92%E3%81%99%E3%82%8B%E4%BA%BA%E3%80%85" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="postimpressionism-3">
+  <figure><div class="pic" style="--r:1.3415" data-title="タヒチの女たち" role="button" tabindex="0" aria-label="タヒチの女たちを拡大"><img src="img/p29.jpg" alt="タヒチの女たち（ポール・ゴーギャン）" width="1100" height="820" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>タヒチの女たち</h3>
+    <p class="meta">ポール・ゴーギャン<span>・</span>1891年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1891年、ゴーギャンは西洋の文明から逃れて「楽園」を求め、フランスの植民地だったタヒチへ渡った。この絵はその最初の滞在中の作品。ただ、実際のタヒチはすでに西洋化が進んでおり、ゴーギャンの描く楽園は理想や幻想でもあった。現地の少女たちとの関係も含めて、今日では植民地主義の視点から批判的に見直されている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>平らな色面と輪郭線</b>影をほとんど付けず、ピンク・赤・黄などの平らな色面を輪郭線で囲んでいる。ステンドグラスや浮世絵のような、装飾的な描き方だ。</li><li><b>2人の服の違い</b>左の女性は伝統的な花柄のパレオを巻き、右の女性は宣教師たちが持ち込んだ西洋風のピンクのドレスを着ている。伝統と西洋化の対比を読み取ることができる。</li><li><b>背景の帯</b>奥の砂浜、緑の海、黒い波が水平な帯のように重なっている。奥行きをほとんど感じさせない、平面的な画面になっている。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>『タヒチの女たち』（仏: Femmes de Tahiti）は、ポール・ゴーギャンの油彩画。2人のタヒチの女性を描いており、ゴーギャンが最初にタヒチに滞在した時期の連作の一つ。ヨーロッパの文化や美意識から離れた島の環境と人々に魅了されたゴーギャンは、2人を楽園タヒチの神秘と象徴に包まれた姿として描いた。現在はオルセー美術館が所蔵している。</p><a class="src" href="https://en.wikipedia.org/wiki/Tahitian_Women_on_the_Beach" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="postimpressionism-4">
+  <figure><div class="pic" style="--r:0.8000" data-title="サーカス" role="button" tabindex="0" aria-label="サーカスを拡大"><img src="img/p30.jpg" alt="サーカス（ジョルジュ・スーラ）" width="880" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>サーカス</h3>
+    <p class="meta">ジョルジュ・スーラ<span>・</span>1891年</p>
+    
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>スーラ最後の作品で、1891年3月のアンデパンダン展に出品中に、31歳で急死した。そのため未完のまま残された。モンマルトルにあったフェルナンド・サーカスを描いたもので、線の向きや色が感情を表すという理論を、点描で実践している。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>点描</b>色を混ぜずに小さな点を並べ、離れて見ると見る人の目の中で色が混ざる（視覚混合）ように描いている。近づいて見ると、点の細かさに驚く。</li><li><b>右上へ向かう線</b>馬の上で跳ねる曲馬乗り、宙返りする道化、馬の尻尾。右上へ向かう線と暖色は「喜び」を表すという、当時の色彩・線の理論にもとづいている。</li><li><b>描かれた額縁と観客席</b>画面の縁には、額縁のように濃い青の点で縁取りが描き込まれている。手前には後ろ姿の道化、奥の観客席には身なりの違う人々が段ごとに並び、社会の階層まで描き込まれている。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>『サーカス』（仏: Le Cirque）は、ジョルジュ・スーラの油彩画。1890〜91年に新印象派の様式で描かれた最後の作品で、1891年3月にスーラが亡くなったとき未完のまま残された。パリのオルセー美術館が所蔵している。</p><a class="src" href="https://en.wikipedia.org/wiki/The_Circus_(Seurat)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="postimpressionism-5">
+  <figure><div class="pic" style="--r:0.7745" data-title="オーヴェルの教会" role="button" tabindex="0" aria-label="オーヴェルの教会を拡大"><img src="img/p62.jpg" alt="オーヴェルの教会（フィンセント・ファン・ゴッホ）" width="852" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>オーヴェルの教会</h3>
+    <p class="meta">フィンセント・ファン・ゴッホ<span>・</span>1890年</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ゴッホが最後の約2か月を過ごした、パリ近郊のオーヴェル＝シュル＝オワーズの教会を描いた作品。亡くなる前月の1890年6月に制作された。妹への手紙では、故郷オランダで描いた古い塔の習作とほぼ同じだが、今の方が色がより表現豊かで豪華になった、と書いている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>うねる建物</b>石造りの教会なのに、屋根や壁の線が波打ち、生き物のように見える。見たままの形ではなく、感じたことを線で表している。</li><li><b>深い青の空</b>空は、手紙でも「純粋なコバルト」と書いた深い青。手前の道には日が当たっているのに、教会は自らの影の中に沈んでいる。</li><li><b>二つに分かれる道</b>道は教会の手前で左右に分かれ、一人の女性が左の道を歩いていく。教会の入口は描かれていない。分かれ道は、同じ頃の『カラスのいる麦畑』にも登場する。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>『オーヴェルの教会』（オランダ語: De kerk van Auvers、フランス語: L&#x27;église d&#x27;Auvers-sur-Oise）は、オランダのポスト印象派の画家フィンセント・ファン・ゴッホにより、1890年に描かれた油彩画。 高さ74センチ、幅94センチ。パリにあるオルセー美術館が所蔵する。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%B4%E3%82%A7%E3%83%AB%E3%81%AE%E6%95%99%E4%BC%9A" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="postimpressionism-6">
+  <figure><div class="pic" style="--r:1.2731" data-title="りんごとオレンジ" role="button" tabindex="0" aria-label="りんごとオレンジを拡大"><img src="img/p63.jpg" alt="りんごとオレンジ（ポール・セザンヌ）" width="1100" height="864" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>りんごとオレンジ</h3>
+    <p class="meta">ポール・セザンヌ<span>・</span>1899年頃</p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>セザンヌが繰り返し描いた、りんごのある静物画の代表作。数か月前に描いた、同じ道具を使う作品がロシアのエルミタージュ美術館にある。収集家カモンド伯爵の寄贈によって国の所蔵となった。身近な果物を使い、形と色で画面をどう組み立てるかを追究している。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>ずれた視点</b>果物の皿は上から見たように傾き、足つきの器は横から見たように立っている。複数の角度から見た形を一枚にまとめるこの方法は、のちのピカソたちのキュビスムにつながった。</li><li><b>転がり落ちそうな果物</b>テーブルは手前に傾き、果物は今にも落ちそうに見える。それでも白い布のひだが全体を支え、画面は不思議に安定している。</li><li><b>色で作る丸み</b>りんごの丸みは、黒い影ではなく、赤・橙・黄の色の変化で表されている。一つを拡大して、色の面がどう並んでいるかを見てみたい。</li></ol></div>
+    <details><summary>英語版Wikipediaより（要約・和訳）</summary><p>『りんごとオレンジ』は、ポール・セザンヌが1899年頃に描いた静物の油彩画で、オルセー美術館の所蔵。数か月前に同じ道具を使って描かれた、エルミタージュ美術館の『カーテンと花模様の水差しのある静物』から着想を得ている。イザック・ド・カモンド伯爵が1907年に購入し、のちにルーヴルに寄贈した。</p><a class="src" href="https://en.wikipedia.org/wiki/Still_Life_with_Apples_and_Oranges" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article></div></section><section class="tl orsay-band era6" id="paris">
+<p class="museum-en">MONUMENTS DE PARIS</p>
+<h2 class="museum">パリの名所</h2>
+<p class="note museum-lead">ルーヴルとオルセーがあるパリ中心部には、800年以上にわたる建築が集まっている。セーヌ川の中州シテ島の中世の教会から、王政の時代の橋や施設、革命後の記念碑、鉄の塔、そして現代のガラスのピラミッドまで、11か所を時代順に紹介する。絵画と同じく、建てられた時代の背景と、現地で見てほしい3つのポイントを添えた。</p>
+<h2>建築の流れ</h2>
+<p class="note">年代はおおよその目安です。</p>
+<div class="bars">
+<div class="bar era6"><i style="left:4.4%;width:23.4%"></i><b style="left:4.4%">ゴシック</b></div>
+<div class="bar era6"><i style="left:44.4%;width:32.3%"></i><b style="left:44.4%">王政期の建築</b></div>
+<div class="bar era7"><i style="left:77.8%;width:12.6%"></i><b class="out" style="left:77.8%;transform:translate(-100%,-50%)">近代の記念碑と鉄の建築</b></div>
+<div class="bar era7"><i style="left:96.7%;width:3.3%"></i><b class="out" style="left:96.7%;transform:translate(-100%,-50%)">現代建築</b></div>
+</div>
+<div class="axis"><span style="left:0%">1100</span><span style="left:33.3%">1400</span><span style="left:66.7%">1700</span><span style="left:auto;right:0">2000</span></div>
+<ul class="ev">
+<li><span>1163</span>ノートルダム大聖堂の建設が始まる</li>
+<li><span>1248</span>サント・シャペルが完成</li>
+<li><span>1607</span>アンリ4世のもとでポン・ヌフが完成</li>
+<li><span>1706</span>アンヴァリッドのドーム教会が完成</li>
+<li><span>1789</span>フランス革命。1791年に教会がパンテオンに変わる</li>
+<li><span>1836</span>凱旋門が完成。コンコルド広場にオベリスクが立つ</li>
+<li><span>1853</span>オスマンのパリ大改造が始まる（〜1870年）</li>
+<li><span>1875</span>オペラ・ガルニエが開場。サクレ・クールの建設が始まる</li>
+<li><span>1889</span>パリ万博。エッフェル塔が完成</li>
+<li><span>1989</span>ルーヴル・ピラミッドが完成</li>
+<li><span>2019</span>ノートルダム大聖堂で火災（2024年12月に再開）</li>
+</ul>
+</section><section id="paris-old" class="era era6">
+<header class="era-head"><p class="period">12〜18世紀</p><h2>中世〜王政の建築</h2><p class="intro">シテ島の大聖堂から、王が整えた橋や施設まで。信仰と王の権威を形にした建築で、パリが「王と教会の都」だった時代をたどる。</p><div class="ctx">
+<div class="blk"><h4>時代背景</h4><p>12世紀、カペー朝の王がパリを首都として固め、セーヌ川の中州のシテ島に王宮と大聖堂が並んだ。のちのパリ大学も生まれ、パリはヨーロッパの学問と信仰の中心になった。</p><p>ゴシック建築はパリ周辺（イル＝ド＝フランス地方）で生まれ、ヨーロッパ中に広がった。13世紀のルイ9世（聖王ルイ）は信仰を政治の柱とし、キリストの聖遺物を集めてサント・シャペルを建てた。</p><p>16〜17世紀、宗教戦争を終わらせたアンリ4世が橋や広場を整え、ルイ14世は絶対王政の威信を建築で示した。18世紀には啓蒙思想が広がり、古代ローマにならう新古典主義の建築が現れた。</p></div>
+<div class="blk"><h4>ロマネスク建築との違い</h4>
+<div class="cmp"><div class="row head"><div class="k"></div><div class="b">ロマネスク建築</div><div class="a">この時代</div></div><div class="row"><div class="k">構造</div><div class="b">厚い石の壁と小さな窓で、重い天井を支える</div><div class="a">尖頭アーチ・リブ・飛び梁で重さを分散し、壁を薄く高くした</div></div><div class="row"><div class="k">光</div><div class="b">堂内は暗く、壁画で信仰を伝える</div><div class="a">大きなステンドグラスで、堂内を色の光で満たす</div></div><div class="row"><div class="k">担い手</div><div class="b">地方の修道院が中心</div><div class="a">都市の大聖堂、のちに王が建築の主役になる</div></div><div class="row"><div class="k">都市</div><div class="b">建物が個別に建つ</div><div class="a">ルネサンス以降は、橋・広場・見通しの軸で街全体を設計する</div></div></div></div>
+<div class="blk"><h4>変化のきっかけ</h4><ol><li>ゴシックの誕生：1140年代、パリ北郊のサン＝ドニ修道院長シュジェールが「神は光である」という考えから、大きな窓を持つ明るい内陣を実現した。</li><li>都市の成長：12世紀の農業と商業の発展で都市が豊かになり、司教と市民が競うように大聖堂を建てた。</li><li>王権の強化：アンリ4世やルイ14世が、橋や公共施設を王の権威を示す事業として整備した。</li><li>古代の再発見：18世紀半ば、ポンペイの発掘などで古代への関心が高まり、パンテオンのような新古典主義の建築が生まれた。</li></ol></div>
+<div class="blk"><h4>その後の流れ</h4><p>1789年のフランス革命で、教会や王の建物は国のものになった。サント・ジュヌヴィエーヴ教会は偉人を祀るパンテオンに変わり、ノートルダムも一時は「理性の神殿」とされた。建築の主役は、王と教会から国家と市民へ移っていく。</p></div>
+</div><p class="works">この時代の名所 ↓</p></header>
+<div class="grid"><article class="card" id="paris-old-0">
+  <figure><div class="pic" style="--r:0.7409" data-title="ノートルダム大聖堂" role="button" tabindex="0" aria-label="ノートルダム大聖堂を拡大"><img src="img/p31.jpg" alt="ノートルダム大聖堂（司教モーリス・ド・シュリーの発願（設計者は不詳））" width="815" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ノートルダム大聖堂</h3>
+    <p class="meta">司教モーリス・ド・シュリーの発願（設計者は不詳）<span>・</span>1163〜1345年頃</p>
+    <p class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=Cath%C3%A9drale%20Notre-Dame%20de%20Paris" target="_blank" rel="noopener">📍 Googleマップ</a><a href="https://maps.apple.com/?q=Cath%C3%A9drale%20Notre-Dame%20de%20Paris" target="_blank" rel="noopener">📍 Appleマップ</a></p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>「ノートルダム」は「私たちの貴婦人」、つまり聖母マリアのこと。1163年に着工し、約200年をかけて完成した初期ゴシックの代表作だ。1804年にはナポレオンの戴冠式の会場になった（ルーヴルの新古典主義にあるダヴィッドの絵を参照）。革命後は荒れていたが、ユゴーの小説『ノートルダム・ド・パリ』（1831年）が人々の関心を呼び、建築家ヴィオレ＝ル＝デュクが19世紀に大修復した。2019年4月の火災で尖塔と屋根が焼け落ちたが、2024年12月に再開した。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>西正面の3つの扉口</b>左から「聖母の扉口」「最後の審判の扉口」「聖アンナの扉口」。中央の扉の上には、天秤で魂の重さを量る大天使ミカエルなど、最後の審判の場面が彫られている。文字を読めない人々に聖書を伝える「石の聖書」だった。</li><li><b>バラ窓と王のギャラリー</b>正面中央の直径約10mのバラ窓を背に、聖母子像が立つ。扉口の上に横一列に並ぶのは、旧約聖書のユダの王たち28体。革命のときにフランス王と誤解されて首を落とされ、今の像は19世紀の複製である。</li><li><b>飛び梁と怪物たち</b>側面や後ろに回ると、壁の外から天井の重さを支える飛び梁（フライング・バットレス）が見える。塔の上から街を見下ろす怪物像（キマイラ）は、19世紀の修復で加えられたもの。雨水を吐き出す雨どいのガーゴイルとは別物だ。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>パリのノートルダム大聖堂（パリのノートルダムだいせいどう、仏: Cathédrale Notre-Dame de Paris）は、フランス・パリのシテ島にあるローマ・カトリック教会の大聖堂、パリ司教座聖堂である。 ゴシック建築の代表格として世界的に著名であり、世界遺産「パリのセーヌ河岸」の構成資産でもある。ノートルダムとはフランス語で「我らが貴婦人」すなわち聖母マリアを指す。 パリのノートル・ダム大聖堂の正面に向かって左側のポルタイユ（正面）には、聖母マリアの聖母被昇天の主題が取り上げられている。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%BC%E3%83%88%E3%83%AB%E3%83%80%E3%83%A0%E5%A4%A7%E8%81%96%E5%A0%82_(%E3%83%91%E3%83%AA)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="paris-old-1">
+  <figure><div class="pic" style="--r:1.5048" data-title="サント・シャペル" role="button" tabindex="0" aria-label="サント・シャペルを拡大"><img src="img/p32.jpg" alt="サント・シャペル（ルイ9世の命により建設（設計者は不詳））" width="1100" height="731" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>サント・シャペル</h3>
+    <p class="meta">ルイ9世の命により建設（設計者は不詳）<span>・</span>1242〜1248年</p>
+    <p class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sainte-Chapelle%2C%20Paris" target="_blank" rel="noopener">📍 Googleマップ</a><a href="https://maps.apple.com/?q=Sainte-Chapelle%2C%20Paris" target="_blank" rel="noopener">📍 Appleマップ</a></p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ルイ9世が、ビザンツ皇帝から買い取ったキリストの「茨の冠」などの聖遺物を納めるため、シテ島の王宮の中に建てた礼拝堂。聖遺物の代金は、礼拝堂の建設費の約3倍だったと伝えられる。下層は王宮の使用人のため、上層は王と家族のための2層構造。わずか6年ほどで完成した。現在は最高裁判所などが入るパリ司法宮の敷地内にあり、入口で手荷物検査がある。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>壁がほとんどないガラスの箱</b>上層の礼拝堂は、高さ約15mの窓が壁のほぼ全体を占める。15枚のステンドグラスには、1113の聖書の場面が描かれている。日が高い晴れた日に、最も色鮮やかに見える。</li><li><b>物語を読む順番</b>ステンドグラスは入口から見て左の窓の「創世記」から始まり、旧約から新約へと物語が続く。入口の上のバラ窓は、15世紀に作られた「ヨハネの黙示録」の場面。</li><li><b>暗い下層から光の上層へ</b>最初に入る下層の礼拝堂は天井が低く、青地に金の百合（フランス王家の紋章）が描かれている。狭いらせん階段を上った瞬間、暗さから光の空間へ一気に変わる演出を味わいたい。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>サント・シャペル (Sainte chapelle）とは「聖なる礼拝堂」という意味で、フランスのパリ中心部、シテ島にあるゴシック建築の教会堂。 おそらくゴシック建築が最も輝かしかった時期の頂点ともいえる傑作である。 サント·シャペル·デュ·パレとも呼ばれ、ルイ9世（聖ルイあるいは聖王ルイ）が1239年から収集し始めた聖遺物を納めるために建設を命じたものである。コンシェルジュリーとともにカペー朝時代の王宮であるシテ宮の跡であり、現在はパリのパレ・ド・ジュスティスの一部である。2011年には、90万人以上の観光客が訪れた。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%88%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%9A%E3%83%AB" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="paris-old-2">
+  <figure><div class="pic" style="--r:1.3333" data-title="ポン・ヌフ" role="button" tabindex="0" aria-label="ポン・ヌフを拡大"><img src="img/p33.jpg" alt="ポン・ヌフ（アンリ3世が着工、アンリ4世が完成）" width="1100" height="825" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ポン・ヌフ</h3>
+    <p class="meta">アンリ3世が着工、アンリ4世が完成<span>・</span>1578〜1607年</p>
+    <p class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pont%20Neuf%2C%20Paris" target="_blank" rel="noopener">📍 Googleマップ</a><a href="https://maps.apple.com/?q=Pont%20Neuf%2C%20Paris" target="_blank" rel="noopener">📍 Appleマップ</a></p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>名前は「新しい橋」という意味だが、今のパリで最も古い橋。1578年にアンリ3世が着工し、宗教戦争による中断をはさんで、1607年にアンリ4世が完成させた。当時の橋は両側に家が建ち並ぶのが普通だったが、ポン・ヌフは家を建てず、歩道を備えた最初の橋になった。橋の上は大道芸人や露店でにぎわい、パリ一番の人気の場所だったという。シテ島の西の先端をまたいで、セーヌ川の両岸を結んでいる。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>半円形の張り出し</b>橋脚の上に並ぶ半円形のバルコニーは、かつて露店や大道芸人が集まった場所。今はベンチが置かれ、セーヌ川とルーヴルの眺めを楽しめる。</li><li><b>欄干の下の石の顔</b>欄干の下の軒には、ひげ面の男などの表情の違う石の顔（マスカロン）が約380個並んでいる。川岸や遊覧船から見上げるとよく分かる。</li><li><b>アンリ4世の騎馬像</b>シテ島の先端に立つのは、橋を完成させた人気の王アンリ4世の騎馬像。最初の像は革命のときに溶かされ、今の像は1818年に作り直されたもの。像の後ろの階段を下りると、セーヌ川に突き出したヴェール・ギャラン公園に出る。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>ポンヌフ（仏: Pont Neuf）は、フランスの首都パリのセーヌ川に架かる橋で、シテ島の先端を横切る2つの短い橋であるが、2つ合わせて1の橋と考える。ポンヌフは、フランス語で「新しい橋」の意味であるが、16世紀から17世紀にかけて建設されたものであり、パリに現存する最古の橋である。 カナ表記はポンヌフまたはポン・ヌフであるが、「ポン」に「橋」の意味があり、ポンヌフ橋という表記は二重表現になる。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%B3%E3%83%8C%E3%83%95" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="paris-old-3">
+  <figure><div class="pic" style="--r:0.7609" data-title="アンヴァリッド（廃兵院）" role="button" tabindex="0" aria-label="アンヴァリッド（廃兵院）を拡大"><img src="img/p34.jpg" alt="アンヴァリッド（廃兵院）（設計：リベラル・ブリュアン、ドームはJ.アルドゥアン＝マンサール）" width="837" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>アンヴァリッド（廃兵院）</h3>
+    <p class="meta">設計：リベラル・ブリュアン、ドームはJ.アルドゥアン＝マンサール<span>・</span>1671〜1706年</p>
+    <p class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=H%C3%B4tel%20des%20Invalides%2C%20Paris" target="_blank" rel="noopener">📍 Googleマップ</a><a href="https://maps.apple.com/?q=H%C3%B4tel%20des%20Invalides%2C%20Paris" target="_blank" rel="noopener">📍 Appleマップ</a></p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ルイ14世が、戦争で傷ついた兵士たちを受け入れるために建てた病院兼住居。最盛期には4000人ほどが暮らしたという。1706年には、王の礼拝堂として金色のドームを持つ教会が完成した。1840年にナポレオンの遺体が流刑地のセント・ヘレナ島から戻され、1861年にドームの下の墓所に納められた。現在は軍事博物館として公開されている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>金色のドーム</b>高さ約107mのドームは、1989年の革命200周年の修復で、約12kgの金を使った金箔で覆い直された。パリの街のどこからでも、晴れた日には輝いて見える。</li><li><b>ナポレオンの棺</b>ドームの真下の円形の吹き抜けをのぞき込むと、赤い石（珪岩）の巨大な棺が置かれている。周りを囲む12体の女神像は、ナポレオンの戦勝を表している。</li><li><b>屋根に並ぶ甲冑の飾り</b>北側の正面（セーヌ川側）を見ると、屋根の窓の上に兜や甲冑をかたどった飾りが並んでいる。軍の施設であることを示すデザインだ。アレクサンドル3世橋からは、芝生の広場の先にドームまで一直線の眺めになる。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>オテル・デ・ザンヴァリッド（オテル・デザンヴァリッドとも表記。1680～1735年。仏: L&#x27;hôtel des Invalides）、通称アンヴァリッド（仏: Les Invalides）は、パリにある歴史的な軍病院。廃兵院もしくは癈兵院とも書く。オテル・デ・ザンヴァリッドは単なる歴史的な観光資源ではなく現役の政府庁舎であり、2025年現在でも礼拝堂、博物館、軍事傷病者専用の入院施設、老人ホームおよび医療センターを併設している。 2024年パリオリンピックではアーチェリー会場及びマラソンのゴール地点、自転車ロードレースのスタート地点としても使用された。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%86%E3%83%AB%E3%83%BB%E3%83%87%E3%83%BB%E3%82%B6%E3%83%B3%E3%83%B4%E3%82%A1%E3%83%AA%E3%83%83%E3%83%89" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="paris-old-4">
+  <figure><div class="pic" style="--r:1.2941" data-title="パンテオン" role="button" tabindex="0" aria-label="パンテオンを拡大"><img src="img/p35.jpg" alt="パンテオン（設計：ジャック＝ジェルマン・スフロ）" width="1100" height="850" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>パンテオン</h3>
+    <p class="meta">設計：ジャック＝ジェルマン・スフロ<span>・</span>1758〜1790年</p>
+    <p class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=Panth%C3%A9on%2C%20Paris" target="_blank" rel="noopener">📍 Googleマップ</a><a href="https://maps.apple.com/?q=Panth%C3%A9on%2C%20Paris" target="_blank" rel="noopener">📍 Appleマップ</a></p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ルイ15世が病気から回復したことを感謝し、パリの守護聖人サント・ジュヌヴィエーヴに捧げる教会として建設を命じた。設計者スフロは、ゴシックの軽やかさと古代ローマの壮大さを組み合わせようとした。ところが完成直後の1791年、革命政府はこれを国の偉人を祀る霊廟（パンテオン）に変えた。正面には「祖国は偉人たちに感謝する」という銘が刻まれている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>古代神殿のような正面</b>コリント式の円柱が並ぶ正面は、ローマのパンテオンにならったもの。上の三角形の破風の彫刻（1837年）は、祖国を表す女性が偉人たちに冠を授ける場面を表している。</li><li><b>フーコーの振り子</b>ドームの下には長い振り子が吊るされている。1851年、物理学者フーコーがここで地球の自転を公開実験で示したものの再現だ。時間がたつと、揺れる方向が少しずつ回っていくのが分かる。</li><li><b>地下の墓所</b>地下にはヴォルテール、ルソー、ユゴー、ゾラ、キュリー夫妻などが眠っている。2021年には、歌手で第二次大戦のレジスタンスでもあったジョセフィン・ベーカーが、黒人女性として初めて祀られた。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>パンテオン（仏: Le Panthéon）は、フランスのパリの5区、聖ジュヌヴィエーヴの丘に位置し、幅110メートル、奥行き84メートルのギリシア十字型の平面に大ドームとコリント式の円柱を持つ新古典主義建築の建築作品である。18世紀後半に、サント=ジュヌヴィエーヴ教会として建設され、後にフランスの偉人たちの遺体を祀る墓所・墓廟となった。「パンテオン」はもともとはギリシア語で「諸神の家」といったような意味であり、日本語では「万神殿」と訳される。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%83%86%E3%82%AA%E3%83%B3_(%E3%83%91%E3%83%AA)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article></div></section><section id="paris-modern" class="era era7">
+<header class="era-head"><p class="period">19〜20世紀</p><h2>革命後〜現代の建築</h2><p class="intro">フランス革命のあと、建築の主役は王と教会から国家と市民へ移った。戦勝の記念碑、大改造された大通り、鉄の塔、そして現代のガラスのピラミッドまで、今のパリの顔をつくった建築を見る。</p><div class="ctx">
+<div class="blk"><h4>時代背景</h4><p>ナポレオン1世は戦勝を記念する凱旋門や記念柱を建て、古代ローマ帝国の首都のようなパリをめざした。</p><p>第二帝政（1852〜70年）では、セーヌ県知事オスマンが中世の入り組んだ路地を取り壊し、大通り・公園・上下水道を整えた。今のパリの街並みの多くは、この大改造で生まれた。</p><p>普仏戦争の敗北とパリ・コミューン（1870〜71年）の後、第三共和政はパリ万博（1855〜1900年に5回開催）で最新の技術と文化を世界に見せ、国の再生を示した。20世紀後半には、ミッテラン大統領の「グラン・プロジェ（大計画）」で、歴史的な街に現代建築が加えられた。</p></div>
+<div class="blk"><h4>王政時代の建築との違い</h4>
+<div class="cmp"><div class="row head"><div class="k"></div><div class="b">王政時代の建築</div><div class="a">この時代</div></div><div class="row"><div class="k">建てた人</div><div class="b">王と教会</div><div class="a">国家・市・民間企業。市民が使う施設が増える</div></div><div class="row"><div class="k">素材</div><div class="b">石が中心</div><div class="a">鉄・ガラス・コンクリートなどの工業素材が加わる</div></div><div class="row"><div class="k">目的</div><div class="b">信仰と王の威光</div><div class="a">国の栄光の記念、娯楽と交通、技術力の誇示</div></div><div class="row"><div class="k">街並み</div><div class="b">古い路地が密集する</div><div class="a">大通りと広場を直線で結ぶ、見通しのよい街並み</div></div></div></div>
+<div class="blk"><h4>変化のきっかけ</h4><ol><li>フランス革命とナポレオン：王に代わって「国民」と「軍の栄光」をたたえる記念建築が求められた。</li><li>産業革命：鉄やガラスを大量に作れるようになり、駅・橋・塔など、新しい形の建築が可能になった。</li><li>オスマンのパリ改造：大通りの交差点に、オペラ座のような街の焦点となる建物が置かれた。</li><li>万国博覧会：1889年のエッフェル塔のように、国の技術力を世界に見せる場として建築が使われた。</li></ol></div>
+<div class="blk"><h4>その後の流れ</h4><p>1970年代以降、パリでは歴史的な景観を守ることと、新しい建築を加えることの両立が課題になった。ポンピドゥー・センター（1977年）やルーヴル・ピラミッド（1989年）は当初強い反発を受けたが、今では街の顔になっている。2019年に火災にあったノートルダム大聖堂は、元の姿に修復されて2024年12月に再開した。</p></div>
+</div><p class="works">この時代の名所 ↓</p></header>
+<div class="grid"><article class="card" id="paris-modern-0">
+  <figure><div class="pic" style="--r:1.4986" data-title="エトワール凱旋門" role="button" tabindex="0" aria-label="エトワール凱旋門を拡大"><img src="img/p36.jpg" alt="エトワール凱旋門（ナポレオン1世の命により建設（設計：ジャン・シャルグラン））" width="1100" height="734" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>エトワール凱旋門</h3>
+    <p class="meta">ナポレオン1世の命により建設（設計：ジャン・シャルグラン）<span>・</span>1806〜1836年</p>
+    <p class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=Arc%20de%20Triomphe%20de%20l%27%C3%89toile%2C%20Paris" target="_blank" rel="noopener">📍 Googleマップ</a><a href="https://maps.apple.com/?q=Arc%20de%20Triomphe%20de%20l%27%C3%89toile%2C%20Paris" target="_blank" rel="noopener">📍 Appleマップ</a></p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>1805年のアウステルリッツの戦いに勝ったナポレオンが、軍の栄光をたたえるために建設を命じた。完成は1836年で、ナポレオン自身は生きてこの門を見ることはなかった。1840年、彼の遺体はこの門の下を通ってアンヴァリッドへ運ばれた。高さ約50mで、12本の大通りが星形に集まるシャルル・ド・ゴール広場（旧称エトワール＝星の広場）の中心に立っている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>「ラ・マルセイエーズ」の浮き彫り</b>シャンゼリゼ側から見て右の柱の彫刻は、リュードの『1792年の義勇兵の出発』で、通称「ラ・マルセイエーズ」。翼を広げて叫ぶ女神が兵士たちを戦いへ導く。ルーヴルのドラクロワ『民衆を導く自由の女神』と見比べたい。</li><li><b>無名戦士の墓と炎</b>アーチの真下には、第一次世界大戦で亡くなった身元不明の兵士が眠る。1923年から毎日夕方6時半に、追悼の炎をともし直す式が続いている。</li><li><b>屋上からの星形の眺め</b>地下道から入り、284段の階段で屋上へ上れる。12本の大通りが星形に広がる様子が見下ろせる。東にはシャンゼリゼからルーヴルへ、西には新凱旋門（グランダルシュ）へと続く一直線の軸が見える。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>エトワール凱旋門（エトワールがいせんもん、フランス語: Arc de triomphe de l&#x27;Étoile）は、フランス・パリのシャンゼリゼ通りの西端、シャルル・ド・ゴール広場中央に位置する凱旋門。ナポレオン1世が戦勝記念として建設を命じたもので、1836年7月29日に完成した。古代ローマの凱旋門にならう。 古代ギリシア、古代ローマを模範とする新古典主義建築の代表作である。パリはもとよりフランス全土の象徴的な建造物の一つで、単に凱旋門と言えばこのエトワール凱旋門を指すことも多く、ランドマークかつ世界有数の観光名所となっている。シャンゼリゼ通りから地下道を通って近づける。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%88%E3%83%AF%E3%83%BC%E3%83%AB%E5%87%B1%E6%97%8B%E9%96%80" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="paris-modern-1">
+  <figure><div class="pic" style="--r:1.5007" data-title="コンコルド広場" role="button" tabindex="0" aria-label="コンコルド広場を拡大"><img src="img/p37.jpg" alt="コンコルド広場（設計：アンジュ＝ジャック・ガブリエル）" width="1100" height="733" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>コンコルド広場</h3>
+    <p class="meta">設計：アンジュ＝ジャック・ガブリエル<span>・</span>1755〜1772年</p>
+    <p class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=Place%20de%20la%20Concorde%2C%20Paris" target="_blank" rel="noopener">📍 Googleマップ</a><a href="https://maps.apple.com/?q=Place%20de%20la%20Concorde%2C%20Paris" target="_blank" rel="noopener">📍 Appleマップ</a></p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ルイ15世の騎馬像を置く「ルイ15世広場」として造られた、パリで最大の広場。フランス革命中は「革命広場」と呼ばれてギロチンが置かれ、ルイ16世やマリー・アントワネットをはじめ1100人以上が処刑された。1795年、対立を乗り越える願いを込めて「コンコルド（調和）」と改名された。2024年のパリ・オリンピックでは、スケートボードなど都市型競技の会場になった。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>ルクソールのオベリスク</b>中央に立つオベリスクは、エジプトのルクソール神殿にあった約3300年前の石柱。エジプトから贈られ、1836年にここに立てられた。台座には運んで立てた方法が図で刻まれている。先端の金の飾りは1998年に加えられた。</li><li><b>8つの都市の女性像</b>広場の周りに立つ8体の女性像は、リヨン、マルセイユ、ボルドーなど、フランスの8つの大都市を表している。</li><li><b>四方へ延びる見通し</b>広場の中央に立つと、東はチュイルリー公園の先にルーヴル、西はシャンゼリゼの先に凱旋門が一直線に見える。北にはマドレーヌ寺院、南にはセーヌ川をはさんで国民議会が向き合う。四方の眺めが計算されて設計されている。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>コンコルド広場（コンコルドひろば、フランス語: Place de la Concorde）は、フランス・パリ8区にある大広場。パリのセーヌ川右岸（北岸）の中心部界隈に位置し、テュイルリー庭園と、同広場が起点となるシャンゼリゼ通りとに挟まれた場所にある。同広場から東側に向かうとパリの行政区画上1区にあたる。2024年パリオリンピックではスケートボード、自転車のBMXフリースタイル、バスケットボールの3x3、ブレイキン、同パラリンピックでは開会式の会場として使用された。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%82%B3%E3%83%AB%E3%83%89%E5%BA%83%E5%A0%B4" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="paris-modern-2">
+  <figure><div class="pic" style="--r:1.7685" data-title="オペラ・ガルニエ（ガルニエ宮）" role="button" tabindex="0" aria-label="オペラ・ガルニエ（ガルニエ宮）を拡大"><img src="img/p38.jpg" alt="オペラ・ガルニエ（ガルニエ宮）（設計：シャルル・ガルニエ）" width="1100" height="622" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>オペラ・ガルニエ（ガルニエ宮）</h3>
+    <p class="meta">設計：シャルル・ガルニエ<span>・</span>1861〜1875年</p>
+    <p class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=Palais%20Garnier%2C%20Paris" target="_blank" rel="noopener">📍 Googleマップ</a><a href="https://maps.apple.com/?q=Palais%20Garnier%2C%20Paris" target="_blank" rel="noopener">📍 Appleマップ</a></p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ナポレオン3世の新しいオペラ座の設計コンペで、無名だった35歳のシャルル・ガルニエが選ばれた。工事は普仏戦争と帝政の崩壊で中断し、1875年にようやく開場した。古典やバロックなどの様式を豪華に組み合わせたスタイルは「ナポレオン3世様式」と呼ばれる。工事中に湧き出た地下水をためる地下の貯水槽は、小説『オペラ座の怪人』（1910年）の地底湖の着想源になった。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>金色の像と緑のドーム</b>正面の屋根の両端に立つ金色の像は「調和」と「詩」を表す。その奥、緑色の屋根の頂には、竪琴を高く掲げるアポロン像が立っている。</li><li><b>大階段</b>白・赤・緑の大理石を組み合わせた大階段は、着飾った観客が互いに見たり見られたりする「もう一つの舞台」として設計された。</li><li><b>シャガールの天井画</b>客席の天井は、1964年にシャガールが描いた天井画。モーツァルトやワーグナーなど14人の作曲家のオペラやバレエの場面が、色鮮やかに描かれている。中央に吊るされた重さ約7トンのシャンデリアにも注目したい。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>ガルニエ宮（Palais Garnier）は、フランスの首都パリにある歌劇場である。単にオペラ座（l&#x27;Opéra）と呼ばれることもある。パリ国立オペラの公演会場の一つである。 フランスの王立オペラの歴史は1669年にさかのぼる。作曲家ロベール・カンベール（Robert Cambert）と組んで宮廷オペラを作っていた詩人ピエール・ペラン（Pierre Perrin）の請願が、財務総監コルベールの仲立ちでルイ14世に許可され、『音楽アカデミー』ができたのである。この名称は時代とともに、政治体制とともに変わった。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%AB%E3%83%8B%E3%82%A8%E5%AE%AE" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="paris-modern-3">
+  <figure><div class="pic" style="--r:0.6000" data-title="エッフェル塔" role="button" tabindex="0" aria-label="エッフェル塔を拡大"><img src="img/p39.jpg" alt="エッフェル塔（ギュスターヴ・エッフェルの会社が設計・建設）" width="660" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>エッフェル塔</h3>
+    <p class="meta">ギュスターヴ・エッフェルの会社が設計・建設<span>・</span>1887〜1889年</p>
+    <p class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=Tour%20Eiffel%2C%20Paris" target="_blank" rel="noopener">📍 Googleマップ</a><a href="https://maps.apple.com/?q=Tour%20Eiffel%2C%20Paris" target="_blank" rel="noopener">📍 Appleマップ</a></p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>フランス革命100周年を記念した1889年のパリ万博の入口として建てられた。高さは300m（現在はアンテナを含めて約330m）で、1930年まで世界一高い建造物だった。着工前には、モーパッサンや、オペラ座を設計したガルニエら芸術家たちが「無用で醜悪な塔」と抗議した。20年後に取り壊す予定だったが、無線通信のアンテナとして役立つことが分かり、残されることになった。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>約1万8000の部品</b>鉄の部品は工場で精密に加工され、現場では約250万本のリベットで組み立てるだけだった。そのおかげで、わずか2年2か月ほどで完成した。</li><li><b>脚の曲線と72人の名前</b>4本の脚は、風の力に耐えるよう計算された曲線を描いて上へ細くなっていく。第1展望台の外側の四面には、フランスの科学者や技術者72人の名前が金色の文字で刻まれている。</li><li><b>時間で変わる姿</b>塔は約7年ごとに塗り直されていて、下から見たときに色がそろって見えるよう、上ほど明るい色で3段階に塗り分けている。夜は毎正時に5分間、2万個の電球がきらめく。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>エッフェル塔（エッフェルとう、仏: La tour Eiffel、英: Eiffel Tower）は、フランスの首都・パリの象徴的な名所となっている塔である。パリ7区、シャン・ド・マルス公園の北西に位置する。1889年のパリ万国博覧会に際し建設された。名称は設計および建設者であるギュスターヴ・エッフェルに由来する。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%83%E3%83%95%E3%82%A7%E3%83%AB%E5%A1%94" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="paris-modern-4">
+  <figure><div class="pic" style="--r:0.7582" data-title="サクレ・クール寺院" role="button" tabindex="0" aria-label="サクレ・クール寺院を拡大"><img src="img/p40.jpg" alt="サクレ・クール寺院（設計：ポール・アバディ）" width="834" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>サクレ・クール寺院</h3>
+    <p class="meta">設計：ポール・アバディ<span>・</span>1875〜1914年</p>
+    <p class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=Basilique%20du%20Sacr%C3%A9-C%C5%93ur%20de%20Montmartre%2C%20Paris" target="_blank" rel="noopener">📍 Googleマップ</a><a href="https://maps.apple.com/?q=Basilique%20du%20Sacr%C3%A9-C%C5%93ur%20de%20Montmartre%2C%20Paris" target="_blank" rel="noopener">📍 Appleマップ</a></p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>普仏戦争の敗北とパリ・コミューン（1870〜71年）の後、「国の罪を償う」ためにカトリックの信者たちが寄付を集めて建てた大聖堂。モンマルトルの丘はコミューンの蜂起が始まった場所でもあり、建設は政治的な論争にもなった。ロマネスクとビザンティンの様式を取り入れた白いドームが特徴で、1914年に完成し、第一次世界大戦後の1919年に献堂された。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>白さを保つ石</b>外壁の石灰岩は、雨に濡れると白い成分がしみ出す性質がある。そのため、排気ガスなどで汚れにくく、年月がたっても白い姿を保っている。</li><li><b>天井のモザイク</b>正面奥の天井には、約480㎡というフランス最大級のモザイク『栄光のキリスト』が広がる。両手を広げたキリストの胸に金色の心臓（聖心＝サクレ・クール）が描かれている。</li><li><b>丘の上からの眺め</b>標高約130mのモンマルトルの丘は、パリで最も高い場所の一つ。正面の階段や、有料で上れるドームの上からパリ全体を見渡せる。オルセーで紹介したルノワールの『ムーラン・ド・ラ・ギャレット』の舞台も、この丘にある。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>サクレ・クール寺院（Basilique du Sacré-Cœur）は、フランスおよびフランス語圏に多く存在する教会堂。 「聖なる心臓」（聖心）を意味し、イエス・キリストの聖心に捧げられたことを意味する。 フランス モンマルトルのサクレ・クール寺院 (パリ) - パリのモンマルトルの丘にあるバジリカ聖堂。日本では最も良く知られ、単にサクレ・クール寺院と呼ばれた時にはこれを指すことが多い。本稿ではこれについて記述。 サクレ・クール寺院 (マルセイユ) サクレ・クール寺院 (パレ・ル・モニアル) - 10世紀のロマネスク様式のバジリカ聖堂。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%AF%E3%83%AC%E3%83%BB%E3%82%AF%E3%83%BC%E3%83%AB%E5%AF%BA%E9%99%A2" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article>
+<article class="card" id="paris-modern-5">
+  <figure><div class="pic" style="--r:2.3810" data-title="ルーヴル・ピラミッド" role="button" tabindex="0" aria-label="ルーヴル・ピラミッドを拡大"><img src="img/p41.jpg" alt="ルーヴル・ピラミッド（設計：イオ・ミン・ペイ）" width="1100" height="462" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ルーヴル・ピラミッド</h3>
+    <p class="meta">設計：イオ・ミン・ペイ<span>・</span>1985〜1989年</p>
+    <p class="maps"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pyramide%20du%20Louvre%2C%20Paris" target="_blank" rel="noopener">📍 Googleマップ</a><a href="https://maps.apple.com/?q=Pyramide%20du%20Louvre%2C%20Paris" target="_blank" rel="noopener">📍 Appleマップ</a></p>
+    <details class="bgd"><summary><span class="tag">作品の背景</span></summary><p>ミッテラン大統領の「グラン・ルーヴル」計画の一部。宮殿の一部を使っていた財務省を移して美術館を広げ、入口が狭く分かりにくい問題を解決するため、中庭の地下に大きな玄関ホールを作った。その天窓として、中国系アメリカ人の建築家イオ・ミン・ペイがガラスのピラミッドを設計した。歴史ある宮殿に現代建築を置くことに激しい反対が起きたが、今ではルーヴルの象徴になっている。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>ガラスと鋼の網</b>高さ約21m、底辺の一辺は約35m。673枚のガラス板を細い鋼材とケーブルで支え、ピラミッド越しに宮殿の外観が透けて見えるように工夫されている。</li><li><b>宮殿と映し合う形</b>ピラミッドは周りの宮殿の正面を隠さないよう、透明で単純な幾何学の形が選ばれた。周りの池と噴水がピラミッドと宮殿を水面に映し、夜のライトアップでは特に美しい。</li><li><b>逆さのピラミッド</b>地下のショッピング街カルーゼル・デュ・ルーヴルには、天井から吊り下がる「逆さのピラミッド」（1993年）がある。小説・映画『ダ・ヴィンチ・コード』の結末の舞台としても知られる。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>ルーヴル・ピラミッド（仏: Pyramide du Louvre）は、パリのルーヴル美術館（ルーヴル宮殿）の中庭であるナポレオン広場 (Cour Napoléon) に設置されている、ガラスと金属で制作されたピラミッド。小さな三つのピラミッドに囲まれた中央の大きなピラミッドは、ルーヴル美術館のメイン・エントランスとして使用されている。1989年に完成したこのピラミッドは、パリのランドマークとなりつつある。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%AB%E3%83%BC%E3%83%B4%E3%83%AB%E3%83%BB%E3%83%94%E3%83%A9%E3%83%9F%E3%83%83%E3%83%89" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article></div></section><section class="tl orsay-band era8" id="kings">
+<p class="museum-en">ROIS DE FRANCE</p>
+<h2 class="museum">フランスの王たち</h2>
+<p class="note museum-lead">このページで紹介した絵画や名所の多くは、王や皇帝の注文や命令で生まれた。ルーヴルを城塞として建てた王から、パリを大改造した皇帝まで、作品や名所とのつながりが深い10人を年代順に紹介する。各人物の「関連する作品・名所」をタップすると、その解説に移動できる。</p>
+<h2>王朝の流れ</h2>
+<p class="note">ナポレオン1世とナポレオン3世は、王ではなく皇帝。</p>
+<div class="bars">
+<div class="bar era8"><i style="left:0.0%;width:28.5%"></i><b style="left:0.0%">カペー朝</b></div>
+<div class="bar era8"><i style="left:28.5%;width:32.6%"></i><b style="left:28.5%">ヴァロワ朝</b></div>
+<div class="bar era9"><i style="left:61.1%;width:25.4%"></i><b style="left:61.1%">ブルボン朝</b></div>
+<div class="bar era10"><i style="left:88.0%;width:8.2%"></i><b class="out" style="left:88.0%;transform:translate(-100%,-50%)">帝政・七月王政</b></div>
+</div>
+<div class="axis"><span style="left:0%">1100</span><span style="left:25.0%">1300</span><span style="left:50.0%">1500</span><span style="left:75.0%">1700</span><span style="left:auto;right:0">1900</span></div>
+<ul class="ev">
+<li><span>1180</span>フィリップ2世が即位。1190年頃にルーヴルの城塞を建てる</li>
+<li><span>1226</span>ルイ9世が即位。1248年にサント・シャペルが完成</li>
+<li><span>1515</span>フランソワ1世が即位。翌年レオナルド・ダ・ヴィンチを招く</li>
+<li><span>1589</span>アンリ4世が即位し、ブルボン朝が始まる</li>
+<li><span>1643</span>ルイ14世が即位。1682年に宮廷をヴェルサイユへ移す</li>
+<li><span>1715</span>ルイ15世が即位</li>
+<li><span>1774</span>ルイ16世が即位</li>
+<li><span>1789</span>フランス革命。1792年に王政が廃止され、翌年ルイ16世が処刑される</li>
+<li><span>1804</span>ナポレオン1世が皇帝になる</li>
+<li><span>1830</span>七月革命。ルイ＝フィリップが即位</li>
+<li><span>1852</span>ナポレオン3世が皇帝になる</li>
+<li><span>1870</span>普仏戦争の敗北で第二帝政が崩壊</li>
+</ul>
+</section><section id="kings-medieval" class="era era8">
+<header class="era-head"><p class="period">12〜16世紀</p><h2>中世〜ルネサンスの王</h2><p class="intro">パリ周辺の一領主にすぎなかった王が、領土と権威を広げてフランス全体の支配者になり、ルネサンスの芸術を呼び込むまで。</p><div class="ctx">
+<div class="blk"><h4>時代背景</h4><p>10世紀末に始まったカペー朝の王は、はじめはパリ周辺を治める一領主にすぎず、各地の諸侯の方が強い力を持っていた。</p><p>12〜13世紀、フィリップ2世がイングランド王からノルマンディーなどを奪い、ルイ9世が法と信仰で王の権威を高めた。王はフランス全体の支配者へと成長していく。</p><p>16世紀、ヴァロワ朝のフランソワ1世はイタリア戦争を通じてルネサンス文化に触れ、芸術家と作品をフランスに招いた。</p></div>
+<div class="blk"><h4>初期の封建時代との違い</h4>
+<div class="cmp"><div class="row head"><div class="k"></div><div class="b">初期の封建時代</div><div class="a">この時代</div></div><div class="row"><div class="k">王の力</div><div class="b">パリ周辺だけ。各地の諸侯の方が強い</div><div class="a">領土を広げ、役人と法で国を治める</div></div><div class="row"><div class="k">首都</div><div class="b">王は各地を移動して暮らす</div><div class="a">パリが政治と文化の中心になる</div></div><div class="row"><div class="k">文化</div><div class="b">教会と修道院が中心</div><div class="a">王が建築や芸術の大きな注文主になる</div></div></div></div>
+<div class="blk"><h4>変化のきっかけ</h4><ol><li>領土の拡大：フィリップ2世がブーヴィーヌの戦い（1214年）に勝ち、王の領地が大きく広がった。</li><li>信仰による権威：ルイ9世は十字軍と公正な裁きで「聖王」とたたえられ、王の地位を神聖なものにした。</li><li>イタリアとの出会い：イタリア戦争（1494〜1559年）で、フランスの王侯はルネサンスの芸術を直接目にした。</li></ol></div>
+<div class="blk"><h4>その後の流れ</h4><p>16世紀後半、カトリックとプロテスタントが争う宗教戦争でフランスは分裂する。これを終わらせたのが、ブルボン朝を開いたアンリ4世だった。</p></div>
+</div><p class="works">この時代の王 ↓</p></header>
+<div class="grid"><article class="card" id="kings-medieval-0">
+  <figure><div class="pic" style="--r:0.7909" data-title="フィリップ2世（尊厳王）" role="button" tabindex="0" aria-label="フィリップ2世（尊厳王）を拡大"><img src="img/p42.jpg" alt="フィリップ2世（尊厳王）の肖像画" width="870" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>フィリップ2世（尊厳王）</h3>
+    <p class="meta">カペー朝<span>・</span>在位 1180〜1223年</p>
+    <div class="rel"><span class="tag">関連する作品・名所</span><ul><li><a href="#louvre">ルーヴル美術館</a>：1190年頃に城塞として建てたのが始まり</li><li><a href="#paris-old-0">ノートルダム大聖堂</a>：在位中に建設が進む</li></ul></div>
+    <details class="bgd"><summary><span class="tag">人物の背景</span></summary><p>15歳で即位し、イングランド王が持っていたノルマンディーなどフランス西部の領地を奪い返して、王の領地を大きく広げた。この功績から「尊厳王（オーギュスト）」と呼ばれる。パリでは道路の舗装や中央市場（レ・アル）の整備を進め、町を城壁で囲んだ。ルーヴルの歴史は、この城壁の外側を守る城塞として1190年頃に建てられたことから始まる。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>ルーヴルの始まり</b>城壁の西側を守るため、セーヌ川沿いに円塔と堀を持つ城塞を築いた。これが後の宮殿と美術館の出発点。美術館の地下（シュリー翼）では、1980年代の発掘で見つかった城塞の土台を見ることができる。</li><li><b>ブーヴィーヌの戦い</b>1214年、イングランド王と神聖ローマ皇帝の連合軍に勝利した。この勝利で、王の力が国中に認められるようになった。</li><li><b>ノートルダムの時代</b>在位中にノートルダム大聖堂の建設が進み、1200年頃には西正面の工事が始まった。王と教会がパリを首都らしく整えていった時代だった。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>フィリップ2世（Philippe II, 1165年8月21日 - 1223年7月14日）は、フランス・カペー朝第7代の王（在位：1180年 - 1223年）。ルイ7世と妃でシャンパーニュ伯兼ブロワ伯ティボー4世の娘アデルの子。フランス最初の偉大な王と評価され、尊厳王（オーギュスト、Auguste）と呼ばれた。 父王の崩御により15歳で即位し、当初は舅であるエノー伯ボードゥアン5世の摂政下にあったが、間もなく親政を始めた。エノー伯やシャンパーニュ伯などの強力な北部諸侯を抑え、婚姻政策によりヴァロワなどを得た。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%972%E4%B8%96_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article><article class="card" id="kings-medieval-1">
+  <figure><div class="pic" style="--r:0.7782" data-title="ルイ9世（聖王ルイ）" role="button" tabindex="0" aria-label="ルイ9世（聖王ルイ）を拡大"><img src="img/p43.jpg" alt="ルイ9世（聖王ルイ）の肖像画" width="856" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ルイ9世（聖王ルイ）</h3>
+    <p class="meta">カペー朝<span>・</span>在位 1226〜1270年</p>
+    <div class="rel"><span class="tag">関連する作品・名所</span><ul><li><a href="#paris-old-1">サント・シャペル</a>：茨の冠を納めるために建てた</li><li><a href="#paris-old-0">ノートルダム大聖堂</a>：茨の冠は現在ここに保管されている</li></ul></div>
+    <details class="bgd"><summary><span class="tag">人物の背景</span></summary><p>12歳で即位し、母ブランシュ・ド・カスティーユの補佐を受けて国を治めた。公正な裁判で知られ、熱心な信仰から2度の十字軍を率いたが、2度目の遠征中にチュニスで病死した。1297年に聖人とされ、フランスの王で聖人になったのは彼だけである。肖像画は、後の時代にエル・グレコが想像で描いたもの。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>サント・シャペルの建設</b>ビザンツ皇帝から買い取った「茨の冠」を納めるため、サント・シャペルを建てた。聖遺物を持つことで、フランス王の権威は神聖なものになった。</li><li><b>樫の木の下の裁き</b>パリ東部のヴァンセンヌの森で、樫の木の下に座り、身分を問わず訴えを聞いたと伝えられる。「公正な王」の姿は、後の王たちの手本になった。</li><li><b>各地に残る名前</b>パリ中心部のサン＝ルイ島や、アメリカのセントルイスなど、彼の名前を持つ地名が世界中にある。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>ルイ9世（Louis IX, 1214年4月25日 - 1270年8月25日）は、フランス王国カペー朝第9代の国王（在位：1226年 - 1270年）。ルイ8世とカスティーリャ王アルフォンソ8世の娘ブランシュの子。死後、カトリック教会より列聖され、ここから、Saint-Louis（サン＝ルイ）と呼ばれるようになった。これは日本語では聖ルイあるいは聖王ルイと訳される。アメリカの都市、セントルイス（ミズーリ州）の地名の由来ともなった（セントルイスは、Saint-Louisを英語読みしたもの）。ブルボン家の先祖でもあり、同家の王の多くがルイを名乗るのも彼に由来すると思われる。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A49%E4%B8%96_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article><article class="card" id="kings-medieval-2">
+  <figure><div class="pic" style="--r:0.7700" data-title="フランソワ1世" role="button" tabindex="0" aria-label="フランソワ1世を拡大"><img src="img/p44.jpg" alt="フランソワ1世の肖像画" width="847" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>フランソワ1世</h3>
+    <p class="meta">ヴァロワ朝<span>・</span>在位 1515〜1547年</p>
+    <div class="rel"><span class="tag">関連する作品・名所</span><ul><li><a href="#renaissance-0">モナ・リザ</a>：王のコレクションに入る</li><li><a href="#renaissance-2">美しき女庭師</a>：王が手に入れたと伝えられる</li><li><a href="#renaissance-1">岩窟の聖母</a>：王家のコレクションに伝わる</li><li><a href="#louvre">ルーヴル美術館</a>：城塞を宮殿に建て替え始めた</li></ul></div>
+    <details class="bgd"><summary><span class="tag">人物の背景</span></summary><p>20歳で即位した、ルネサンスを愛した王。イタリア戦争でミラノを奪い合う中でイタリアの芸術に魅せられ、1516年に晩年のレオナルド・ダ・ヴィンチをフランスに招いて、アンボワーズ近くの館を与えた。王が集めたイタリア絵画が、ルーヴル美術館の絵画コレクションの出発点になった。肖像画はジャン・クルーエ作で、ルーヴルが所蔵している。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>モナ・リザを手に入れた王</b>レオナルドが亡くなるまで手元に置いた『モナ・リザ』は、その後フランソワ1世が手に入れたとされる。こうしてフランス王家の宝となった。</li><li><b>ルーヴルを宮殿へ</b>1546年、中世の城塞だったルーヴルを取り壊し、建築家レスコにルネサンス様式の宮殿を建てさせた。今の中庭（クール・カレ）の西側に、その最初の部分が残っている。</li><li><b>フランス語を国の言葉に</b>1539年のヴィレル＝コトレの勅令で、裁判や公文書にラテン語ではなくフランス語を使うよう定めた。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>フランソワ1世（仏：François Ier、1494年9月12日 - 1547年3月31日）は、ヴァロワ朝の第9代フランス国王（在位：1515年 - 1547年）。アングレーム伯シャルル・ドルレアン（シャルル5世の曾孫、ルイ12世の従兄）とルイーズ・ド・サヴォワ（サヴォイア公フィリッポ2世の娘）との間に生まれた。ジャンヌ・ダルクの戦友ジャン・ド・デュノワは大叔父である。 スペイン国王カルロス1世と神聖ローマ皇帝位を争ったが敗北し、カルロス1世がカール5世として即位した。国内では王権強化に努める一方で対外的にはイタリア戦争を続けてカール5世に対抗。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%BD%E3%83%AF1%E4%B8%96_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article></div></section><section id="kings-bourbon" class="era era9">
+<header class="era-head"><p class="period">1589〜1792年</p><h2>ブルボン朝の王</h2><p class="intro">宗教戦争を終わらせたアンリ4世から、絶対王政の頂点ルイ14世、そしてフランス革命で処刑されたルイ16世まで。</p><div class="ctx">
+<div class="blk"><h4>時代背景</h4><p>アンリ4世が宗教戦争を終わらせ、1598年のナントの勅令でプロテスタントの信仰を認めた。</p><p>ルイ14世は王にすべての権力を集める絶対王政を築き、1682年に宮廷をヴェルサイユへ移した。王の宮殿だったルーヴルには、王立アカデミーや芸術家が入るようになった。</p><p>18世紀、たび重なる戦争と宮廷の出費で国の財政は悪化し、啓蒙思想が王の権威そのものを問い始めた。</p></div>
+<div class="blk"><h4>中世の王との違い</h4>
+<div class="cmp"><div class="row head"><div class="k"></div><div class="b">中世の王</div><div class="a">この時代</div></div><div class="row"><div class="k">政治</div><div class="b">諸侯や貴族と力を分け合う</div><div class="a">王がすべての権力を握る絶対王政</div></div><div class="row"><div class="k">宮廷</div><div class="b">パリのルーヴルやシテ島</div><div class="a">ヴェルサイユに貴族を集め、儀式で支配する</div></div><div class="row"><div class="k">建築</div><div class="b">教会や城塞が中心</div><div class="a">宮殿・広場・公共施設で王の威光を示す</div></div></div></div>
+<div class="blk"><h4>変化のきっかけ</h4><ol><li>宗教戦争の終結：アンリ4世のもとで国内がまとまり、強い王が求められた。</li><li>フロンドの乱（1648〜53年）：少年時代のルイ14世は貴族の反乱でパリを追われた。この経験から、貴族を抑えこむ体制をつくった。</li><li>財政危機：アメリカ独立戦争への参戦などで借金がふくらみ、1789年の三部会の招集につながった。</li></ol></div>
+<div class="blk"><h4>その後の流れ</h4><p>1789年にフランス革命が起き、1792年に王政は廃止された。翌1793年、ルイ16世はコンコルド広場（当時の革命広場）で処刑された。同じ年、ルーヴルは国民のための美術館として開館した。</p></div>
+</div><p class="works">この時代の王 ↓</p></header>
+<div class="grid"><article class="card" id="kings-bourbon-0">
+  <figure><div class="pic" style="--r:0.7773" data-title="アンリ4世" role="button" tabindex="0" aria-label="アンリ4世を拡大"><img src="img/p45.jpg" alt="アンリ4世の肖像画" width="855" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>アンリ4世</h3>
+    <p class="meta">ブルボン朝<span>・</span>在位 1589〜1610年</p>
+    <div class="rel"><span class="tag">関連する作品・名所</span><ul><li><a href="#paris-old-2">ポン・ヌフ</a>：完成させた。騎馬像が立つ</li><li><a href="#baroque-2">マリー・ド・メディシスの生涯</a>：王妃マリーの連作。マルセイユ上陸は王との結婚のため</li><li><a href="#louvre">ルーヴル美術館</a>：大回廊を造らせた</li></ul></div>
+    <details class="bgd"><summary><span class="tag">人物の背景</span></summary><p>プロテスタントの指導者だったが、カトリックに改宗して王となり、ブルボン朝を開いた。「パリはミサに値する」と言ったと伝えられる。1598年のナントの勅令でプロテスタントの信仰を認め、30年以上続いた宗教戦争を終わらせた。民衆に人気が高く「良王アンリ」と呼ばれたが、1610年にパリで狂信的なカトリック教徒に暗殺された。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>ポン・ヌフの完成</b>1607年にポン・ヌフを完成させた。橋の途中のシテ島の先端には、今も彼の騎馬像が立っている。</li><li><b>ルーヴルの大回廊</b>セーヌ川沿いに、ルーヴル宮とチュイルリー宮をつなぐ長い大回廊（グランド・ギャラリー）を造らせた。今は『モナ・リザ』の部屋の近くで、イタリア絵画が並ぶ展示室になっている。</li><li><b>「日曜日には鶏を鍋に」</b>すべての農民が日曜日に鶏の煮込みを食べられるように、と願ったと伝えられる。民衆の暮らしを気にかけた王として記憶されている。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>アンリ4世（フランス語: Henri IV、1553年12月13日 - 1610年5月14日）は、ブルボン朝初代のフランス国王（在位：1589年8月2日 - 1610年5月14日）、およびナバラ国王エンリケ3世（バスク語: Henrike III.a、在位：1572年6月9日 - 1610年5月14日）。 ユグノー戦争で叔父コンデ公ルイ1世が戦死したため、年少にしてユグノーの盟主となる。1572年、自身の婚礼に際して企てられたサン・バルテルミの虐殺に遭遇したが、カトリックに改宗して難を避け、1576年に脱走して再びプロテスタントに復帰し、1589年のアンリ3世の暗殺により王位を継承する。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%AA4%E4%B8%96_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article><article class="card" id="kings-bourbon-1">
+  <figure><div class="pic" style="--r:0.7036" data-title="ルイ14世（太陽王）" role="button" tabindex="0" aria-label="ルイ14世（太陽王）を拡大"><img src="img/p46.jpg" alt="ルイ14世（太陽王）の肖像画" width="774" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ルイ14世（太陽王）</h3>
+    <p class="meta">ブルボン朝<span>・</span>在位 1643〜1715年</p>
+    <div class="rel"><span class="tag">関連する作品・名所</span><ul><li><a href="#paris-old-3">アンヴァリッド</a>：負傷兵のために建てた</li><li><a href="#louvre">ルーヴル美術館</a>：東側の柱廊を造る。宮廷はヴェルサイユへ</li></ul></div>
+    <details class="bgd"><summary><span class="tag">人物の背景</span></summary><p>4歳で即位し、72年にわたって在位した。ヨーロッパの歴史で最も長く在位した君主の一人である。少年時代に貴族の反乱（フロンドの乱）でパリを追われた経験から、貴族を抑えて王にすべての権力を集める絶対王政を完成させた。1682年に宮廷をヴェルサイユ宮殿へ移し、芸術・建築・バレエを王の威光を示す手段として使った。肖像画は宮廷画家リゴーの作で、ルーヴルが所蔵している。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>アンヴァリッドの建設</b>戦争で傷ついた兵士のためにアンヴァリッドを建てた。たび重なる戦争を続けた王が、兵士への報いとして造らせた施設だった。</li><li><b>ルーヴルの東側の柱廊</b>ルーヴル宮の東側正面に、長い柱廊（コロナード）を造らせた。イタリアの巨匠ベルニーニの案は採用されず、フランス独自の古典主義の代表作となった。</li><li><b>赤いヒールの靴</b>リゴーの肖像画では、王は白い絹の靴下と赤いヒールの靴で脚を見せている。赤いヒールは、王の宮廷で許された特権の印だった。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>ルイ14世（仏: Louis XIV、1638年9月5日 - 1715年9月1日）は、ブルボン朝第3代のフランス国王（在位: 1643年5月14日 - 1715年9月1日）である。ナバラ国王としてはルイス3世（バスク語: Luis III.a）である。 ルイ13世の長子であり、妃はスペイン国王であるフェリペ4世の娘マリー・テレーズ・ドートリッシュである。王朝の最盛期を築き、ルイ大王 (Louis le Grand) 、太陽王 (le Roi Soleil) と呼ばれた。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A414%E4%B8%96_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article><article class="card" id="kings-bourbon-2">
+  <figure><div class="pic" style="--r:0.7864" data-title="ルイ15世" role="button" tabindex="0" aria-label="ルイ15世を拡大"><img src="img/p47.jpg" alt="ルイ15世の肖像画" width="865" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ルイ15世</h3>
+    <p class="meta">ブルボン朝<span>・</span>在位 1715〜1774年</p>
+    <div class="rel"><span class="tag">関連する作品・名所</span><ul><li><a href="#paris-old-4">パンテオン</a>：病の回復を感謝して建設を誓った</li><li><a href="#paris-modern-1">コンコルド広場</a>：自分の騎馬像のための広場として造らせた</li></ul></div>
+    <details class="bgd"><summary><span class="tag">人物の背景</span></summary><p>曾祖父ルイ14世の死により、わずか5歳で即位した。治世の前半は平和と繁栄が続き「最愛王」と呼ばれた。しかし七年戦争（1756〜63年）で北アメリカやインドの植民地の多くをイギリスに奪われ、国の財政は悪化した。宮廷ではポンパドゥール夫人が芸術の保護者として影響力を持ち、優雅なロココ文化が花開いた。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>パンテオンの誓い</b>1744年、重い病から回復したことを感謝して、パリの守護聖人サント・ジュヌヴィエーヴに捧げる教会の建設を誓った。これが今のパンテオンである。</li><li><b>ルイ15世広場</b>自分の騎馬像を置くため、「ルイ15世広場」を造らせた。のちのコンコルド広場で、像は革命のときに壊された。</li><li><b>「わが亡き後に洪水よ来たれ」</b>後のことはどうでもよい、という意味のこの言葉は、王またはポンパドゥール夫人が言ったと伝えられる。行き詰まっていく王政を象徴する言葉として知られる。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>ルイ15世（フランス語: Louis XV、1710年2月15日 - 1774年5月10日）は、ブルボン朝第4代フランス国王（在位：1715年9月1日 - 1774年5月10日）。ナバラ国王としてはルイス4世（バスク語: Luis IV.a）。 ブルボン朝第一の美貌をうたわれ、癒しを求めて多くの愛妾を持ったルイ15世は、その長い治世において、フランスの文化・芸術をヨーロッパ全土に浸透させ、啓蒙主義が台頭した時代を治めた。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A415%E4%B8%96_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article><article class="card" id="kings-bourbon-3">
+  <figure><div class="pic" style="--r:0.7091" data-title="ルイ16世" role="button" tabindex="0" aria-label="ルイ16世を拡大"><img src="img/p48.jpg" alt="ルイ16世の肖像画" width="780" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ルイ16世</h3>
+    <p class="meta">ブルボン朝<span>・</span>在位 1774〜1792年</p>
+    <div class="rel"><span class="tag">関連する作品・名所</span><ul><li><a href="#paris-modern-1">コンコルド広場</a>：ここで処刑された</li><li><a href="#neoclassicism-0">ホラティウス兄弟の誓い</a>：王室の注文で描かれた</li><li><a href="#louvre">ルーヴル美術館</a>：美術館にする計画が始まる</li></ul></div>
+    <details class="bgd"><summary><span class="tag">人物の背景</span></summary><p>祖父ルイ15世の後を継いで19歳で即位した。王妃はオーストリアの皇女マリー・アントワネット。錠前作りが趣味の、まじめで内気な王だったと言われる。アメリカ独立戦争の支援などで財政危機が深まり、1789年に三部会を招集したことがフランス革命の始まりとなった。1791年に国外へ逃げようとして失敗し（ヴァレンヌ事件）、国民の信頼を失った。1792年に王政は廃止された。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>コンコルド広場での処刑</b>1793年1月21日、祖父の名を持っていた広場（当時は革命広場）で、ギロチンにより処刑された。同じ年の10月には、王妃マリー・アントワネットも同じ広場で処刑された。</li><li><b>ルーヴル美術館の構想</b>王の治世中、ルーヴルの大回廊を美術館にする計画が進められていた。革命政府はこれを引き継ぎ、1793年に国民のための美術館として開館した。</li><li><b>ダヴィッドの時代</b>ダヴィッドの『ホラティウス兄弟の誓い』（1784年）は、王の建築総監を通じた王室の注文で描かれた。しかし作品が描いた「祖国への忠誠」は、やがて革命の理想として受け取られた。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>ルイ16世（フランス語: Louis XVI、1754年8月23日 - 1793年1月21日）は、ブルボン朝第5代フランス国王（在位：1774年5月10日 - 1792年8月10日）。ナバラ国王としてはルイス5世（バスク語: Luis V.a）。ルイ15世の孫。王妃は神聖ローマ皇帝フランツ1世と皇后マリア・テレジアの娘マリー・アントワネット。 在位中の1789年にフランス革命が起こり、1792年に王権が停止し、翌年処刑された。1791年憲法に宣誓して以後は、称号は「フランス国王」ではなく「フランス人の王」と呼ばれた 。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A416%E4%B8%96_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article></div></section><section id="kings-modern" class="era era10">
+<header class="era-head"><p class="period">1804〜1870年</p><h2>革命後の皇帝と王</h2><p class="intro">革命のあと、帝政・王政・共和政がめまぐるしく入れ替わった時代。ナポレオンとその甥が、今のパリの姿を大きく形づくった。</p><div class="ctx">
+<div class="blk"><h4>時代背景</h4><p>革命後の混乱の中で軍人ナポレオンが権力を握り、1804年に皇帝となった（第一帝政）。</p><p>ナポレオンの失脚後にブルボン家の王が戻ったが（復古王政）、1830年の七月革命で倒れ、ルイ＝フィリップが「フランス人の王」となった（七月王政）。</p><p>1848年の二月革命で王政は終わった。ナポレオンの甥ルイ＝ナポレオンが大統領に選ばれ、1852年に皇帝ナポレオン3世となった（第二帝政）。</p></div>
+<div class="blk"><h4>ブルボン朝の絶対王政との違い</h4>
+<div class="cmp"><div class="row head"><div class="k"></div><div class="b">ブルボン朝の絶対王政</div><div class="a">この時代</div></div><div class="row"><div class="k">王である理由</div><div class="b">神から授かった王権</div><div class="a">国民投票や革命で選ばれたことを強調する</div></div><div class="row"><div class="k">称号</div><div class="b">フランス王</div><div class="a">「フランス人の皇帝」「フランス人の王」</div></div><div class="row"><div class="k">建築</div><div class="b">宮殿と教会</div><div class="a">凱旋門や大通りなど、国家と国民の栄光を示す公共建築</div></div></div></div>
+<div class="blk"><h4>変化のきっかけ</h4><ol><li>フランス革命：王の権力は神ではなく国民から来る、という考えが広まった。</li><li>政変の繰り返し：1789年から1870年までに、帝政・王政・共和政が何度も入れ替わった。</li><li>産業革命：鉄道や工業の発展で、パリは近代都市へ大きく作り変えられた。</li></ol></div>
+<div class="blk"><h4>その後の流れ</h4><p>1870年、普仏戦争でナポレオン3世がプロイセン軍の捕虜となり、第二帝政は崩壊した。その後のフランスは共和政が続き、王や皇帝が国を治めることはなくなった。</p></div>
+</div><p class="works">この時代の王 ↓</p></header>
+<div class="grid"><article class="card" id="kings-modern-0">
+  <figure><div class="pic" style="--r:0.6382" data-title="ナポレオン1世" role="button" tabindex="0" aria-label="ナポレオン1世を拡大"><img src="img/p49.jpg" alt="ナポレオン1世の肖像画" width="702" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ナポレオン1世</h3>
+    <p class="meta">皇帝（第一帝政）<span>・</span>在位 1804〜1814年、1815年</p>
+    <div class="rel"><span class="tag">関連する作品・名所</span><ul><li><a href="#neoclassicism-1">ナポレオン一世の戴冠式</a>：自らの戴冠式を描かせた</li><li><a href="#paris-old-0">ノートルダム大聖堂</a>：戴冠式の会場</li><li><a href="#paris-modern-0">エトワール凱旋門</a>：戦勝記念に建設を命じた</li><li><a href="#paris-old-3">アンヴァリッド</a>：墓がある</li><li><a href="#renaissance-3">カナの婚宴</a>：遠征先から運ばせた</li></ul></div>
+    <details class="bgd"><summary><span class="tag">人物の背景</span></summary><p>コルシカ島出身の軍人。革命後の戦争で次々に勝利して名声を得て、1799年のクーデターで政権を握り、1804年に国民投票を経て皇帝となった。ナポレオン法典で、法の下の平等など革命の成果を制度にした。ヨーロッパの大半を支配したが、1812年のロシア遠征に失敗して退位した。1815年にワーテルローの戦いに敗れ、大西洋の孤島セント・ヘレナに流された。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>ノートルダムでの戴冠式</b>1804年12月、ノートルダム大聖堂で皇帝の戴冠式を挙げた。ダヴィッドの大作『ナポレオン一世の戴冠式』に、その場面が描かれている。</li><li><b>凱旋門とアンヴァリッド</b>アウステルリッツの戦いの勝利を記念して凱旋門を建てさせたが、完成を見ることはなかった。遺体は1840年にパリへ戻り、今はアンヴァリッドのドームの下に眠る。</li><li><b>ルーヴルと戦利品</b>遠征先から多くの美術品をパリへ運ばせ、ルーヴルは一時「ナポレオン美術館」と呼ばれた。『カナの婚宴』もその一つで、失脚後も返還されずにルーヴルに残った。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>ナポレオン・ボナパルト（フランス語: Napoléon Bonaparte、出生名（1794年以前）: ナポレオーネ・ディ・ブオナパルテ、イタリア語: Napoleone di Buonaparte、1769年8月15日 - 1821年5月5日）は、フランス革命期の軍人、革命家で、フランス第一帝政の皇帝に即位してナポレオン1世（フランス語: Napoléon Ier、在位:1804年 - 1814年、1815年）となった。1世から7世まで存在するが、単にナポレオンと言えばナポレオン1世を指す。 フランス革命後の混乱を収拾し、軍事独裁政権を確立した。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B3%E3%83%BB%E3%83%9C%E3%83%8A%E3%83%91%E3%83%AB%E3%83%88" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article><article class="card" id="kings-modern-1">
+  <figure><div class="pic" style="--r:0.6464" data-title="ルイ＝フィリップ" role="button" tabindex="0" aria-label="ルイ＝フィリップを拡大"><img src="img/p50.jpg" alt="ルイ＝フィリップの肖像画" width="711" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ルイ＝フィリップ</h3>
+    <p class="meta">オルレアン家（七月王政）<span>・</span>在位 1830〜1848年</p>
+    <div class="rel"><span class="tag">関連する作品・名所</span><ul><li><a href="#romanticism-3">民衆を導く自由の女神</a>：即位のきっかけの七月革命を描く</li><li><a href="#paris-modern-0">エトワール凱旋門</a>：1836年に完成させた</li><li><a href="#paris-modern-1">コンコルド広場</a>：オベリスクを立てた</li><li><a href="#paris-old-3">アンヴァリッド</a>：ナポレオンの遺体を迎えた</li></ul></div>
+    <details class="bgd"><summary><span class="tag">人物の背景</span></summary><p>ブルボン家の分家であるオルレアン家の出身。1830年の七月革命で復古王政が倒れたあと、「フランス人の王」として即位した。神から授かった王権ではなく国民に選ばれた王という立場で、裕福な市民（ブルジョワ）に支えられたため「市民王」と呼ばれた。しかし選挙権が一部の富裕層に限られたことへの不満が高まり、1848年の二月革命で退位してイギリスに亡命した。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>七月革命と自由の女神</b>即位のきっかけになった七月革命を描いたのが、ドラクロワの『民衆を導く自由の女神』。政府は1831年にこの絵を買い上げたが、革命をあおる恐れがあるとして長く公開されなかった。</li><li><b>凱旋門とオベリスク</b>ナポレオンの時代から工事が続いていた凱旋門を1836年に完成させ、同じ年にコンコルド広場にオベリスクを立てた。どちらも政治色の薄い記念碑で、国民の和解を演出した。</li><li><b>ナポレオンの帰還</b>1840年、イギリスと交渉してナポレオンの遺体をセント・ヘレナ島からパリへ戻し、アンヴァリッドに迎えた。ナポレオンの人気を自分の政権に取り込むねらいがあった。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>ルイ・フィリップ1世（フランス語: Louis-Philippe Ier、1773年10月6日 - 1850年8月26日）は、オルレアン朝のフランス国王（在位: 1830年 - 1848年）。爵位はヴァロワ公爵、シャルトル公爵、ヌムール公爵、オルレアン公爵など。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A4%E3%83%BB%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article><article class="card" id="kings-modern-2">
+  <figure><div class="pic" style="--r:0.6409" data-title="ナポレオン3世" role="button" tabindex="0" aria-label="ナポレオン3世を拡大"><img src="img/p51.jpg" alt="ナポレオン3世の肖像画" width="705" height="1100" loading="lazy" decoding="async"></div></figure>
+  <div class="body">
+    <h3>ナポレオン3世</h3>
+    <p class="meta">皇帝（第二帝政）<span>・</span>在位 1852〜1870年</p>
+    <div class="rel"><span class="tag">関連する作品・名所</span><ul><li><a href="#paris-modern-2">オペラ・ガルニエ</a>：パリ改造の一環で建設</li><li><a href="#impressionism-0">草上の昼食</a>：彼が開かせた落選展で発表された</li><li><a href="#louvre">ルーヴル美術館</a>：宮殿を完成させた</li><li><a href="#paris-modern-4">サクレ・クール寺院</a>：帝政崩壊後の敗戦を受けて建設された</li></ul></div>
+    <details class="bgd"><summary><span class="tag">人物の背景</span></summary><p>ナポレオン1世の甥。2度のクーデター未遂で投獄や亡命を経験したが、1848年に男性の普通選挙でフランス初の大統領に選ばれた。1851年のクーデターで権力を固め、翌年に皇帝となった。鉄道や銀行など経済の近代化を進めたが、1870年の普仏戦争でプロイセン軍の捕虜となって帝政は崩壊し、亡命先のイギリスで亡くなった。</p></details>
+    <div class="look"><span class="tag">ここに注目</span><ol><li><b>パリの大改造</b>セーヌ県知事オスマンに命じて、大通り・公園・上下水道を整え、パリを近代都市へ作り変えた。オペラ・ガルニエの建設も、この改造計画の一部だった。</li><li><b>落選展</b>1863年、サロン（官展）の落選作が多すぎるという批判を受け、落選作を展示する「落選展」を開かせた。ここでマネの『草上の昼食』がスキャンダルを起こし、印象派へとつながる流れが生まれた。</li><li><b>ルーヴルの完成</b>ルーヴル宮とチュイルリー宮を結ぶ北側の翼を完成させ、何世紀もかけた「大ルーヴル」の構想を実現した。リシュリュー翼には、この時代に国務大臣の住まいとして造られた豪華な居室「ナポレオン3世のアパルトマン」が残り、公開されている。</li></ol></div>
+    <details><summary>Wikipediaより（抜粋）</summary><p>ナポレオン3世（ナポレオン3せい、仏: Napoléon III, 1808年4月20日 - 1873年1月9日）は、フランス第二共和政の大統領（在任：1848年 - 1852年）、のちフランス第二帝政の皇帝（在位：1852年 - 1870年）。本名はシャルル・ルイ＝ナポレオン・ボナパルト（Charles Louis-Napoléon Bonaparte）であり、皇帝に即位して「ナポレオン3世」を名乗る前は一般にルイ・ナポレオンと呼ばれていた。本項でもそのように記述する。</p><a class="src" href="https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B33%E4%B8%96" target="_blank" rel="noopener">Wikipediaで全文を読む ↗</a></details>
+  </div>
+</article></div></section></main>
+<footer>
+  <p>絵画と王の肖像画の画像：Wikimedia Commons（パブリックドメインの作品画像を縮小して収録）。解説の「Wikipediaより」は日本語版Wikipedia（一部は英語版を要約して和訳）からの抜粋で、各リンク先がライセンスCC BY-SA 4.0の原文です。「作品の背景」と「ここに注目」は鑑賞の手引きとして書いたもので、一部の逸話は「〜と伝えられる」として定説・伝承を紹介しています。展示室の場所や展示状況は変わることがあるため、訪問前に各美術館の公式サイト（<a href="https://www.louvre.fr/" target="_blank" rel="noopener">louvre.fr</a>／<a href="https://www.musee-orsay.fr/" target="_blank" rel="noopener">musee-orsay.fr</a>）で確認してください。名所の開館時間・料金・予約の要否も、各施設の公式サイトで確認してください。</p>
+  <p>パリの名所の写真（Wikimedia Commons、縮小して収録）：ノートルダム大聖堂：<a href="https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg" target="_blank" rel="noopener">P e z i</a>（CC BY-SA 3.0）／サント・シャペル：<a href="https://commons.wikimedia.org/wiki/File:Sainte_chapelle_-_Upper_level.jpg" target="_blank" rel="noopener">Didier B (Sam67fr)</a>（CC BY-SA 2.5）／ポン・ヌフ：<a href="https://commons.wikimedia.org/wiki/File:Pont_Neuf_Paris.jpg" target="_blank" rel="noopener">作者不明</a>（Public domain）／アンヴァリッド（廃兵院）：<a href="https://commons.wikimedia.org/wiki/File:D%C3%B4me_des_Invalides,_Paris.jpg" target="_blank" rel="noopener">Pro2</a>（CC BY-SA 3.0）／パンテオン：<a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_Panth%C3%A9on_de_Paris,_18_July_2009.jpg" target="_blank" rel="noopener">besopha</a>（CC BY-SA 2.0）／エトワール凱旋門：<a href="https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg" target="_blank" rel="noopener">ZeusUpsistos</a>（CC BY-SA 4.0）／コンコルド広場：<a href="https://commons.wikimedia.org/wiki/File:Place_de_la_Concorde_from_the_Eiffel_Tower,_Paris_April_2011.jpg" target="_blank" rel="noopener">Cristian Bortes from Cluj-Napoca, Romania</a>（CC BY 2.0）／オペラ・ガルニエ（ガルニエ宮）：<a href="https://commons.wikimedia.org/wiki/File:Paris_Palais_Garnier_2010-04-06_16.55.07.jpg" target="_blank" rel="noopener">Alexander Hoernigk</a>（CC BY 3.0）／エッフェル塔：<a href="https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg" target="_blank" rel="noopener">Benh LIEU SONG</a>（Public domain）／サクレ・クール寺院：<a href="https://commons.wikimedia.org/wiki/File:Sacre-coeur-paris.jpg" target="_blank" rel="noopener">作者不明</a>（CC BY-SA 3.0）／ルーヴル・ピラミッド：<a href="https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg" target="_blank" rel="noopener">Benh LIEU SONG (Flickr)</a>（CC BY-SA 3.0）</p>
+  <p>作成：2026年12月13日</p>
+</footer>
+<a id="back" href="../#guide">‹ 手帳に戻る</a>
+<div id="lb" role="dialog" aria-modal="true" aria-label="拡大表示"><div class="stage"><img alt=""></div><div class="zbar"><button class="zo" aria-label="縮小">−</button><button class="zi" aria-label="拡大">＋</button></div><button class="x" aria-label="閉じる">×</button><p class="cap"><span></span><small>ピンチ・ダブルタップで拡大／ドラッグで移動</small></p></div>
+<button id="top" aria-label="ページの先頭へ">↑</button>
+<script>
+const lb=document.getElementById('lb'),stage=lb.querySelector('.stage'),zimg=stage.querySelector('img'),lp=lb.querySelector('.cap span');
+const Z={s:1,x:0,y:0},MAX=5,pts=new Map();let g=null,lastTap=0,lastPt=null;
+function apply(anim){stage.classList.toggle('anim',!!anim);zimg.style.transform=`translate(${Z.x}px,${Z.y}px) scale(${Z.s})`;stage.classList.toggle('zoomed',Z.s>1.01)}
+function clamp(){const w=zimg.offsetWidth,h=zimg.offsetHeight,W=stage.clientWidth,H=stage.clientHeight;
+  if(Z.s<=1){Z.s=1;Z.x=0;Z.y=0;return}
+  const mx=Math.max(0,(w*Z.s-W)/2),my=Math.max(0,(h*Z.s-H)/2);
+  Z.x=Math.min(mx,Math.max(-mx,Z.x));Z.y=Math.min(my,Math.max(-my,Z.y))}
+function zoomAt(px,py,s2,base){const b=base||Z,r=stage.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+  s2=Math.min(MAX,Math.max(1,s2));const k=s2/b.s;
+  Z.x=(px-cx)-k*(px-cx-b.x);Z.y=(py-cy)-k*(py-cy-b.y);Z.s=s2}
+function reset(){Z.s=1;Z.x=0;Z.y=0;apply(true)}
+function closeLb(){lb.classList.remove('show');document.body.style.overflow='';pts.clear();g=null}
+stage.addEventListener("pointerdown",e=>{try{stage.setPointerCapture(e.pointerId)}catch(_){}pts.set(e.pointerId,{x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY,t:Date.now()});start()});
+function start(){const p=[...pts.values()];
+  if(p.length>=2){const[a,b]=p;g={k:'pinch',d:Math.hypot(a.x-b.x,a.y-b.y)||1,mx:(a.x+b.x)/2,my:(a.y+b.y)/2,base:{...Z}}}
+  else if(p.length===1){g={k:'pan',px:p[0].x,py:p[0].y,base:{...Z}}}else g=null}
+stage.addEventListener('pointermove',e=>{const q=pts.get(e.pointerId);if(!q)return;q.x=e.clientX;q.y=e.clientY;if(!g)return;
+  if(g.k==='pinch'&&pts.size>=2){const[a,b]=[...pts.values()],d=Math.hypot(a.x-b.x,a.y-b.y),mx=(a.x+b.x)/2,my=(a.y+b.y)/2;
+    zoomAt(g.mx,g.my,g.base.s*d/g.d,g.base);Z.x+=mx-g.mx;Z.y+=my-g.my;clamp();apply()}
+  else if(g.k==='pan'&&Z.s>1){Z.x=g.base.x+(q.x-g.px);Z.y=g.base.y+(q.y-g.py);clamp();apply()}});
+function end(e){const q=pts.get(e.pointerId);if(!q)return;pts.delete(e.pointerId);
+  const moved=Math.hypot(q.x-q.x0,q.y-q.y0)>10,quick=Date.now()-q.t<300;
+  if(pts.size===0&&g&&g.k==='pan'&&!moved&&quick){const now=Date.now();
+    if(now-lastTap<320&&lastPt&&Math.hypot(q.x-lastPt.x,q.y-lastPt.y)<40){lastTap=0;clearTimeout(end.t);
+      if(Z.s>1.01)reset();else{zoomAt(q.x,q.y,2.5);clamp();apply(true)}}
+    else{lastTap=now;lastPt={x:q.x,y:q.y};const ir=zimg.getBoundingClientRect(),inImg=q.x>=ir.left&&q.x<=ir.right&&q.y>=ir.top&&q.y<=ir.bottom;
+      if(!inImg&&Z.s<=1.01){clearTimeout(end.t);end.t=setTimeout(()=>{if(lastTap===now)closeLb()},330)}}}
+  if(Z.s<1.02&&pts.size===0)reset();
+  start()}
+stage.addEventListener('pointerup',end);stage.addEventListener('pointercancel',end);
+stage.addEventListener('wheel',e=>{e.preventDefault();zoomAt(e.clientX,e.clientY,Z.s*Math.exp(-e.deltaY*0.0025));clamp();apply()},{passive:false});
+['gesturestart','gesturechange'].forEach(n=>lb.addEventListener(n,e=>e.preventDefault()));
+lb.querySelector('.zi').addEventListener('click',()=>{const r=stage.getBoundingClientRect();zoomAt(r.left+r.width/2,r.top+r.height/2,Z.s*1.6);clamp();apply(true)});
+lb.querySelector('.zo').addEventListener('click',()=>{const r=stage.getBoundingClientRect();zoomAt(r.left+r.width/2,r.top+r.height/2,Z.s/1.6);clamp();if(Z.s<1.02)reset();else apply(true)});
+lb.querySelector('.x').addEventListener('click',closeLb);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('show'))closeLb()});
+const nav=document.getElementById('nav');
+const setH=()=>document.documentElement.style.setProperty('--navh',nav.offsetHeight+'px');setH();addEventListener('resize',setH);
+document.querySelectorAll('.card').forEach(card=>{
+  const pic=card.querySelector('.pic');
+  const open=()=>{zimg.src=pic.querySelector('img').src;zimg.alt=pic.dataset.title;lp.textContent=pic.dataset.title;Z.s=1;Z.x=0;Z.y=0;apply();lb.classList.add('show');document.body.style.overflow='hidden'};
+  pic.addEventListener('click',open);
+  pic.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();open()}});
+});
+const links=[...document.querySelectorAll('#nav a')];
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+en.target.id))}}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('section.era,section.tl').forEach(s=>io.observe(s));
+const btt=document.getElementById('top');
+addEventListener('scroll',()=>btt.classList.toggle('show',scrollY>600),{passive:true});
+btt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+</script>
+<script src="./save.js"></script>
+<script src="./back.js"></script>
+</body>
+</html>

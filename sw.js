@@ -1,11 +1,14 @@
 // ファイルを変えたら、VERSION の数字を1つ上げる。
 const PREFIX = "paris-timeline-";
-const VERSION = "v3";
+const VERSION = "v4";
 const CACHE = PREFIX + VERSION;
+// 名画ガイドの画像（約20MB）は guide/save.js が別に保存する。年表を更新しても消さない。
+const GUIDE = "paris-guide-v1";
 const FILES = [
   "./", "./index.html", "./style.css", "./art.css",
   "./data.js", "./art.js", "./proofs.js", "./app.js",
-  "./manifest.webmanifest", "./icon-180.png", "./icon-512.png"
+  "./manifest.webmanifest", "./icon-180.png", "./icon-512.png",
+  "./guide/index.html", "./guide/back.css", "./guide/back.js", "./guide/save.js"
 ];
 
 self.addEventListener("install", e => {
@@ -20,7 +23,7 @@ self.addEventListener("activate", e => {
   e.waitUntil(
     caches.keys()
       // 同じドメインの別アプリのキャッシュは消さない
-      .then(keys => Promise.all(keys.filter(k => k.startsWith(PREFIX) && k !== CACHE).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => (k.startsWith(PREFIX) && k !== CACHE) || (k.startsWith("paris-guide-") && k !== GUIDE)).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -31,6 +34,10 @@ self.addEventListener("fetch", e => {
     const cache = await caches.open(CACHE);
     const hit = await cache.match(e.request, { ignoreSearch: true });
     if (hit) return hit;
+    if (e.request.url.includes("/guide/img/")) {
+      const img = await (await caches.open(GUIDE)).match(e.request);
+      if (img) return img;
+    }
     try {
       return await fetch(e.request);
     } catch (err) {

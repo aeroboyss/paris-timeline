@@ -174,13 +174,25 @@ input[type="range"] { width: 100%; height: 48px; accent-color: var(--red); }
 .frieze.on p { color: #FFD56A; text-shadow: 0 0 12px rgba(255, 205, 90, .6); }
 .engrave { width: 100%; height: 52px; padding: 0 14px; font: 20px var(--sans); color: var(--ink); background: #fff; border: 2px solid var(--gold-deep); border-radius: 6px; }
 
+/* 名画ガイドの入口 */
+a { color: inherit; text-decoration: none; }
+.spoiler { margin: 14px 0 16px; padding: 12px 15px; border-radius: 6px; background: rgba(0, 0, 0, .22); color: var(--on-bg); font-size: 16px; text-wrap: pretty; }
+.parts li { padding-bottom: 12px; }
+.parts .name { font: 600 20px/1.45 var(--serif); }
+.thumb img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+.save { margin-top: 10px; text-align: center; color: var(--on-bg); font-size: 16px; }
+.save progress { width: 100%; height: 12px; margin: 6px 0; accent-color: var(--gold); }
+.save .btn { margin-top: 12px; }
+.more { display: block; margin-bottom: 8px; background: #1c1a18; border-color: #c9a45c; color: #c9a45c; }
+.more small { display: block; font-size: 16px; color: #ece6dc; }
+
 /* ボタンと下のバー */
 .btn { min-height: 50px; padding: 10px 20px; border: 1.5px solid currentColor; border-radius: 6px; font-size: 17px; line-height: 1.4; text-align: center; }
 .btn.primary { background: #C9302F; border-color: var(--gold); color: #FFF9EC; font-weight: 600; font-size: 19px; }
 .btn.gold { background: linear-gradient(#F0CB72, #DBA93F); border-color: #FFE9B0; color: #33251F; font-weight: 600; }
 .btn.quiet { border-color: transparent; padding-inline: 4px; text-decoration: underline; text-underline-offset: 4px; }
 .btn.wide { display: block; width: 100%; margin-bottom: 20px; }
-.btn:active, .tab:active, .slot:active, .env:active, .mail:active { opacity: .75; }
+.btn:active, .tab:active, .slot:active, .more:active, .env:active, .mail:active { opacity: .75; }
 nav {
   position: fixed; inset: auto 0 0; z-index: 1; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 12px; color: var(--on-bg);
   padding: 8px max(18px, calc((100vw - 520px) / 2)) calc(env(safe-area-inset-bottom) + 10px);
