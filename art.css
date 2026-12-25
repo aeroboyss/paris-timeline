@@ -1,0 +1,17 @@
+/* 名所の絵：消灯（夜の影）→ 点灯（窓に灯り） */
+.art { display: block; width: 100%; --t: .9s ease; background: linear-gradient(#0F1D31, #22384F);
+  --a: #33495F; --b: #27394D; --r: #1B2A3C; --w: #1A2838; --g: #57636B; --s: #8FA5B8; --tr: #1C3338; --sky: #14243A; --water: #1D3147; --gnd: #7E93A6; }
+.art.lit { --a: #EBD8B0; --b: #CFB384; --r: #55708A; --w: #FFCB55; --g: #E9A92F; --s: #FFFFFF; --tr: #2F6B4B; --sky: #1D3460; --water: #3D6690; --gnd: #F2F6FA;
+  background: radial-gradient(95% 90% at 50% 88%, #F2B25C 0, #B8705E 30%, #4E4672 62%, #1B2F5A 100%); }
+.art * { transition: fill var(--t), stroke var(--t), opacity var(--t); }
+.art .a { fill: var(--a); } .art .b { fill: var(--b); } .art .r { fill: var(--r); }
+.art .w { fill: var(--w); } .art .g { fill: var(--g); } .art .t { fill: var(--tr); } .art .water { fill: var(--water); } .art .ground { fill: var(--gnd); }
+.art .sk { fill: var(--sky); } .art .path { fill: var(--gnd); opacity: .75; } .art .k0 { fill: #3A2A20; }
+.art .sl, .art .k, .art .k2, .art .gl, .art .lat, .art .shine { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.art .sl { stroke: var(--s); stroke-width: 3; } .art .k { stroke: #3A2A20; stroke-width: 2.4; } .art .k2 { stroke: var(--b); stroke-width: 1.6; }
+.art .glass { fill: var(--w); opacity: .55; } .art.lit .glass { opacity: .8; } .art .gl { stroke: var(--s); stroke-width: 1; }
+.art .lat { stroke: var(--b); stroke-width: 2; } .art .shine { stroke: var(--w); stroke-width: 1.6; opacity: .7; }
+.art .ga { fill: #1E2E44; } .art .gb { fill: #222F42; } .art .gc { fill: #1F2B3E; }
+.art.lit .ga { fill: #4C86D8; } .art.lit .gb { fill: #D8433F; } .art.lit .gc { fill: #8C5FC4; }
+.art .star, .art .moon { fill: #F6E9BF; opacity: .55; } .art.lit .star { opacity: .95; } .art.lit .moon { opacity: 1; }
+.art .flake { fill: #fff; opacity: .4; } .art.lit .flake { opacity: .85; }
