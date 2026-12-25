@@ -71,6 +71,8 @@ header { color: var(--on-bg); text-align: center; }
 .sub { display: block; font-size: 16px; line-height: 1.45; color: var(--ink-soft); }
 .row { display: flex; align-items: center; gap: 14px; min-height: 86px; padding: 7px; }
 .row .cap { flex: 1; min-width: 0; }
+.timeline .row { gap: 12px; }
+.timeline .row .name { font-size: 16px; }
 .thumb { position: relative; flex: none; display: block; width: 100px; height: 72px; border-radius: 5px; overflow: hidden; }
 .thumb .art { height: 100%; }
 .thumb b { position: absolute; left: 5px; top: 5px; width: 28px; height: 28px; border-radius: 50%; background: var(--gold); color: #33251F; font: 600 17px/28px var(--serif); text-align: center; }
